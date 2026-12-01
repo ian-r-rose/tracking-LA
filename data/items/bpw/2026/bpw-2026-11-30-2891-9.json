@@ -22,5 +22,12 @@
     "council_district": 11,
     "action": "request for authority to select project developer",
     "bureau": "Bureau of Sanitation"
+  },
+  "outcome": {
+    "status": "approved",
+    "text": "REPORT ADOPTED, FORTHWITH",
+    "source": "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=25612",
+    "vote": "4-0",
+    "recorded": "2026-12-01"
   }
 }

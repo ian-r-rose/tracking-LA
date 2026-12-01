@@ -26,5 +26,12 @@
     "council_district": 14,
     "action": "tree removal fee permit",
     "bureau": "Bureau of Street Services"
+  },
+  "outcome": {
+    "status": "approved",
+    "text": "REPORT ADOPTED, FORTHWITH",
+    "source": "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=25612",
+    "vote": "4-0",
+    "recorded": "2026-12-01"
   }
 }

@@ -1,0 +1,36 @@
+{
+  "id": "council-2026-12-04-20261204-6",
+  "body": "council",
+  "meeting_date": "2026-12-04",
+  "item_number": "6",
+  "title": "TRANSPORTATION COMMITTEE REPORT relative to prohibiting the parking of vehicles that are in excess of 22 feet in length or over 84 inches in height, during…",
+  "text": "[Council File 26-0008-S19; CD 15]\n[Items for which Public Hearings Have Been Held]\nTRANSPORTATION COMMITTEE REPORT relative to prohibiting the parking of vehicles that are in excess of 22 feet in length or over 84 inches in height, during all hours of the day and night, on the east side of Gaffey Street from Channel Street to Westmont Drive.\nRecommendation(s) for Council action, as initiated by Resolution (McOsker - Park):\n1. RESCIND, pursuant to LAMC 80.69.4, the parking restriction for vehicles that are in excess of 22 feet in length or over 84 inches in height, during the hours of 2:00 am and 6:00 am, on the east side of Gaffey Street from Channel Street to Westmont Drive.\n2. PROHIBIT, pursuant to the California Vehicle Code Section 22507, the parking of vehicles that are in excess of 22 feet in length or over 84 inches in height, during all hours of the day and night, on the following street:\nEast side of Gaffey Street from Channel Street to Westmont Drive\n3. DIRECT the Los Angeles Department of Transportation (LADOT), upon the adoption of this Resolution, to post signs giving notice of a \"tow away, no parking\" restriction for oversized vehicles, with the specific hours detailed, at the above locations.\n4. AUTHORIZE the LADOT to make technical corrections or clarifications to the above instructions in order to effectuate the intent of this Resolution.\nFiscal Impact Statement:\nNeither the City Administrative Officer nor the Chief Legislative Analyst has completed a financial analysis of this report.\nCommunity Impact Statement:\nNone submitted",
+  "urls": [
+    "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-04-council-v1.pdf",
+    "https://lms.lacity.gov/files/26-0008-S19"
+  ],
+  "follows": "council-transportation-2026-11-18-20261104-7",
+  "summary": "Resolution to ban parking of vehicles over 22 feet long or 84 inches tall at all hours on the east side of Gaffey Street between Channel Street and Westmont Drive.",
+  "topics": [
+    "transportation"
+  ],
+  "locations": [
+    {
+      "text": "Gaffey St & Channel St, Los Angeles, CA",
+      "lat": 33.753789,
+      "lon": -118.292265,
+      "neighborhood": "Wilmington"
+    },
+    {
+      "text": "Gaffey St & Westmont Dr, Los Angeles, CA",
+      "lat": 33.763905,
+      "lon": -118.293408,
+      "neighborhood": "San Pedro"
+    }
+  ],
+  "details": {
+    "council_file": "26-0008-S19",
+    "council_district": 15,
+    "action": "parking restriction resolution"
+  }
+}

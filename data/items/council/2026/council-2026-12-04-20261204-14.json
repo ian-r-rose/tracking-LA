@@ -1,0 +1,42 @@
+{
+  "id": "council-2026-12-04-20261204-14",
+  "body": "council",
+  "meeting_date": "2026-12-04",
+  "item_number": "14",
+  "title": "PUBLIC WORKS COMMITTEE REPORT relative to temporarily closing Flint Avenue from G Street to Pioneer Avenue, Pioneer Avenue from Flint Avenue to G Street,…",
+  "text": "[Council File 26-1219; CD 15]\n[Items for which Public Hearings Have Been Held]\nPUBLIC WORKS COMMITTEE REPORT relative to temporarily closing Flint Avenue from G Street to Pioneer Avenue, Pioneer Avenue from Flint Avenue to G Street, and the Y-shaped alley adjacent to Pioneer Avenue south of G Street and east of Flint Avenue.\nRecommendation(s) for Council action, pursuant to Motion (McOsker - Padilla):\nINSTRUCT the City Engineer to report with recommendations to temporarily close Flint Avenue from G Street to Pioneer Avenue, Pioneer Avenue from Flint Avenue to G Street, and the Y-shaped alley adjacent to Pioneer Avenue south of G Street and east of Flint Avenue, pursuant to California Vehicle Code Section 21101.4.\nFiscal Impact Statement:\nNeither the City Administrative Officer nor the Chief Legislative Analyst has completed a financial analysis of this report.\nCommunity Impact Statement:\nNone submitted",
+  "urls": [
+    "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-04-council-v1.pdf",
+    "https://lms.lacity.gov/files/26-1219"
+  ],
+  "follows": "council-public-works-2026-11-10-20261110-8",
+  "summary": "Motion to temporarily close Flint Avenue and Pioneer Avenue between G Street, plus a Y-shaped alley beside Pioneer Avenue.",
+  "topics": [
+    "transportation"
+  ],
+  "locations": [
+    {
+      "text": "Flint Ave & G St, Los Angeles, CA",
+      "lat": 33.779232,
+      "lon": -118.249317,
+      "neighborhood": "Wilmington"
+    },
+    {
+      "text": "Flint Ave & Pioneer Ave, Los Angeles, CA"
+    },
+    {
+      "text": "Pioneer Ave & G St, Los Angeles, CA",
+      "lat": 33.779295,
+      "lon": -118.248017,
+      "neighborhood": "Wilmington"
+    }
+  ],
+  "details": {
+    "case_numbers": [
+      "26-1219"
+    ],
+    "council_district": 15,
+    "action": "temporary street closure",
+    "council_file": "26-1219"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "council-2026-12-04-20261204-7",
+  "body": "council",
+  "meeting_date": "2026-12-04",
+  "item_number": "7",
+  "title": "TRANSPORTATION COMMITTEE REPORT relative to quick-build treatments in connection with Dublin Avenue, Martin Luther King Jr. Boulevard, Weiland Avenue, Obama…",
+  "text": "[Council File 26-1558; CD 10]\n[Items for which Public Hearings Have Been Held]\nTRANSPORTATION COMMITTEE REPORT relative to quick-build treatments in connection with Dublin Avenue, Martin Luther King Jr. Boulevard, Weiland Avenue, Obama Boulevard/Coliseum Street.\nRecommendations for Council action, pursuant to Motion (Hutt - Hernandez), SUBJECT TO THE APPROVAL OF THE MAYOR:\n1. INSTRUCT the Los Angeles Department of Transportation (LADOT) to report with recommendations on quick-build treatments within the area bounded by Dublin Avenue, Martin Luther King Jr. Boulevard, Weiland Avenue, and Obama Boulevard/Coliseum Street, including but not limited to:\na. Roundabout bollards placed in the middle of an intersection\nb. Blinking lights around stop signs at an intersection\nc. Replacing two-way stops with four-way stops\nd. Updating street and curb markings with paint\ne. Partial closures to vehicles; speed tables/humps; and median extensions.\n2. TRANSFER and APPROPRIATE $100,000 in the Council District 10 portion of the Council Discretionary Street Furniture Fund No. 43D/50 to LADOT Trust Fund Department No. 94, Fund No. 840, New Account with Title \"Leimert Park Bikeable and Walkable Communities Strategic Plan.\"\n3. AUTHORIZE the LADOT to make any corrections, clarifications or revisions to the above fund transfer instructions, including any new instructions, in order to effectuate the intent of this Motion, and including any corrections and changes to fund or account numbers; said corrections/clarifications/ changes may be made orally, electronically or by any other means.\nFiscal Impact Statement:\nNeither the City Administrative Officer nor the Chief Legislative Analyst has completed a financial analysis of this report.\nCommunity Impact Statement:\nNone submitted",
+  "urls": [
+    "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-04-council-v1.pdf",
+    "https://lms.lacity.gov/files/26-1558"
+  ],
+  "follows": "council-transportation-2026-11-18-20261104-5",
+  "summary": "Motion for quick-build street treatments on Dublin Avenue, Martin Luther King Jr. Boulevard, Weiland Avenue and Obama Boulevard/Coliseum Street.",
+  "topics": [
+    "transportation"
+  ],
+  "locations": [
+    {
+      "text": "Dublin Ave, Los Angeles, CA"
+    },
+    {
+      "text": "Martin Luther King Jr Blvd, Los Angeles, CA"
+    },
+    {
+      "text": "Weiland Ave, Los Angeles, CA"
+    },
+    {
+      "text": "Obama Blvd & Coliseum St, Los Angeles, CA",
+      "lat": 34.019136,
+      "lon": -118.325174,
+      "neighborhood": "Leimert Park"
+    }
+  ],
+  "details": {
+    "case_numbers": [
+      "26-1558"
+    ],
+    "council_district": 10,
+    "action": "motion for quick-build treatments",
+    "council_file": "26-1558"
+  }
+}

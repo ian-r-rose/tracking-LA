@@ -18,5 +18,12 @@
     "applicant": "Samsara, Inc.",
     "action": "personal services contract",
     "bureau": "Bureau of Sanitation"
+  },
+  "outcome": {
+    "status": "approved",
+    "text": "REPORT ADOPTED - REFERRED TO MAYOR, FORTHWITH",
+    "source": "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=25612",
+    "vote": "4-0",
+    "recorded": "2026-12-01"
   }
 }
