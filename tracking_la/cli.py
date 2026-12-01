@@ -14,6 +14,7 @@ import yaml
 from tracking_la import http_client
 from tracking_la import canary
 from tracking_la import digested as digested_csv
+from tracking_la import health
 from tracking_la import reportbacks
 from tracking_la.check import check_all
 from tracking_la.outcomes import PROCESSED, normalize_status, record
@@ -94,10 +95,8 @@ def fetch(since_days: int, refetch: bool = False, only: str | None = None) -> No
     print(", ".join(f"{k}: {v}" for k, v in counts.items() if v) or "nothing found")
     for url in empty:
         print(f"  empty: {url} produced no items (a format change, or nothing but standing items)")
-    for failure in failed:
-        print(f"  failed: {failure}")
-    if failed:
-        sys.exit(1)
+    # A run of one source, or of everything again, doesn't say how the others are doing.
+    report_failures("fetch" if not (only or refetch) else None, failed)
 
 
 # Journals and minutes can be revised shortly after a meeting; re-read them for this long.
@@ -191,7 +190,7 @@ def outcomes(since_days: int) -> None:
                 failed.append(f"{source.name}: {describe(e)}")
         followed_outcomes(client, counts, failed)
     PROCESSED.write_text(json.dumps(processed, indent=1, sort_keys=True) + "\n")
-    finish(counts, failed, "no new journals or minutes")
+    finish("outcomes", counts, failed, "no new journals or minutes")
 
 
 # How long the LMS's firewall can keep Council File pages back before it's a failure.
@@ -220,16 +219,24 @@ def council_files() -> None:
         last = date.fromisoformat(json.loads(last_read.read_text())["read"]) if last_read.exists() else None
         if not last or today - last > LMS_PATIENCE:
             failed.append(f"{challenged.pop()}; none have been read since {last or 'this started keeping track'}")
-    finish(counts, failed, "no Council Files to read", challenged)
+    finish("council-files", counts, failed, "no Council Files to read", challenged)
 
 
-def finish(counts: Counter, failed: list, nothing: str, challenged: tuple | list = ()) -> None:
+def finish(command: str, counts: Counter, failed: list, nothing: str, challenged: tuple | list = ()) -> None:
     print(", ".join(f"{k}: {v}" for k, v in counts.items()) or nothing)
     for challenge in challenged:
         print(f"  challenged: {challenge}")
-    for failure in failed:
-        print(f"  failed: {failure}")
-    if failed:
+    report_failures(command, failed)
+
+
+def report_failures(command: str | None, failed: list) -> None:
+    """Print `failed:` lines, and exit 1 if any failure is new (see tracking_la.health):
+    a source that has been failing for days fails a run only the first time. With no
+    command (a partial run), every failure counts and nothing is recorded."""
+    lines, new = health.update(command, failed, path=DATA / "health.json") if command else (failed, bool(failed))
+    for line in lines:
+        print(f"  failed: {line}")
+    if new:
         sys.exit(1)
 
 
@@ -363,6 +370,7 @@ def main() -> None:
     p = sub.add_parser("decisions", help="List recorded outcomes not yet reported in a digest")
     p.add_argument("--date", default=la_today(), help="Digest date; outcomes already in it are listed too (default: today in LA)")
     sub.add_parser("check", help="Validate item files (run after extraction)")
+    sub.add_parser("health", help="Print the sources failing and since when, as Markdown (nothing if none)")
     sub.add_parser("carry", help="Give items that follow an extracted item its extraction (run after extraction)")
     sub.add_parser("canary", help="Check against the live sites that every source still lists meetings and parses items")
     sub.add_parser("locate", help="Geocode item locations and assign neighborhoods")
@@ -405,6 +413,9 @@ def main() -> None:
         sys.exit(1 if problems else 0)
     elif args.command == "carry":
         carry()
+    elif args.command == "health":
+        if report := health.report(DATA / "health.json"):
+            print(report)
     elif args.command == "check":
         bad = check_all()
         print(f"{bad} file(s) with problems" if bad else "all files OK")

@@ -10,6 +10,11 @@ name: Fetch
 # and by the routine: its firewall challenges most runs from either, a challenged run
 # costs one request, and whichever gets through records the data. A challenged run
 # doesn't fail the job unless none has got through for a week (data/lms-read.json).
+#
+# A source failing for days (a City site blocking us) shouldn't turn every run red, or a
+# red run stops meaning anything. Each command records failing sources in
+# data/health.json and fails only for a new one; this job also fails on a crash. The
+# "Source health" issue lists what's failing, and closes when everything reads again.
 
 on:
   schedule:
@@ -26,11 +31,12 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: write
+      issues: write
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - uses: astral-sh/setup-uv@c18668ad3cf93ea998bef934396af7bb5c839dc7 # v10.2.0
       - run: sudo apt-get update -q && sudo apt-get install -y poppler-utils
-      # A failing source makes these exit 1 after the other sources finish. Commit
+      # A newly failing source makes these exit 1 after the other sources finish. Commit
       # what succeeded, then fail the job so the failure is visible.
       - id: fetch
         shell: bash  # with pipefail, so the exit status isn't tee's
@@ -68,6 +74,26 @@ jobs:
             } > msg.txt
             git commit -q -F msg.txt
             git push
+          fi
+      - name: Source health issue
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          uv run tracking-la health > health.md
+          title="Source health"
+          number=$(gh issue list --state all --search "\"$title\" in:title" --json number,title \
+            --jq ".[] | select(.title == \"$title\") | .number" | head -1)
+          if [ -s health.md ]; then
+            if [ -z "$number" ]; then
+              gh issue create --title "$title" --body-file health.md
+            else
+              gh issue edit "$number" --body-file health.md
+              [ "$(gh issue view "$number" --json state --jq .state)" = OPEN ] || gh issue reopen "$number"
+            fi
+          elif [ -n "$number" ] && [ "$(gh issue view "$number" --json state --jq .state)" = OPEN ]; then
+            gh issue close "$number" --comment "Every source read again on $(TZ=America/Los_Angeles date +%F)."
           fi
       - if: steps.fetch.outcome == 'failure' || steps.outcomes.outcome == 'failure' || steps.council-files.outcome == 'failure'
         run: |

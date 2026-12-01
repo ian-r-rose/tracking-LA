@@ -67,3 +67,19 @@ def test_outcomes_that_crash(run):
                   meeting_outcomes=lambda m, content: read.append(m["body"]) or {})
     _, out = run(bad, good, command=lambda: cli.outcomes(30))
     assert read == ["good"] and "failed: bad: UnicodeDecodeError" in out
+
+
+def test_a_known_failure_is_reported_but_passes(run, tmp_path, capsys):
+    bad = Source("bad", crash, crash)
+    run(bad, GOOD)  # new: fails the run
+    cli.fetch(30)  # the same failure again: reported, with its start, but doesn't fail
+    out = capsys.readouterr().out
+    assert f"failed: bad: UnicodeDecodeError: 'utf-8' codec can't decode byte 0xd4 in position 0: unexpected end of data (failing since {DAY})" in out
+    assert json.loads((tmp_path / "health.json").read_text())["fetch"]["bad"]["since"] == DAY.isoformat()
+
+
+def test_a_cleared_failure_leaves_health(run, tmp_path, monkeypatch):
+    run(Source("bad", crash, crash), GOOD)
+    monkeypatch.setattr(cli, "SOURCES", [GOOD])
+    cli.fetch(30)
+    assert json.loads((tmp_path / "health.json").read_text()) == {}
