@@ -1111,6 +1111,12 @@
   "lon": -118.244675,
   "score": 100
  },
+ "1601 S VERMONT AVE 101-109": {
+  "address": "1601 S VERMONT AVE, 90006",
+  "lat": 34.044179,
+  "lon": -118.291656,
+  "score": 82.86
+ },
  "1606 Cotner Ave": {
   "address": "1606 S COTNER AVE, 90025",
   "lat": 34.048208,
@@ -2162,6 +2168,12 @@
   "lon": -118.28917,
   "score": 100
  },
+ "3150 N BENEDICT CANYON DR": {
+  "address": "3150 N BENEDICT CANYON DR, 90210",
+  "lat": 34.129598,
+  "lon": -118.436344,
+  "score": 100
+ },
  "3179 W LOS FELIZ BLVD": {
   "address": "3179 W LOS FELIZ BLVD, 90039",
   "lat": 34.123803,
@@ -2527,6 +2539,12 @@
   "lat": 34.013795,
   "lon": -118.351302,
   "score": 90.3
+ },
+ "4044 N EAGLE ROCK BLVD": {
+  "address": "4044 N EAGLE ROCK BLVD, 90065",
+  "lat": 34.120356,
+  "lon": -118.228011,
+  "score": 100
  },
  "4047 East Chevy Chase Drive": {
   "address": "4047 E CHEVY CHASE DR, 90039",
