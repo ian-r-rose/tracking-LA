@@ -1273,6 +1273,12 @@
   "lon": -118.505315,
   "score": 100
  },
+ "17230 W BALLINGER ST": {
+  "address": "17230 W BALLINGER ST, 91325",
+  "lat": 34.243537,
+  "lon": -118.509982,
+  "score": 100
+ },
  "17317 West Ventura Boulevard": {
   "address": "17317 W VENTURA BLVD, 91316",
   "lat": 34.160984,
@@ -1660,6 +1666,12 @@
   "score": 100
  },
  "2137 250th St, Lomita": null,
+ "21405 W CHATSWORTH ST": {
+  "address": "21405 W CHATSWORTH ST, 91311",
+  "lat": 34.264572,
+  "lon": -118.59746,
+  "score": 100
+ },
  "2141 S GLYNDON AVE": {
   "address": "2141 S GLYNDON AVE, 90291",
   "lat": 33.999171,

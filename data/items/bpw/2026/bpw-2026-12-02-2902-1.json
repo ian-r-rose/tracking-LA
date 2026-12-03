@@ -26,5 +26,12 @@
     "council_district": 9,
     "action": "bid specification and advertising authorization",
     "amount": "$27,822,275"
+  },
+  "outcome": {
+    "status": "approved",
+    "text": "REPORT ADOPTED, FORTHWITH",
+    "source": "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=25629",
+    "vote": "3-0",
+    "recorded": "2026-12-03"
   }
 }

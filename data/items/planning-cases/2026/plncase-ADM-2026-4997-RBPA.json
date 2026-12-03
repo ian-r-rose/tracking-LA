@@ -27,5 +27,11 @@
     "council_district": 14,
     "plan_area": "Southeast Los Angeles",
     "action": "Administrative clearance under Restaurant Beverage Program"
+  },
+  "outcome": {
+    "status": "other",
+    "text": "ADM action: AUTHORIZED (Dec 2, 2026)",
+    "source": "https://planning.lacity.gov/pdiscaseinfo/caseNumber/ADM-2026-4997-RBPA",
+    "recorded": "2026-12-03"
   }
 }

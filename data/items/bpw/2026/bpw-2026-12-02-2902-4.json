@@ -16,5 +16,11 @@
   "locations": [],
   "details": {
     "action": "informational report"
+  },
+  "outcome": {
+    "status": "filed",
+    "text": "RECEIVED, FORTHWITH",
+    "source": "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=25629",
+    "recorded": "2026-12-03"
   }
 }
