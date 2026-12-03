@@ -8,5 +8,23 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-02-council-2-v2.pdf",
     "https://lms.lacity.gov/files/26-1684"
-  ]
+  ],
+  "summary": "The Council would approve the final map for a parcel subdivision at 5500 North Melvin Avenue, along with the agreement covering the required improvements.",
+  "topics": [
+    "land_use"
+  ],
+  "locations": [
+    {
+      "text": "5500 N Melvin Ave, Los Angeles, CA",
+      "lat": 34.170625,
+      "lon": -118.559273,
+      "neighborhood": "Tarzana"
+    }
+  ],
+  "details": {
+    "council_district": 3,
+    "council_file": "26-1684",
+    "action": "final parcel map approval",
+    "amount": "$9,064.00"
+  }
 }

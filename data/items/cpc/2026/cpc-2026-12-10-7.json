@@ -8,5 +8,30 @@
   "urls": [
     "https://planning.lacity.gov/dcpapi2/meetings/document/81823",
     "https://planning.lacity.gov/plndoc/Staff_Reports/2026/12-10-2026/CPC_2025_5792.pdf"
-  ]
+  ],
+  "summary": "The Planning Commission is considering a density bonus project to replace a surface parking lot with an eight-story mixed-use building of 250 apartments, 21 of them reserved for very low-income households. The existing office building and parking structure would remain.",
+  "topics": [
+    "land_use",
+    "housing"
+  ],
+  "locations": [
+    {
+      "text": "1350 N Western Ave, Los Angeles, CA",
+      "lat": 34.095612,
+      "lon": -118.309173,
+      "neighborhood": "East Hollywood"
+    }
+  ],
+  "details": {
+    "case_numbers": [
+      "CPC-2025-5792-DB-PR"
+    ],
+    "council_district": 13,
+    "plan_area": "Hollywood",
+    "applicant": "Georgetown 1350 Western, LLC",
+    "action": "density bonus and project review"
+  },
+  "flag": {
+    "reason": "250 apartments in East Hollywood."
+  }
 }

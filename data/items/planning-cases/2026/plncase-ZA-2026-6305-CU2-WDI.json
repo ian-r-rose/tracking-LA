@@ -8,5 +8,29 @@
   "urls": [
     "https://planning.lacity.gov/pdiscaseinfo/caseNumber/ZA-2026-6305-CU2-WDI",
     "https://planning.lacity.gov/pdiscaseinfo/caseNumber/ENV-2026-6306-EAF"
-  ]
+  ],
+  "summary": "A new two-story commercial building with two levels of underground parking at 1083 N Manzanita St in Hollywood. The application was filed and has not been decided.",
+  "topics": [
+    "land_use"
+  ],
+  "locations": [
+    {
+      "text": "1083 N Manzanita St, Los Angeles, CA",
+      "lat": 34.092747,
+      "lon": -118.281435,
+      "neighborhood": "Silver Lake"
+    }
+  ],
+  "details": {
+    "case_numbers": [
+      "ZA-2026-6305-CU2-WDI",
+      "ENV-2026-6306-EAF"
+    ],
+    "council_district": 13,
+    "plan_area": "Hollywood",
+    "action": "new commercial development"
+  },
+  "flag": {
+    "reason": "New commercial building in Silver Lake."
+  }
 }

@@ -8,5 +8,106 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-02-council-2-v2.pdf",
     "https://lms.lacity.gov/files/26-4118-S13"
-  ]
+  ],
+  "summary": "Council is asked to designate 15 locations in Council District 5 for enforcement against sitting, lying, sleeping or storing personal property in the public right-of-way. Each location is tied to a school, daycare or public-safety site, and departments would post notices before enforcement begins.",
+  "topics": [
+    "public_safety"
+  ],
+  "locations": [
+    {
+      "text": "3734 Overland Ave, Los Angeles, CA",
+      "lat": 34.020361,
+      "lon": -118.408172,
+      "neighborhood": "Palms"
+    },
+    {
+      "text": "10401 Venice Blvd, Los Angeles, CA",
+      "lat": 34.020558,
+      "lon": -118.404094,
+      "neighborhood": "Palms"
+    },
+    {
+      "text": "8511 Beverly Pl, Los Angeles, CA",
+      "lat": 34.076662,
+      "lon": -118.376779,
+      "neighborhood": "Beverly Grove"
+    },
+    {
+      "text": "989 S St Andrews Pl, Los Angeles, CA",
+      "lat": 34.052991,
+      "lon": -118.311219,
+      "neighborhood": "Koreatown"
+    },
+    {
+      "text": "10525 Venice Blvd, Los Angeles, CA",
+      "lat": 34.019639,
+      "lon": -118.405144,
+      "neighborhood": "Palms"
+    },
+    {
+      "text": "10860 Santa Monica Blvd, Los Angeles, CA",
+      "lat": 34.049481,
+      "lon": -118.436834,
+      "neighborhood": "West Los Angeles"
+    },
+    {
+      "text": "11043 W Pico Blvd, Los Angeles, CA",
+      "lat": 34.037714,
+      "lon": -118.433719,
+      "neighborhood": "West Los Angeles"
+    },
+    {
+      "text": "La Cienega Blvd & Beverly Blvd, Los Angeles, CA",
+      "lat": 34.076043,
+      "lon": -118.3766,
+      "neighborhood": "Beverly Grove"
+    },
+    {
+      "text": "Orlando Blvd & Beverly Blvd, Los Angeles, CA",
+      "lat": 34.076061,
+      "lon": -118.373157,
+      "neighborhood": "Beverly Grove"
+    },
+    {
+      "text": "8700 Beverly Blvd, Los Angeles, CA"
+    },
+    {
+      "text": "110 N George Burns Rd, Los Angeles, CA",
+      "lat": 34.074478,
+      "lon": -118.381596,
+      "neighborhood": "Beverly Grove"
+    },
+    {
+      "text": "8723 W Alden Dr, Los Angeles, CA",
+      "lat": 34.075356,
+      "lon": -118.383095,
+      "neighborhood": "Beverly Grove"
+    },
+    {
+      "text": "8575 W 3rd St, Los Angeles, CA",
+      "lat": 34.073646,
+      "lon": -118.379012,
+      "neighborhood": "Beverly Grove"
+    },
+    {
+      "text": "444 S San Vicente Blvd, Los Angeles, CA",
+      "lat": 34.070128,
+      "lon": -118.375511,
+      "neighborhood": "Beverly Grove"
+    },
+    {
+      "text": "350 La Cienega Blvd, Los Angeles, CA",
+      "lat": 34.077239,
+      "lon": -118.376551,
+      "neighborhood": "Beverly Grove"
+    }
+  ],
+  "details": {
+    "council_file": "26-4118-S13",
+    "council_district": 5,
+    "action": "designate locations for enforcement under LAMC 41.18"
+  },
+  "flag": {
+    "reason": "Includes a site in Koreatown."
+  }
 }

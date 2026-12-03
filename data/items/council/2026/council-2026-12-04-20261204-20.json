@@ -8,5 +8,14 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-04-council-v1.pdf",
     "https://lms.lacity.gov/files/26-1695"
-  ]
+  ],
+  "summary": "Council is asked to ratify the Mayor's November 29, 2026 declaration of a local emergency over the 2026–2027 El Niño event. The time limit for Council action on the declaration ends December 4.",
+  "topics": [
+    "public_safety"
+  ],
+  "locations": [],
+  "details": {
+    "council_file": "26-1695",
+    "action": "ratify Mayor's declaration of local emergency"
+  }
 }

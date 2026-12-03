@@ -8,5 +8,24 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-02-council-2-v2.pdf",
     "https://lms.lacity.gov/files/26-1651"
-  ]
+  ],
+  "summary": "The council is asked to approve the final parcel map for 6607 North Newcastle Avenue, along with its subdivision improvement agreement. The subdivider paid a $9,064.00 processing fee and no additional city funds are needed.",
+  "topics": [
+    "land_use"
+  ],
+  "locations": [
+    {
+      "text": "6607 North Newcastle Avenue, Los Angeles, CA",
+      "lat": 34.190403,
+      "lon": -118.52536,
+      "neighborhood": "Reseda"
+    }
+  ],
+  "details": {
+    "council_file": "26-1651",
+    "council_district": 4,
+    "applicant": "David Dequa",
+    "action": "final parcel map approval",
+    "amount": "$9,064.00"
+  }
 }

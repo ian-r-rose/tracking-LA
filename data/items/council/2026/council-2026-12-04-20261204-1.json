@@ -8,5 +8,14 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-04-council-v1.pdf",
     "https://lms.lacity.gov/files/25-0747"
-  ]
+  ],
+  "summary": "The council is asked to receive and file the City Attorney's report on a proposed ordinance requiring law enforcement officers to display identification and intervene when they see misconduct, including the city's authority to require other agencies to comply.",
+  "topics": [
+    "public_safety"
+  ],
+  "locations": [],
+  "details": {
+    "council_file": "25-0747",
+    "action": "note and file City Attorney report"
+  }
 }

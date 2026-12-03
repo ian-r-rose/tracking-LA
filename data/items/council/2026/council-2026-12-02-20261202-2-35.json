@@ -8,5 +8,16 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-02-council-2-v2.pdf",
     "https://lms.lacity.gov/files/26-0069"
-  ]
+  ],
+  "summary": "The council is asked to direct the Community Investment Department to continue and expand short-term aid for small businesses hurt by economic conditions. It would also shift about $2.37 million in federal COVID-era CDBG-CV funds into a $2 million microenterprise grant program.",
+  "topics": [
+    "budget",
+    "other"
+  ],
+  "locations": [],
+  "details": {
+    "council_file": "26-0069",
+    "amount": "$2,373,622.24",
+    "action": "reprogram CDBG-CV funds for microenterprise grants"
+  }
 }

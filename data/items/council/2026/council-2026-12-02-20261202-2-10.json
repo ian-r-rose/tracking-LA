@@ -8,5 +8,15 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-02-council-2-v2.pdf",
     "https://lms.lacity.gov/files/26-0900-S19"
-  ]
+  ],
+  "summary": "The council will hear protests against the proposed improvement and maintenance of the Wilshire Boulevard and Bronson Avenue Lighting District. Ballots are tabulated December 3, 2026, and the final ordinance is set for January 12, 2027.",
+  "topics": [
+    "other"
+  ],
+  "locations": [],
+  "details": {
+    "council_file": "26-0900-S19",
+    "council_district": 13,
+    "action": "hearing of protests (Proposition 218)"
+  }
 }

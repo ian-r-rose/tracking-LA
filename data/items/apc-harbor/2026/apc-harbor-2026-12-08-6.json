@@ -8,5 +8,25 @@
   "urls": [
     "https://planning.lacity.gov/dcpapi2/meetings/document/81821",
     "https://planning.lacity.gov/plndoc/Staff_Reports/2026/12-08-2026/DIR_2024_4351__12.08.26__Commission_Packet.pdf"
-  ]
+  ],
+  "summary": "The Harbor commission is reconsidering an appeal over permits for open storage and truck and trailer parking at 832 North Dominguez Avenue in Wilmington. A court ordered the commission to deny the appeal and reinstate the permits.",
+  "topics": [
+    "land_use"
+  ],
+  "locations": [
+    {
+      "text": "832 N Dominguez Ave, Los Angeles, CA",
+      "lat": 33.781066,
+      "lon": -118.251381,
+      "neighborhood": "Wilmington"
+    }
+  ],
+  "details": {
+    "case_numbers": [
+      "DIR-2024-4351-BSA-1A"
+    ],
+    "council_district": 15,
+    "plan_area": "Wilmington – Harbor City",
+    "action": "appeal of Planning Director determination on LADBS permits"
+  }
 }

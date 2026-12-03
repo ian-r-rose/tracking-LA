@@ -8,5 +8,17 @@
   "urls": [
     "https://planning.lacity.gov/dcpapi2/meetings/document/81823",
     "https://planning.lacity.gov/plndoc/Staff_Reports/2026/12-10-2026/CPC_2026_4767.pdf"
-  ]
+  ],
+  "summary": "The Planning Commission would recommend that the City Council adopt citywide objective design standards for eligible multifamily buildings and accessory dwelling units in Historic Preservation Overlay Zones, along with related technical code changes.",
+  "topics": [
+    "land_use"
+  ],
+  "locations": [],
+  "details": {
+    "case_numbers": [
+      "CPC-2026-4767-CA"
+    ],
+    "plan_area": "Citywide",
+    "action": "code amendment for objective design standards in HPOZs"
+  }
 }

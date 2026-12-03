@@ -8,5 +8,18 @@
   "urls": [
     "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=25602",
     "https://dpwlacity.primegov.com/api/compilemeetingattachmenthistory/historyattachment/?historyId=572629ab-5ab1-4317-afc1-612740b5603d"
-  ]
+  ],
+  "summary": "The Board of Public Works is asked to approve a $27,365.17 Authority for Expenditure to pay Allium US Holding LLC for a one-year onsite license to online engineering codes, standards and related services. The license covers December 20, 2026 through December 19, 2027, and is paid from the Sewer Construction & Maintenance Fund.",
+  "topics": [
+    "budget"
+  ],
+  "locations": [],
+  "details": {
+    "case_numbers": [
+      "BPW-2026-0643"
+    ],
+    "action": "Authority for Expenditure",
+    "amount": "$27,365.17",
+    "bureau": "Bureau of Engineering"
+  }
 }

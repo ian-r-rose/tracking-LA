@@ -8,5 +8,22 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-02-council-2-v2.pdf",
     "https://lms.lacity.gov/files/26-1659"
-  ]
+  ],
+  "summary": "Council is asked to approve the final parcel map for property at 12870 West Walsh Avenue in Council District 11, owned by Hallie and Joseph Perez.",
+  "topics": [
+    "land_use"
+  ],
+  "locations": [
+    {
+      "text": "12870 W Walsh Ave, Los Angeles, CA",
+      "lat": 33.987128,
+      "lon": -118.429443,
+      "neighborhood": "Del Rey"
+    }
+  ],
+  "details": {
+    "council_file": "26-1659",
+    "council_district": 11,
+    "action": "approve final parcel map"
+  }
 }

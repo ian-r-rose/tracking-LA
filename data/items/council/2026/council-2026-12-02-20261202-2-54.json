@@ -8,5 +8,20 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-02-council-2-v2.pdf",
     "https://lms.lacity.gov/files/25-0006-S38"
-  ]
+  ],
+  "summary": "The Council would commit up to half of the City's share of property tax growth from a proposed Pacific Palisades Disaster Recovery District for up to 25 years, and start the steps to form the district, contingent on County participation. The district would fund rebuilding public infrastructure in the Palisades Fire Disaster Area.",
+  "topics": [
+    "budget",
+    "other"
+  ],
+  "locations": [
+    {
+      "text": "Pacific Palisades, Los Angeles, CA"
+    }
+  ],
+  "details": {
+    "council_district": 11,
+    "council_file": "25-0006-S38",
+    "action": "formation of disaster recovery district and infrastructure financing plan"
+  }
 }

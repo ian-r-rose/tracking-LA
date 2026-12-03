@@ -7,5 +7,29 @@
   "text": "[New City Planning case filing (application, not yet decided)]\nCase numbers: ENV-2026-5948-EAF\nAddress: 201 N CARONDELET ST\nFiled: 2026-11-13\nCouncil district: 13\nCommunity plan area: Westlake\nDescription: Small Lot Subdivision to create 4 units after demolishing 2 existing units.",
   "urls": [
     "https://planning.lacity.gov/pdiscaseinfo/caseNumber/ENV-2026-5948-EAF"
-  ]
+  ],
+  "summary": "A small lot subdivision at 201 N Carondelet St in Westlake that would create four units after demolishing two existing units. The application was filed and has not been decided.",
+  "topics": [
+    "land_use",
+    "housing"
+  ],
+  "locations": [
+    {
+      "text": "201 N Carondelet St, Los Angeles, CA",
+      "lat": 34.070257,
+      "lon": -118.274073,
+      "neighborhood": "Westlake"
+    }
+  ],
+  "details": {
+    "case_numbers": [
+      "ENV-2026-5948-EAF"
+    ],
+    "council_district": 13,
+    "plan_area": "Westlake",
+    "action": "small lot subdivision"
+  },
+  "flag": {
+    "reason": "Small lot subdivision in Westlake."
+  }
 }

@@ -8,5 +8,15 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-02-council-2-v2.pdf",
     "https://lms.lacity.gov/files/15-0989-S37"
-  ]
+  ],
+  "summary": "The council is asking Recreation and Parks to develop a City Activation Zone Program for the 2028 Olympics, with a budget, funding sources and quarterly reports. Several departments would also report on sponsorships and resources for it.",
+  "topics": [
+    "parks",
+    "other"
+  ],
+  "locations": [],
+  "details": {
+    "council_file": "15-0989-S37",
+    "action": "direct departments to develop program and report back"
+  }
 }

@@ -8,5 +8,29 @@
   "urls": [
     "https://planning.lacity.gov/pdiscaseinfo/caseNumber/ZA-2026-6262-CUB",
     "https://planning.lacity.gov/pdiscaseinfo/caseNumber/ENV-2026-6263-EAF"
-  ]
+  ],
+  "summary": "A request to allow full-line alcohol sales for off-site consumption at a new supermarket at 4044 N Eagle Rock Blvd in Northeast Los Angeles. The application was filed and has not been decided.",
+  "topics": [
+    "land_use"
+  ],
+  "locations": [
+    {
+      "text": "4044 N Eagle Rock Blvd, Los Angeles, CA",
+      "lat": 34.120356,
+      "lon": -118.228011,
+      "neighborhood": "Glassell Park"
+    }
+  ],
+  "details": {
+    "case_numbers": [
+      "ZA-2026-6262-CUB",
+      "ENV-2026-6263-EAF"
+    ],
+    "council_district": 1,
+    "plan_area": "Northeast Los Angeles",
+    "action": "CUB for off-site alcohol sales"
+  },
+  "flag": {
+    "reason": "Supermarket alcohol request in Glassell Park."
+  }
 }

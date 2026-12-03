@@ -8,5 +8,29 @@
   "urls": [
     "https://planning.lacity.gov/dcpapi2/meetings/document/81823",
     "https://planning.lacity.gov/plndoc/Staff_Reports/2026/12-10-2026/CPC_2026_1751.pdf"
-  ]
+  ],
+  "summary": "The Planning Commission is considering a General Plan change and zone change at 3251-3257 West 6th Street to allow continued office and medical clinic use in an existing four-story building. The work is interior only, with no changes to the building's footprint or exterior.",
+  "topics": [
+    "land_use"
+  ],
+  "locations": [
+    {
+      "text": "3251 W 6th St, Los Angeles, CA",
+      "lat": 34.063674,
+      "lon": -118.292996,
+      "neighborhood": "Koreatown"
+    }
+  ],
+  "details": {
+    "case_numbers": [
+      "CPC-2026-1751-GPA-ZC"
+    ],
+    "council_district": 10,
+    "plan_area": "Wilshire",
+    "applicant": "Mike Ascione and Ben Jarvis, Integrity Property Group",
+    "action": "General Plan Amendment and zone change"
+  },
+  "flag": {
+    "reason": "A General Plan and zone change in Koreatown."
+  }
 }

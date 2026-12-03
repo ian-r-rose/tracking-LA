@@ -25,5 +25,8 @@
     "applicant": "City of Los Angeles",
     "action": "community plan update and zoning ordinances",
     "council_file": "26-1355"
+  },
+  "flag": {
+    "reason": "Community plan update that rezones a whole community."
   }
 }

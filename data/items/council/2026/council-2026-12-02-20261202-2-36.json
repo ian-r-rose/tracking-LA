@@ -8,5 +8,19 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-02-council-2-v2.pdf",
     "https://lms.lacity.gov/files/26-0327"
-  ]
+  ],
+  "summary": "The council is asked to replace the Boyle Heights WorkSource Center operator with the Asian American Drug Abuse Program starting January 1, 2027. It would also approve the latest operator proposal results and extend three operator contracts through June 30, 2027.",
+  "topics": [
+    "other"
+  ],
+  "locations": [
+    {
+      "text": "Boyle Heights WorkSource Center"
+    }
+  ],
+  "details": {
+    "council_file": "26-0327",
+    "action": "replace operator, approve RFP results, extend contracts",
+    "applicant": "Asian American Drug Abuse Program"
+  }
 }

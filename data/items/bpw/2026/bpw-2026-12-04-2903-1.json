@@ -8,5 +8,13 @@
   "urls": [
     "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=25602",
     "https://dpwlacity.primegov.com/api/compilemeetingattachmenthistory/historyattachment/?historyId=984c1aab-c612-499b-bcdb-bc94e74f76a5"
-  ]
+  ],
+  "summary": "Board approval of a $91,639 authority for expenditure to pay South Coast Air Quality Management District fees and permits for asphalt plants and other facilities for fiscal 2026-27. This is a consent item.",
+  "topics": ["budget", "environment"],
+  "locations": [],
+  "details": {
+    "bureau": "Bureau of Street Services",
+    "amount": "$91,639",
+    "action": "authority for expenditure"
+  }
 }

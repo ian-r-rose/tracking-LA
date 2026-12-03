@@ -8,5 +8,29 @@
   "urls": [
     "https://planning.lacity.gov/dcpapi2/meetings/document/81824",
     "https://planning.lacity.gov/plndoc/Staff_Reports/2026/12-10-2026/DIR_2024_4402.pdf"
-  ]
+  ],
+  "summary": "Appeal of a Planning Director approval for a new 2,402 square-foot single-family home with a 489 square-foot ADU on an undeveloped lot at 3536 North Coy Drive in the Mulholland Scenic Corridor. The appeal challenges the CEQA exemption and the approval, which includes removing three protected Black Walnut trees.",
+  "topics": [
+    "land_use",
+    "housing",
+    "environment"
+  ],
+  "locations": [
+    {
+      "text": "3536 N Coy Dr, Los Angeles, CA",
+      "lat": 34.135226,
+      "lon": -118.445385,
+      "neighborhood": "Sherman Oaks"
+    }
+  ],
+  "details": {
+    "case_numbers": [
+      "DIR-2024-4402-DRB-SPPC-MSP-HCA-1A",
+      "ENV-2024-4403-CE"
+    ],
+    "council_district": 4,
+    "plan_area": "Sherman Oaks – Studio City",
+    "applicant": "Hassan Amirsadeghi, 3536 Coy Avenue, LLC",
+    "action": "appeal of Director of Planning determination"
+  }
 }

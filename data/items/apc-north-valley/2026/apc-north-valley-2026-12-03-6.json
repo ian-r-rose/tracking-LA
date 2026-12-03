@@ -8,5 +8,27 @@
   "urls": [
     "https://planning.lacity.gov/dcpapi2/meetings/document/81820",
     "https://planning.lacity.gov/plndoc/Staff_Reports/2026/12-03-2026/APCNV_2024_5552.pdf"
-  ]
+  ],
+  "summary": "A proposed rebuild of a fast food restaurant at 12860 N Encinitas Ave in Sylmar as a new 3,753 square-foot McDonald's with a 24-hour drive-through. It needs several exceptions and variances, including 19 parking spaces where 37 are required.",
+  "topics": [
+    "land_use"
+  ],
+  "locations": [
+    {
+      "text": "12860 N Encinitas Ave, Los Angeles, CA",
+      "lat": 34.303251,
+      "lon": -118.47798,
+      "neighborhood": "Sylmar"
+    }
+  ],
+  "details": {
+    "case_numbers": [
+      "APCNV-2024-5552-SPPE-ZV-CU2",
+      "ENV-2024-5553-CE"
+    ],
+    "council_district": 7,
+    "plan_area": "Sylmar",
+    "applicant": "Michael Sedlachek",
+    "action": "project exception, variance and conditional use"
+  }
 }

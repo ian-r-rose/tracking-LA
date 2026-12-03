@@ -8,5 +8,17 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-02-council-2-v2.pdf",
     "https://lms.lacity.gov/files/24-0213-S1"
-  ]
+  ],
+  "summary": "Council is asked to authorize the Bureau of Street Services to apply for Round 2 state grant funding from the Extreme Heat and Community Resilience Program for the Broadway Sur heat-resilient green corridor. A 501(c)(3) nonprofit may serve as co-applicant, and the Bureau must return to Council before accepting any grant agreement.",
+  "topics": [
+    "transportation",
+    "environment"
+  ],
+  "locations": [],
+  "details": {
+    "council_file": "24-0213-S1",
+    "council_district": 8,
+    "bureau": "Bureau of Street Services",
+    "action": "authorize grant application (Extreme Heat and Community Resilience Program)"
+  }
 }

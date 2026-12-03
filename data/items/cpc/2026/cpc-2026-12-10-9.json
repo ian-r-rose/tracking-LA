@@ -8,5 +8,30 @@
   "urls": [
     "https://planning.lacity.gov/dcpapi2/meetings/document/81823",
     "https://planning.lacity.gov/plndoc/Staff_Reports/2026/12-10-2026/CPC_2025_5714.pdf"
-  ]
+  ],
+  "summary": "The Planning Commission is considering a plan to replace a vacant four-story office building at 515-531 South Virgil Avenue with an eight-story self-storage building of about 252,873 square feet. The plan requires a General Plan Amendment, a zone change and a conditional use permit.",
+  "topics": [
+    "land_use",
+    "environment"
+  ],
+  "locations": [
+    {
+      "text": "515 S Virgil Ave, Los Angeles, CA",
+      "lat": 34.064937,
+      "lon": -118.287123,
+      "neighborhood": "Koreatown"
+    }
+  ],
+  "details": {
+    "case_numbers": [
+      "CPC-2025-5714-GPA-ZC-HD-CU2-PR"
+    ],
+    "council_district": 10,
+    "plan_area": "Wilshire",
+    "applicant": "Shatto Emet, QOZB, LP",
+    "action": "General Plan Amendment, zone change, conditional use permit and project review"
+  },
+  "flag": {
+    "reason": "A large self-storage building with a zone change in Koreatown."
+  }
 }

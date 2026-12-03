@@ -8,5 +8,29 @@
   "urls": [
     "https://planning.lacity.gov/pdiscaseinfo/caseNumber/ZA-2026-6266-CUB",
     "https://planning.lacity.gov/pdiscaseinfo/caseNumber/ENV-2026-6267-EAF"
-  ]
+  ],
+  "summary": "A request to allow full-line alcohol sales for on-site drinking with an existing restaurant at 1601 S Vermont Ave in South Los Angeles. The application was filed and has not been decided.",
+  "topics": [
+    "land_use"
+  ],
+  "locations": [
+    {
+      "text": "1601 S Vermont Ave, Los Angeles, CA",
+      "lat": 34.044179,
+      "lon": -118.291656,
+      "neighborhood": "Pico-Union"
+    }
+  ],
+  "details": {
+    "case_numbers": [
+      "ZA-2026-6266-CUB",
+      "ENV-2026-6267-EAF"
+    ],
+    "council_district": 1,
+    "plan_area": "South Los Angeles",
+    "action": "CUB for on-site alcohol sales"
+  },
+  "flag": {
+    "reason": "Restaurant alcohol request in Pico-Union."
+  }
 }

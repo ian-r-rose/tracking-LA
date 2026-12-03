@@ -8,5 +8,15 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-02-council-2-v2.pdf",
     "https://lms.lacity.gov/files/26-0900-S16"
-  ]
+  ],
+  "summary": "Council holds the required Proposition 218 public hearing on protests against the proposed improvement and maintenance assessment for the Selma Avenue and Argyle Avenue Street Lighting District. Ballots are tabulated December 3, and the final ordinance comes to Council on January 12, 2027.",
+  "topics": [
+    "other"
+  ],
+  "locations": [],
+  "details": {
+    "council_file": "26-0900-S16",
+    "council_district": 13,
+    "action": "hear protests (Proposition 218)"
+  }
 }

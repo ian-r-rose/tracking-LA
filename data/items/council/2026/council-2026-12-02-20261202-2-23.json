@@ -29,5 +29,8 @@
     "council_district": 1,
     "action": "removal from Rent Escrow Account Program",
     "council_file": "26-0005-S204"
+  },
+  "flag": {
+    "reason": "Rent Escrow item in Cypress Park."
   }
 }

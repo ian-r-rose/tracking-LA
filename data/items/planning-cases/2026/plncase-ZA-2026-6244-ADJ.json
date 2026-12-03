@@ -8,5 +8,29 @@
   "urls": [
     "https://planning.lacity.gov/pdiscaseinfo/caseNumber/ZA-2026-6244-ADJ",
     "https://planning.lacity.gov/pdiscaseinfo/caseNumber/ENV-2026-6245-EAF"
-  ]
+  ],
+  "summary": "A request to reduce a required setback at 421 N Boylston St in Westlake, in a CW zone. The application was filed and has not been decided.",
+  "topics": [
+    "land_use"
+  ],
+  "locations": [
+    {
+      "text": "421 N Boylston St, Los Angeles, CA",
+      "lat": 34.064234,
+      "lon": -118.25316,
+      "neighborhood": "Echo Park"
+    }
+  ],
+  "details": {
+    "case_numbers": [
+      "ZA-2026-6244-ADJ",
+      "ENV-2026-6245-EAF"
+    ],
+    "council_district": 1,
+    "plan_area": "Westlake",
+    "action": "adjustment for reduced setback"
+  },
+  "flag": {
+    "reason": "Setback adjustment in Echo Park."
+  }
 }

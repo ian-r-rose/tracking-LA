@@ -8,5 +8,14 @@
   "urls": [
     "https://planning.lacity.gov/pdiscaseinfo/caseNumber/CPC-2026-6297-CU3-ADJ-WDI",
     "https://planning.lacity.gov/pdiscaseinfo/caseNumber/ENV-2026-6298-EAF"
-  ]
+  ],
+  "summary": "A request for an athletic facility at a private school serving pre-K through 12 in Chatsworth - Porter Ranch, under a conditional use and adjustment. The filing lists no street address and has not been decided.",
+  "topics": ["land_use"],
+  "locations": [],
+  "details": {
+    "case_numbers": ["CPC-2026-6297-CU3-ADJ-WDI", "ENV-2026-6298-EAF"],
+    "council_district": 12,
+    "plan_area": "Chatsworth - Porter Ranch",
+    "action": "conditional use and adjustment for school athletic facility"
+  }
 }

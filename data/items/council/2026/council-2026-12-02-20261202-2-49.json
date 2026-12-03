@@ -8,5 +8,14 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-02-council-2-v2.pdf",
     "https://lms.lacity.gov/files/11-1019"
-  ]
+  ],
+  "summary": "The council is asked to revive an expired file on a regional governance system for Neighborhood Councils, including shared administration and resources, and restore it to its last legislative status.",
+  "topics": [
+    "other"
+  ],
+  "locations": [],
+  "details": {
+    "council_file": "11-1019",
+    "action": "reactivate expired council file"
+  }
 }

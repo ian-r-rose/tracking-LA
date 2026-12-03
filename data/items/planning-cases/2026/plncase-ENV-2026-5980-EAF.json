@@ -7,5 +7,29 @@
   "text": "[New City Planning case filing (application, not yet decided)]\nCase numbers: ENV-2026-5980-EAF\nAddress: 146 N BERENDO ST\nFiled: 2026-11-16\nCouncil district: 10\nCommunity plan area: Wilshire\nDescription: Project Compliance Major for - 8 subdivided homes on a 7,500 Sq. Ft. lot in the R3-1 zone per SB684.",
   "urls": [
     "https://planning.lacity.gov/pdiscaseinfo/caseNumber/ENV-2026-5980-EAF"
-  ]
+  ],
+  "summary": "An application to subdivide a 7,500 square-foot lot at 146 N Berendo St into eight homes under SB 684. The application was filed and has not been decided.",
+  "topics": [
+    "land_use",
+    "housing"
+  ],
+  "locations": [
+    {
+      "text": "146 N Berendo St, Los Angeles, CA",
+      "lat": 34.073559,
+      "lon": -118.294124,
+      "neighborhood": "Koreatown"
+    }
+  ],
+  "details": {
+    "case_numbers": [
+      "ENV-2026-5980-EAF"
+    ],
+    "council_district": 10,
+    "plan_area": "Wilshire",
+    "action": "project compliance (SB 684)"
+  },
+  "flag": {
+    "reason": "Eight-home subdivision in Koreatown."
+  }
 }

@@ -115,6 +115,12 @@
   "lon": -118.58852,
   "score": 100
  },
+ "10401 Venice Blvd": {
+  "address": "10401 W VENICE BLVD, 90034",
+  "lat": 34.020558,
+  "lon": -118.404094,
+  "score": 99.06
+ },
  "10401 Venice Boulevard": {
   "address": "10401 W VENICE BLVD, 90034",
   "lat": 34.020558,
@@ -144,6 +150,12 @@
   "lat": 33.985803,
   "lon": -118.292647,
   "score": 100
+ },
+ "10525 Venice Blvd": {
+  "address": "10525 W VENICE BLVD, 90232",
+  "lat": 34.019639,
+  "lon": -118.405144,
+  "score": 99.06
  },
  "10525 Venice Boulevard": {
   "address": "10525 W VENICE BLVD, 90232",
@@ -217,6 +229,12 @@
   "lon": -118.281435,
   "score": 100
  },
+ "1083 N Manzanita St": {
+  "address": "1083 N MANZANITA ST, 90029",
+  "lat": 34.092747,
+  "lon": -118.281435,
+  "score": 100
+ },
  "10845 W WOODBINE ST": {
   "address": "10845 W WOODBINE ST, 90034",
   "lat": 34.024265,
@@ -228,6 +246,12 @@
   "lat": 34.267348,
   "lon": -118.446488,
   "score": 100
+ },
+ "10860 Santa Monica Blvd": {
+  "address": "10860 W SANTA MONICA BLVD, 90025",
+  "lat": 34.049481,
+  "lon": -118.436834,
+  "score": 99.06
  },
  "10860 Santa Monica Boulevard": {
   "address": "10860 W SANTA MONICA BLVD, 90025",
@@ -247,6 +271,12 @@
   "lon": -118.432082,
   "score": 100
  },
+ "110 N George Burns Rd": {
+  "address": "110 S GEORGE BURNS ROAD, 90048",
+  "lat": 34.074478,
+  "lon": -118.381596,
+  "score": 92.78
+ },
  "110 North George Burns Road": {
   "address": "110 S GEORGE BURNS ROAD, 90048",
   "lat": 34.074478,
@@ -264,6 +294,12 @@
   "lat": 34.090933,
   "lon": -118.29169,
   "score": 97.59
+ },
+ "11043 W Pico Blvd": {
+  "address": "11043 W PICO BLVD, 90064",
+  "lat": 34.037714,
+  "lon": -118.433719,
+  "score": 100
  },
  "11043 West Pico Boulevard": {
   "address": "11043 W PICO BLVD, 90064",
@@ -289,6 +325,12 @@
   "address": "11151 W CAMARILLO ST, 91602",
   "lat": 34.157715,
   "lon": -118.373814,
+  "score": 100
+ },
+ "11200 W Dona Lola Dr": {
+  "address": "11200 W DONA LOLA DR, 91604",
+  "lat": 34.133596,
+  "lon": -118.375526,
   "score": 100
  },
  "11200 West Dona Lola Drive": {
@@ -650,6 +692,18 @@
   "address": "12831 W MACLAY ST, 91342",
   "lat": 34.304329,
   "lon": -118.412662,
+  "score": 100
+ },
+ "12860 N Encinitas Ave": {
+  "address": "12860 N ENCINITAS AVE, 91342",
+  "lat": 34.303251,
+  "lon": -118.47798,
+  "score": 100
+ },
+ "12870 W Walsh Ave": {
+  "address": "12870 W WALSH AVE, 90066",
+  "lat": 33.987128,
+  "lon": -118.429443,
   "score": 100
  },
  "12870 West Walsh Avenue": {
@@ -1015,6 +1069,12 @@
   "lon": -118.254807,
   "score": 92.94
  },
+ "1489 W Sunset Blvd": {
+  "address": "1489 W SUNSET BLVD, 90026",
+  "lat": 34.075732,
+  "lon": -118.254807,
+  "score": 100
+ },
  "1489 West Sunset Boulevard": {
   "address": "1489 W SUNSET BLVD, 90026",
   "lat": 34.075732,
@@ -1043,6 +1103,12 @@
   "address": "15027 W VENTURA BLVD, 91403",
   "lat": 34.152945,
   "lon": -118.460519,
+  "score": 100
+ },
+ "15028 W Nordhoff St": {
+  "address": "15028 W NORDHOFF ST, 91343",
+  "lat": 34.235411,
+  "lon": -118.459522,
   "score": 100
  },
  "1510 SAN PABLO ST": {
@@ -1122,6 +1188,12 @@
   "lat": 34.044179,
   "lon": -118.291656,
   "score": 82.86
+ },
+ "1601 S Vermont Ave": {
+  "address": "1601 S VERMONT AVE, 90006",
+  "lat": 34.044179,
+  "lon": -118.291656,
+  "score": 100
  },
  "1606 Cotner Ave": {
   "address": "1606 S COTNER AVE, 90025",
@@ -1320,6 +1392,12 @@
   "lat": 34.04058,
   "lon": -118.559492,
   "score": 99.06
+ },
+ "1767 N Vermont Ave": {
+  "address": "1767 N VERMONT AVE, 90027",
+  "lat": 34.103014,
+  "lon": -118.291843,
+  "score": 100
  },
  "17917 W CHASE ST": {
   "address": "17917 W CHASE ST, 91325",
@@ -2246,6 +2324,12 @@
   "lon": -118.26069,
   "score": 100
  },
+ "3251 W 6th St": {
+  "address": "3251 W 6TH ST, 90020",
+  "lat": 34.063674,
+  "lon": -118.292996,
+  "score": 100
+ },
  "3278 West Wilshire Boulevard": {
   "address": "3278 W WILSHIRE BLVD, 90010",
   "lat": 34.061718,
@@ -2318,6 +2402,12 @@
   "lon": -118.298969,
   "score": 100
  },
+ "350 La Cienega Blvd": {
+  "address": "350 N LA CIENEGA BLVD, 90048",
+  "lat": 34.077239,
+  "lon": -118.376551,
+  "score": 99.06
+ },
  "350 La Cienega Boulevard": {
   "address": "350 N LA CIENEGA BLVD, 90048",
   "lat": 34.077239,
@@ -2329,6 +2419,12 @@
   "lat": 34.065577,
   "lon": -118.20213,
   "score": 99.06
+ },
+ "3536 N Coy Dr": {
+  "address": "3536 N COY DR, 91423",
+  "lat": 34.135226,
+  "lon": -118.445385,
+  "score": 100
  },
  "354 N ENTRADA DR": {
   "address": "354 E ENTRADA DR, 90402",
@@ -2413,6 +2509,12 @@
   "lat": 34.019627,
   "lon": -118.324946,
   "score": 100
+ },
+ "3734 Overland Ave": {
+  "address": "3734 S OVERLAND AVE, 90034",
+  "lat": 34.020361,
+  "lon": -118.408172,
+  "score": 99.06
  },
  "3734 Overland Avenue": {
   "address": "3734 S OVERLAND AVE, 90034",
@@ -2564,6 +2666,12 @@
   "lon": -118.228011,
   "score": 100
  },
+ "4044 N Eagle Rock Blvd": {
+  "address": "4044 N EAGLE ROCK BLVD, 90065",
+  "lat": 34.120356,
+  "lon": -118.228011,
+  "score": 100
+ },
  "4047 East Chevy Chase Drive": {
   "address": "4047 E CHEVY CHASE DR, 90039",
   "lat": 34.133478,
@@ -2654,6 +2762,12 @@
   "lon": -118.25316,
   "score": 100
  },
+ "421 N Boylston St": {
+  "address": "421 N BOYLSTON ST, 90012",
+  "lat": 34.064234,
+  "lon": -118.25316,
+  "score": 100
+ },
  "423 N HOOVER ST A-D": {
   "address": "423 N HOOVER ST, 90004",
   "lat": 34.078511,
@@ -2706,6 +2820,12 @@
   "address": "4416 S SAN PEDRO ST, 90011",
   "lat": 34.003377,
   "lon": -118.269559,
+  "score": 100
+ },
+ "444 S San Vicente Blvd": {
+  "address": "444 S SAN VICENTE BLVD, 90048",
+  "lat": 34.070128,
+  "lon": -118.375511,
   "score": 100
  },
  "444 South Harbor Boulevard, San Pedro": {
@@ -2907,6 +3027,12 @@
   "lon": -118.469533,
   "score": 100
  },
+ "515 S Virgil Ave": {
+  "address": "515 S VIRGIL AVE, 90020",
+  "lat": 34.064937,
+  "lon": -118.287123,
+  "score": 100
+ },
  "5158 W HOLLYWOOD BLVD": {
   "address": "5158 W HOLLYWOOD BLVD, 90027",
   "lat": 34.101687,
@@ -3031,6 +3157,12 @@
   "address": "549 S CERES AVE, 90013",
   "lat": 34.04074,
   "lon": -118.240635,
+  "score": 100
+ },
+ "5500 N Melvin Ave": {
+  "address": "5500 N MELVIN AVE, 91356",
+  "lat": 34.170625,
+  "lon": -118.559273,
   "score": 100
  },
  "5500 North Melvin Avenue": {
@@ -3930,6 +4062,12 @@
   "lon": -118.217821,
   "score": 92.78
  },
+ "832 N Dominguez Ave": {
+  "address": "832 N DOMINGUEZ AVE, 90744",
+  "lat": 33.781066,
+  "lon": -118.251381,
+  "score": 100
+ },
  "832 North Dominguez Avenue": {
   "address": "832 N DOMINGUEZ AVE, 90744",
   "lat": 33.781066,
@@ -3984,6 +4122,12 @@
   "lon": -118.291407,
   "score": 97.59
  },
+ "8511 Beverly Pl": {
+  "address": "8511 W BEVERLY PL, 90048",
+  "lat": 34.076662,
+  "lon": -118.376779,
+  "score": 99.06
+ },
  "8511 Beverly Place": {
   "address": "8511 W BEVERLY PL, 90048",
   "lat": 34.076662,
@@ -3994,6 +4138,12 @@
   "address": "8560 W RIDPATH DR, 90046",
   "lat": 34.105491,
   "lon": -118.378401,
+  "score": 100
+ },
+ "8575 W 3rd St": {
+  "address": "8575 W 3RD ST, 90048",
+  "lat": 34.073646,
+  "lon": -118.379012,
   "score": 100
  },
  "8575 West 3rd Street": {
@@ -4026,11 +4176,23 @@
   "lon": -118.527399,
   "score": 100
  },
+ "8700 Beverly Blvd": {
+  "address": "8700 W BEVERLYWOOD ST, 90034",
+  "lat": 34.037004,
+  "lon": -118.381011,
+  "score": 77.91
+ },
  "8700 Beverly Boulevard": {
   "address": "8700 W BEVERLYWOOD ST, 90034",
   "lat": 34.037004,
   "lon": -118.381011,
   "score": 77.91
+ },
+ "8723 W Alden Dr": {
+  "address": "8723 W ALDEN DR, 90048",
+  "lat": 34.075356,
+  "lon": -118.383095,
+  "score": 100
  },
  "8723 West Alden Drive": {
   "address": "8723 W ALDEN DR, 90048",
@@ -4216,6 +4378,12 @@
   "lon": -118.432642,
   "score": 100
  },
+ "989 S St Andrews Pl": {
+  "address": "989 S ST ANDREWS PL, 90019",
+  "lat": 34.052991,
+  "lon": -118.311219,
+  "score": 100
+ },
  "989 South St. Andrews Place": {
   "address": "989 S ST ANDREWS PL, 90019",
   "lat": 34.052991,
@@ -4283,6 +4451,7 @@
  "Berths 195-200A, Port of": null,
  "Berths 195-200A, Port of Los Angeles": null,
  "Boyle Heights": null,
+ "Boyle Heights WorkSource Center": null,
  "Branford Park, 13306 Branford Street": {
   "address": "13306 W BRANFORD ST, 91331",
   "lat": 34.233563,
@@ -4430,6 +4599,7 @@
  "Echo Park Boathouse Café": null,
  "El Pueblo de Los Angeles Historical Monument": null,
  "El Pueblo de Los Angeles Historical Monument (Olvera Street)": null,
+ "El Pueblo de Los Angeles Historical Monument, 125 Paseo de la Plaza": null,
  "El Sobrante Landfill": null,
  "Elysian Reservoir": null,
  "Figueroa Junction-Halldale Receiving Station": null,
@@ -4577,6 +4747,12 @@
  "LA River Greenway, Studio City": null,
  "LADWP Water Quality Lab": null,
  "LADWP West Valley District Yard": null,
+ "La Cienega Blvd & Beverly Blvd": {
+  "address": "N LA CIENEGA BLVD & W BEVERLY BLVD, 90048",
+  "lat": 34.076043,
+  "lon": -118.3766,
+  "score": 98.18
+ },
  "La Cienega Boulevard & Beverly Boulevard": {
   "address": "N LA CIENEGA BLVD & W BEVERLY BLVD, 90048",
   "lat": 34.076043,
@@ -4687,6 +4863,12 @@
   "score": 98.18
  },
  "Olvera Street": null,
+ "Orlando Blvd & Beverly Blvd": {
+  "address": "N ORLANDO AVE & W BEVERLY BLVD, 90048",
+  "lat": 34.076061,
+  "lon": -118.373157,
+  "score": 95.91
+ },
  "Orlando Boulevard & Beverly Boulevard": {
   "address": "N ORLANDO AVE & W BEVERLY BLVD, 90048",
   "lat": 34.076061,
@@ -4722,6 +4904,7 @@
  },
  "Pacific Blvd & I-110": null,
  "Pacific Community Police Station": null,
+ "Pacific Palisades": null,
  "Pacoima Lifestyle Center": null,
  "Pacoima Metrolink Station and Mobility Hub": null,
  "Palisades Recreation Park": null,

@@ -7,5 +7,28 @@
   "text": "[New City Planning case filing (application, not yet decided)]\nCase numbers: ENV-2026-5859-EAF\nAddress: 1489 W SUNSET BLVD 1-5\nFiled: 2026-11-10\nCouncil district: 13\nCommunity plan area: Silver Lake - Echo Park - Elysian Valley\nDescription: A MPA for the sale and dispensing of beer & wine only for on-site consumption in conjunction with a new restaurant within combined units #F-G under approved ZA-2018-6417-MCUP-CU.",
   "urls": [
     "https://planning.lacity.gov/pdiscaseinfo/caseNumber/ENV-2026-5859-EAF"
-  ]
+  ],
+  "summary": "A new application to allow beer and wine sales for on-site drinking at a new restaurant at 1489 W Sunset Blvd in the Silver Lake area. The application was filed and has not been decided.",
+  "topics": [
+    "land_use"
+  ],
+  "locations": [
+    {
+      "text": "1489 W Sunset Blvd, Los Angeles, CA",
+      "lat": 34.075732,
+      "lon": -118.254807,
+      "neighborhood": "Echo Park"
+    }
+  ],
+  "details": {
+    "case_numbers": [
+      "ENV-2026-5859-EAF"
+    ],
+    "council_district": 13,
+    "plan_area": "Silver Lake - Echo Park - Elysian Valley",
+    "action": "beer and wine on-site sale request"
+  },
+  "flag": {
+    "reason": "New restaurant alcohol request in Echo Park."
+  }
 }

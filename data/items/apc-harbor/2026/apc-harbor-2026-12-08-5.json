@@ -7,5 +7,16 @@
   "text": "CLOSED SESSION\n\n  The Commission may recess to Closed Session, pursuant to Government Code Section 54956.9(d)(1), to\n  confer with its legal counsel relative to the case entitled JE Real Estate Holding Company, LLC v. City of\n  Los Angeles, Los Angeles Superior Court Case No. 25STCP02924.",
   "urls": [
     "https://planning.lacity.gov/dcpapi2/meetings/document/81821"
-  ]
+  ],
+  "summary": "The Harbor commission may meet in closed session with its legal counsel about a pending lawsuit over the Dominguez Avenue storage permits.",
+  "topics": [
+    "other"
+  ],
+  "locations": [],
+  "details": {
+    "case_numbers": [
+      "25STCP02924"
+    ],
+    "action": "closed session with legal counsel on pending litigation"
+  }
 }

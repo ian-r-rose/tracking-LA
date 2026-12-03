@@ -8,5 +8,27 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-02-council-2-v2.pdf",
     "https://lms.lacity.gov/files/26-1676"
-  ]
+  ],
+  "summary": "Council is asked to move $500,000 in redevelopment funds (AB 1290) into a Cultural Affairs trust account for operating and maintaining the Canoga Park Arts Hub, and to set up that account to accept donations for it. The motion also requires the Mayor's approval.",
+  "topics": [
+    "budget",
+    "other"
+  ],
+  "locations": [
+    {
+      "text": "Madrid Theatre"
+    },
+    {
+      "text": "Taxco Theater"
+    },
+    {
+      "text": "Canoga Park Youth Arts Center"
+    }
+  ],
+  "details": {
+    "council_file": "26-1676",
+    "council_district": 3,
+    "action": "appropriate funds for arts venue operations and maintenance",
+    "amount": "$500,000"
+  }
 }

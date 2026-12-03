@@ -8,5 +8,28 @@
   "urls": [
     "https://planning.lacity.gov/dcpapi2/meetings/document/81820",
     "https://planning.lacity.gov/plndoc/Staff_Reports/2026/12-03-2026/APCNV_2023_6836.pdf"
-  ]
+  ],
+  "summary": "A zone change to allow eight condominiums on the site of two existing homes at 15028–15042 W Nordhoff St in the Mission Hills – Panorama City – North Hills area.",
+  "topics": [
+    "land_use",
+    "housing"
+  ],
+  "locations": [
+    {
+      "text": "15028 W Nordhoff St, Los Angeles, CA",
+      "lat": 34.235411,
+      "lon": -118.459522,
+      "neighborhood": "North Hills"
+    }
+  ],
+  "details": {
+    "case_numbers": [
+      "APCNV-2023-6836-ZC-HCA",
+      "ENV-2023-6837-HES"
+    ],
+    "council_district": 6,
+    "plan_area": "Mission Hills – Panorama City – North Hills",
+    "applicant": "Anahit Dokhonyan, 15032 Nordhoff Trust",
+    "action": "zone change"
+  }
 }

@@ -8,5 +8,33 @@
   "urls": [
     "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=25602",
     "https://dpwlacity.primegov.com/api/compilemeetingattachmenthistory/historyattachment/?historyId=8041526a-addd-42ad-bec5-5d840276ef44"
-  ]
+  ],
+  "summary": "The Board would terminate the city's construction contract with Access Pacific, Inc. for the Broadway pedestrian improvements from 4th to 6th Street. It would also approve Change Order No. 8 for $623,154.16 to settle termination claims and Change Order No. 9, a net deduction of $8,487,647.44, to close out the contract.",
+  "topics": [
+    "transportation",
+    "budget"
+  ],
+  "locations": [
+    {
+      "text": "Broadway & 4th St, Los Angeles, CA",
+      "lat": 34.049529,
+      "lon": -118.249371,
+      "neighborhood": "Downtown"
+    },
+    {
+      "text": "Broadway & 6th St, Los Angeles, CA",
+      "lat": 34.046649,
+      "lon": -118.252044,
+      "neighborhood": "Downtown"
+    }
+  ],
+  "details": {
+    "council_district": 14,
+    "bureau": "Bureau of Engineering",
+    "amount": "$623,154.16",
+    "action": "contract termination and change orders"
+  },
+  "flag": {
+    "reason": "Broadway pedestrian improvements in Downtown, terminated with large change orders."
+  }
 }

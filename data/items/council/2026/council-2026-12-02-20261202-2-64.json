@@ -8,5 +8,21 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-02-council-2-v2.pdf",
     "https://lms.lacity.gov/files/14-1174-S89"
-  ]
+  ],
+  "summary": "Council is asked to decline extending the Reseda Theatre development agreement, which expires December 31, 2026, and to begin terminating it. The motion also directs up to $4.3 million in AB 1290 redevelopment funds to the Cultural Affairs trust for the theatre's redevelopment and restoration.",
+  "topics": [
+    "budget",
+    "other"
+  ],
+  "locations": [
+    {
+      "text": "Reseda Theatre"
+    }
+  ],
+  "details": {
+    "council_file": "14-1174-S89",
+    "council_district": 3,
+    "action": "decline agreement extension, terminate agreement and reallocate funds",
+    "amount": "$4,300,000"
+  }
 }

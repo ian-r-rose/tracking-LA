@@ -8,5 +8,30 @@
   "urls": [
     "https://planning.lacity.gov/dcpapi2/meetings/document/81823",
     "https://planning.lacity.gov/plndoc/Staff_Reports/2026/12-10-2026/DIR_2025_1040.pdf"
-  ]
+  ],
+  "summary": "The Planning Commission is hearing an appeal of the Director of Planning's approval of a seven-story mixed-use building with 24 apartments at 1767 North Vermont Avenue. The approval included four very low-income units and height and open space incentives under the Transit Oriented Communities program.",
+  "topics": [
+    "land_use",
+    "housing"
+  ],
+  "locations": [
+    {
+      "text": "1767 N Vermont Ave, Los Angeles, CA",
+      "lat": 34.103014,
+      "lon": -118.291843,
+      "neighborhood": "Los Feliz"
+    }
+  ],
+  "details": {
+    "case_numbers": [
+      "DIR-2025-1040-TOC-SPPC-HCA-1A"
+    ],
+    "council_district": 4,
+    "plan_area": "Hollywood",
+    "applicant": "David Bolour, 1767 North Vermont Associates, LLC",
+    "action": "appeal of Director of Planning approval"
+  },
+  "flag": {
+    "reason": "A 24-unit building with an appeal in Los Feliz."
+  }
 }
