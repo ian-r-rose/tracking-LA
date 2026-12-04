@@ -65,6 +65,7 @@
  "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=25573": "2026-11-25",
  "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=25612": "2026-11-30",
  "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=25629": "2026-12-02",
+ "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=25666": "2026-11-30",
  "https://planning.lacity.gov/dcpapi2/meetings/document/81405": "2026-06-17",
  "https://planning.lacity.gov/dcpapi2/meetings/document/81462": "2026-07-09",
  "https://planning.lacity.gov/dcpapi2/meetings/document/81463": "2026-07-23",
@@ -74,6 +75,7 @@
  "https://recreation.parks.lacity.gov/sites/default/files/pdf/commissioner/2026/jul16/071626-min-telephonic-regular.pdf": "2026-07-16",
  "https://recreation.parks.lacity.gov/sites/default/files/pdf/commissioner/2026/jun04/060426-mintelephonic-regular.pdf": "2026-06-04",
  "https://recreation.parks.lacity.gov/sites/default/files/pdf/commissioner/2026/jun18/061826-min-telephonic-regular.pdf": "2026-06-18",
+ "https://recreation.parks.lacity.gov/sites/default/files/pdf/commissioner/2026/nov05/110526-min-telephonic-regular.pdf": "2026-11-05",
  "https://recreation.parks.lacity.gov/sites/default/files/pdf/commissioner/2026/nov05/110526mintelephonicregular.pdf": "2026-11-05",
  "https://recreation.parks.lacity.gov/sites/default/files/pdf/commissioner/2026/nov05/110526mintelephonicregular_0.pdf": "2026-11-05",
  "https://recreation.parks.lacity.gov/sites/default/files/pdf/commissioner/2026/oct01/100126-min-telephonic-regular.pdf": "2026-10-01",
@@ -84,5 +86,6 @@
  "https://recreation.parks.lacity.gov/sites/default/files/pdf/commissioner/2026/sep17/091726-min-telephonic-regular.pdf": "2026-09-17",
  "https://webapi.legistar.com/v1/metro/events/3545/eventitems?AgendaNote=1&MinutesNote=1&Attachments=1": "2026-09-24",
  "https://webapi.legistar.com/v1/metro/events/3549/eventitems?AgendaNote=1&MinutesNote=1&Attachments=1": "2026-10-22",
+ "https://webapi.legistar.com/v1/metro/events/3555/eventitems?AgendaNote=1&MinutesNote=1&Attachments=1": "2026-12-03",
  "https://webapi.legistar.com/v1/metro/events/3580/eventitems?AgendaNote=1&MinutesNote=1&Attachments=1": "2026-09-16"
 }

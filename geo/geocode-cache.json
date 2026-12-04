@@ -1027,6 +1027,12 @@
   "lon": -118.294124,
   "score": 100
  },
+ "1463 S WELLESLEY AVE": {
+  "address": "1463 S WELLESLEY AVE, 90025",
+  "lat": 34.0392,
+  "lon": -118.465105,
+  "score": 100
+ },
  "14701 Friar St": {
   "address": "14701 W FRIAR ST, 91411",
   "lat": 34.185741,
@@ -1627,6 +1633,12 @@
   "address": "201 N CARONDELET ST, 90026",
   "lat": 34.070257,
   "lon": -118.274073,
+  "score": 100
+ },
+ "20131 W ROSCOE BLVD": {
+  "address": "20131 W ROSCOE BLVD, 91306",
+  "lat": 34.220262,
+  "lon": -118.57176,
   "score": 100
  },
  "20140 W RINALDI ST": {
@@ -2438,6 +2450,18 @@
   "lon": -118.363291,
   "score": 100
  },
+ "3600 S ADAIR ST": {
+  "address": "3600 S ADAIR ST, 90011",
+  "lat": 34.014076,
+  "lon": -118.267181,
+  "score": 100
+ },
+ "3600 W WILSHIRE BLVD": {
+  "address": "3600 W WILSHIRE BLVD, 90010",
+  "lat": 34.061663,
+  "lon": -118.303165,
+  "score": 100
+ },
  "3612 11th Avenue": {
   "address": "3612 S 11TH AVE, 90018",
   "lat": 34.022583,
@@ -2996,6 +3020,12 @@
   "lon": -118.346418,
   "score": 100
  },
+ "4945 N CASA DR": {
+  "address": "4945 N CASA DR, 91356",
+  "lat": 34.159774,
+  "lon": -118.548741,
+  "score": 100
+ },
  "5000 South Beethoven Street": null,
  "5003 N KESTER AVE": {
   "address": "5003 N KESTER AVE, 91403",
@@ -3217,6 +3247,12 @@
   "address": "5601 W SANTA MONICA BLVD, 90038",
   "lat": 34.090844,
   "lon": -118.310974,
+  "score": 100
+ },
+ "5625 W HOLLYWOOD BLVD": {
+  "address": "5625 W HOLLYWOOD BLVD, 90028",
+  "lat": 34.101789,
+  "lon": -118.312337,
   "score": 100
  },
  "5653 East Irvington Place": {
