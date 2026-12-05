@@ -2045,6 +2045,12 @@
   "lon": -118.207743,
   "score": 100
  },
+ "2534 W ARTHUR ST": {
+  "address": "2534 W ARTHUR ST, 90065",
+  "lat": 34.111637,
+  "lon": -118.23412,
+  "score": 100
+ },
  "25507 South Frampton Avenue": {
   "address": "25507 S FRAMPTON AVE, 90710",
   "lat": 33.79238,
@@ -3340,6 +3346,12 @@
   "score": 100
  },
  "5923 North Monterey Road": null,
+ "5929 W SUNSET BLVD": {
+  "address": "5929 W SUNSET BLVD, 90028",
+  "lat": 34.098118,
+  "lon": -118.318999,
+  "score": 100
+ },
  "5951 North Fulcher Avenue": {
   "address": "5951 N FULCHER AVE, 91601",
   "lat": 34.178798,

@@ -21,5 +21,12 @@
     "action": "Authority for Expenditure",
     "amount": "$27,365.17",
     "bureau": "Bureau of Engineering"
+  },
+  "outcome": {
+    "status": "approved",
+    "text": "APPROVED, FORTHWITH",
+    "source": "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=25710",
+    "vote": "4-0",
+    "recorded": "2026-12-05"
   }
 }

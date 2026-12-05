@@ -4,5 +4,11 @@
    "since": "2026-11-28",
    "first": "lms.lacity.gov: its firewall challenged the fetch (AWS WAF), so 385 Council File page(s) weren't read; what's recorded stands until a later fetch reads them; none have been read since 2026-11-20"
   }
+ },
+ "fetch": {
+  "cultural affairs": {
+   "since": "2026-12-05",
+   "first": "cultural affairs: Server error '503 Service Unavailable' for url 'https://culture.lacity.gov/commission-meetings' For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503"
+  }
  }
 }
