@@ -6,10 +6,6 @@
   }
  },
  "fetch": {
-  "cultural affairs": {
-   "since": "2026-12-05",
-   "first": "cultural affairs: Server error '503 Service Unavailable' for url 'https://culture.lacity.gov/commission-meetings' For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503"
-  },
   "harbor": {
    "since": "2026-12-06",
    "first": "harbor: Server error '503 Service Unavailable' for url 'https://portoflosangeles.org/commission/agenda-archive-and-videos' For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503"

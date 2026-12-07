@@ -1707,6 +1707,12 @@
   "lon": -118.572984,
   "score": 100
  },
+ "2017 S BUTLER AVE": {
+  "address": "2017 S BUTLER AVE, 90025",
+  "lat": 34.038982,
+  "lon": -118.446361,
+  "score": 100
+ },
  "2020 N MORGAN HILL DR": {
   "address": "2020 N MORGAN HILL DR, 90068",
   "lat": 34.107528,
@@ -3223,6 +3229,12 @@
   "address": "516 N CARMELINA AVE, 90049",
   "lat": 34.06461,
   "lon": -118.48626,
+  "score": 100
+ },
+ "5180 N AVENIDA HACIENDA": {
+  "address": "5180 N AVENIDA HACIENDA, 91356",
+  "lat": 34.165227,
+  "lon": -118.533579,
   "score": 100
  },
  "520 W 120TH ST": {
