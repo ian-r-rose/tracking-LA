@@ -13,6 +13,16 @@
   "harbor": {
    "since": "2026-12-06",
    "first": "harbor: Server error '503 Service Unavailable' for url 'https://portoflosangeles.org/commission/agenda-archive-and-videos' For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503"
+  },
+  "metro": {
+   "since": "2026-12-07",
+   "first": "metro: Server error '500 Internal Server Error' for url 'https://webapi.legistar.com/v1/metro/events?%24filter=EventDate+ge+datetime%272026-11-07%27+and+EventDate+le+datetime%272027-02-05%27' For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500"
+  }
+ },
+ "outcomes": {
+  "metro": {
+   "since": "2026-12-07",
+   "first": "metro: Server error '500 Internal Server Error' for url 'https://webapi.legistar.com/v1/metro/events?%24filter=EventDate+ge+datetime%272026-10-08%27+and+EventDate+le+datetime%272026-12-06%27' For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500"
   }
  }
 }
