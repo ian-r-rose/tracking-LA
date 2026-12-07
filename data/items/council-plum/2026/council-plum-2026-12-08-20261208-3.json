@@ -8,5 +8,17 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-08-planning-and-land-use-management-v1.pdf",
     "https://lms.lacity.gov/files/25-0774"
-  ]
+  ],
+  "summary": "The council is taking up the Wilmington-Harbor City Community Plan Update, with its draft zone change ordinance and an environmental addendum to the Harbor LA Plans report.",
+  "topics": [
+    "land_use",
+    "environment"
+  ],
+  "locations": [],
+  "details": {
+    "council_file": "25-0774",
+    "council_district": 15,
+    "plan_area": "Wilmington-Harbor City",
+    "action": "adoption of community plan update"
+  }
 }

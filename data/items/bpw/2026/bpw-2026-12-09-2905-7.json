@@ -8,5 +8,18 @@
   "urls": [
     "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=25686",
     "https://dpwlacity.primegov.com/api/compilemeetingattachmenthistory/historyattachment/?historyId=526e8c46-43f0-4fb2-99fe-218fb220b887"
-  ]
+  ],
+  "summary": "Authorization for the Bureau of Street Services to sign personal services contracts with USA Waste of California for disposal and recycling of construction debris, bulky items and white goods.",
+  "topics": [
+    "other"
+  ],
+  "locations": [],
+  "details": {
+    "case_numbers": [
+      "BPW-2026-0646"
+    ],
+    "applicant": "USA Waste of California, Inc.",
+    "action": "personal services contract authorization",
+    "bureau": "Bureau of Street Services"
+  }
 }

@@ -8,5 +8,30 @@
   "urls": [
     "https://planning.lacity.gov/dcpapi2/meetings/document/81835",
     "https://planning.lacity.gov/plndoc/Staff_Reports/2026/12-09-2026/AA_2025_121Staff_Report_with_Exhibits.pdf"
-  ]
+  ],
+  "summary": "A public hearing will consider an appeal of approval to split 806 North Waterloo Street into four small lots. The project remodels the existing house, adds three new single-family homes and four accessory dwelling units, and removes most on-site trees.",
+  "topics": [
+    "land_use",
+    "housing"
+  ],
+  "locations": [
+    {
+      "text": "806 North Waterloo Street, Los Angeles, CA",
+      "lat": 34.075755,
+      "lon": -118.268129,
+      "neighborhood": "Echo Park"
+    }
+  ],
+  "details": {
+    "case_numbers": [
+      "AA-2025-121-VPM-SL-HCA-1A"
+    ],
+    "council_district": 13,
+    "plan_area": "Silver Lake – Echo Park – Elysian Valley",
+    "applicant": "Andaleeb Firdosy and Anthony Mazzotta",
+    "action": "appeal of Deputy Advisory Agency approval of parcel map"
+  },
+  "flag": {
+    "reason": "Subdivision appeal in Echo Park, a watched neighborhood."
+  }
 }

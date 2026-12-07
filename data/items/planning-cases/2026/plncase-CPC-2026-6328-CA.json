@@ -8,5 +8,12 @@
   "urls": [
     "https://planning.lacity.gov/pdiscaseinfo/caseNumber/CPC-2026-6328-CA",
     "https://planning.lacity.gov/pdiscaseinfo/caseNumber/ENV-2026-6329-EAF"
-  ]
+  ],
+  "summary": "Citywide code amendment to clarify and harmonize the city's rules for recreational vehicle (RV) parks.",
+  "topics": ["land_use"],
+  "locations": [],
+  "details": {
+    "case_numbers": ["CPC-2026-6328-CA", "ENV-2026-6329-EAF"],
+    "action": "code amendment"
+  }
 }

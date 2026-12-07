@@ -8,5 +8,29 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-08-planning-and-land-use-management-v1.pdf",
     "https://lms.lacity.gov/files/26-0160-S165"
-  ]
+  ],
+  "summary": "Council hears protests and decides whether to confirm a $4,062.75 city lien on 2127 West Yosemite Drive for nuisance abatement and code-violation costs.",
+  "topics": [
+    "other"
+  ],
+  "locations": [
+    {
+      "text": "2127 West Yosemite Drive, Los Angeles, CA",
+      "lat": 34.134987,
+      "lon": -118.214303,
+      "neighborhood": "Eagle Rock"
+    }
+  ],
+  "details": {
+    "case_numbers": [
+      "26-0160-S165"
+    ],
+    "council_district": 14,
+    "council_file": "26-0160-S165",
+    "action": "lien confirmation hearing",
+    "amount": "$4,062.75"
+  },
+  "flag": {
+    "reason": "Routine lien in Eagle Rock, a watched neighborhood."
+  }
 }

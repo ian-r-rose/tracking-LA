@@ -8,5 +8,24 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-08-council-v2.pdf",
     "https://lms.lacity.gov/files/26-1708"
-  ]
+  ],
+  "summary": "The Bureau of Engineering would be authorized to apply for up to $8.5 million in state park grant funding to help build the Taylor Yard Paseo del Rio and related water-quality improvements. If awarded, the bureau would return to Council to accept the money.",
+  "topics": [
+    "parks",
+    "environment"
+  ],
+  "locations": [
+    {
+      "text": "Taylor Yard Paseo del Rio"
+    }
+  ],
+  "details": {
+    "council_file": "26-1708",
+    "bureau": "Bureau of Engineering",
+    "action": "grant application",
+    "amount": "$8.5 million"
+  },
+  "flag": {
+    "reason": "Public park grant near the LA River."
+  }
 }

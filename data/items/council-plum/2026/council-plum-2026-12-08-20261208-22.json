@@ -8,5 +8,23 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-08-planning-and-land-use-management-v1.pdf",
     "https://lms.lacity.gov/files/26-0160-S160"
-  ]
+  ],
+  "summary": "Council hearing on protests against a $4,131.88 lien for nuisance-abatement and code-violation costs at 6961 North Jellico Avenue, with a vote on whether to confirm it.",
+  "topics": [
+    "other"
+  ],
+  "locations": [
+    {
+      "text": "6961 North Jellico Avenue, Los Angeles, CA",
+      "lat": 34.196775,
+      "lon": -118.51746,
+      "neighborhood": "Lake Balboa"
+    }
+  ],
+  "details": {
+    "council_district": 6,
+    "action": "lien confirmation hearing",
+    "amount": "$4,131.88",
+    "council_file": "26-0160-S160"
+  }
 }

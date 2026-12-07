@@ -8,5 +8,15 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-08-council-v2.pdf",
     "https://lms.lacity.gov/files/22-0010-S13"
-  ]
+  ],
+  "summary": "Reinstates the city reward for the unsolved murder of Anthony Iniquez for six more months, with a $50,000 cap on total payments.",
+  "topics": [
+    "public_safety"
+  ],
+  "locations": [],
+  "details": {
+    "action": "reward reinstatement",
+    "amount": "$50,000",
+    "council_file": "22-0010-S13"
+  }
 }

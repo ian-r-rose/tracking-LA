@@ -8,5 +8,18 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-09-council-v2.pdf",
     "https://lms.lacity.gov/files/26-1169-S2"
-  ]
+  ],
+  "summary": "Council would have Recreation and Parks identify its facilities that could host extra winter shelter sites during the 2026-27 El Nino season, and have the CAO estimate operating costs and funding sources.",
+  "topics": [
+    "parks",
+    "other"
+  ],
+  "locations": [],
+  "details": {
+    "council_file": "26-1169-S2",
+    "action": "report on recreation facilities for winter shelter sites"
+  },
+  "flag": {
+    "reason": "Uses public recreation facilities as shelters."
+  }
 }

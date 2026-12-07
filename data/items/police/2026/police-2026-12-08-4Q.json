@@ -7,5 +7,12 @@
   "text": "[4. CONSENT AGENDA ITEMS]\nDEPARTMENT’S REPORT dated November 13, 2026, relative to a donation valued at $3,000.00 to\n  fund Information Technology Bureau’s holiday party, as set forth.  [BPC #26-377]\n\n  Recommendation(s) for Board action:\n\n  APPROVE the Department’s report.",
   "urls": [
     "https://ens.lacity.org/lapd/agendas/lapdagendas261201857_12082026.pdf"
-  ]
+  ],
+  "summary": "Approval of a $3,000 donation to fund the holiday party for the Information Technology Bureau.",
+  "topics": ["public_safety", "budget"],
+  "locations": [],
+  "details": {
+    "amount": "$3,000.00",
+    "action": "donation acceptance"
+  }
 }

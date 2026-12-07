@@ -8,5 +8,17 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-08-council-v2.pdf",
     "https://lms.lacity.gov/files/26-1695-S1"
-  ]
+  ],
+  "summary": "Council would approve new nightly emergency shelter bed rates starting December 1, 2026, and move up to about $2.1 million in unspent homelessness funds to open 169 beds through March 31, 2027.",
+  "topics": [
+    "housing",
+    "budget"
+  ],
+  "locations": [],
+  "details": {
+    "council_file": "26-1695-S1",
+    "council_district": 14,
+    "action": "emergency bed rates and fund transfer",
+    "amount": "$2,139,849.00"
+  }
 }

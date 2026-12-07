@@ -8,5 +8,17 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-09-council-v2.pdf",
     "https://lms.lacity.gov/files/26-1495"
-  ]
+  ],
+  "summary": "Council would accept two state traffic-safety grants, $215,000 for child passenger seat safety and $200,000 for pedestrian and bicycle safety, covering October 2026 through September 2027. The Community Investment Department would run both programs.",
+  "topics": [
+    "budget",
+    "public_safety",
+    "transportation"
+  ],
+  "locations": [],
+  "details": {
+    "council_file": "26-1495",
+    "action": "acceptance of grant awards",
+    "amount": "$215,000 and $200,000"
+  }
 }

@@ -8,5 +8,23 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-08-public-works-2-v1.pdf",
     "https://lms.lacity.gov/files/26-1646"
-  ]
+  ],
+  "summary": "Council motion asking for an assessment and plan to protect the North Hollywood B and G line station, the Universal City Metro Station and their surrounding sidewalks, streets and gathering areas from vehicles driving into them.",
+  "topics": [
+    "transportation",
+    "public_safety"
+  ],
+  "locations": [
+    {
+      "text": "North Hollywood B and G line station"
+    },
+    {
+      "text": "Universal City Metro Station"
+    }
+  ],
+  "details": {
+    "council_file": "26-1646",
+    "council_district": 2,
+    "action": "motion"
+  }
 }

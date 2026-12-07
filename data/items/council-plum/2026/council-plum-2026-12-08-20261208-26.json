@@ -8,5 +8,23 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-08-planning-and-land-use-management-v1.pdf",
     "https://lms.lacity.gov/files/26-0160-S164"
-  ]
+  ],
+  "summary": "Council hearing on protests against a $4,137.23 lien for nuisance-abatement and code-violation costs at 3481 South 3rd Avenue, with a vote on whether to confirm it.",
+  "topics": [
+    "other"
+  ],
+  "locations": [
+    {
+      "text": "3481 South 3rd Avenue, Los Angeles, CA",
+      "lat": 34.024481,
+      "lon": -118.320132,
+      "neighborhood": "Jefferson Park"
+    }
+  ],
+  "details": {
+    "council_district": 10,
+    "action": "lien confirmation hearing",
+    "amount": "$4,137.23",
+    "council_file": "26-0160-S164"
+  }
 }

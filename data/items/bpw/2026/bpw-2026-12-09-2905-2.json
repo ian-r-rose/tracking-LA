@@ -8,5 +8,18 @@
   "urls": [
     "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=25686",
     "https://dpwlacity.primegov.com/api/compilemeetingattachmenthistory/historyattachment/?historyId=52d09da3-e010-4853-8fa2-21811ec78692"
-  ]
+  ],
+  "summary": "Bid opening for pedestrian and streetscape improvements on Central Avenue, with a city estimate of $5.45 million.",
+  "topics": [
+    "transportation"
+  ],
+  "locations": [],
+  "details": {
+    "case_numbers": [
+      "BPW-2026-0647"
+    ],
+    "council_district": 9,
+    "action": "bid opening",
+    "amount": "$5,451,780"
+  }
 }

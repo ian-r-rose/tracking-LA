@@ -8,5 +8,16 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-09-council-v2.pdf",
     "https://lms.lacity.gov/files/26-1493"
-  ]
+  ],
+  "summary": "Adopts adjusted police permit fees for fiscal 2026-27, expected to bring in about $5.78 million, and asks the City Attorney to draft the ordinances needed to put them in effect.",
+  "topics": [
+    "budget",
+    "public_safety"
+  ],
+  "locations": [],
+  "details": {
+    "action": "police permit fee adjustment",
+    "amount": "$5.78 million",
+    "council_file": "26-1493"
+  }
 }

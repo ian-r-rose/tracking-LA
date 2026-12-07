@@ -7,5 +7,28 @@
   "text": "[New City Planning case filing (application, not yet decided)]\nCase numbers: ENV-2026-6102-EAF\nAddress: 5520 W SANTA MONICA BLVD\nFiled: 2026-11-19\nCouncil district: 13\nCommunity plan area: Hollywood\nDescription: A CUP TO ALLOW THE SALE OF A FULL-LINE OF ALCOHOLIC BEVERAGES IN  CONJUNCTION WITH EXISTING RESTAURANT OPERATING FROM 8AM TO 2AM.",
   "urls": [
     "https://planning.lacity.gov/pdiscaseinfo/caseNumber/ENV-2026-6102-EAF"
-  ]
+  ],
+  "summary": "Conditional use permit request to sell full-line alcohol at an existing restaurant at 5520 W Santa Monica Blvd in Hollywood, which operates from 8 a.m. to 2 a.m.",
+  "topics": [
+    "land_use"
+  ],
+  "locations": [
+    {
+      "text": "5520 W Santa Monica Blvd, Los Angeles, CA",
+      "lat": 34.090707,
+      "lon": -118.309944,
+      "neighborhood": "Hollywood"
+    }
+  ],
+  "details": {
+    "case_numbers": [
+      "ENV-2026-6102-EAF"
+    ],
+    "council_district": 13,
+    "plan_area": "Hollywood",
+    "action": "conditional use permit (alcohol sales)"
+  },
+  "flag": {
+    "reason": "Hollywood, a watched neighborhood."
+  }
 }

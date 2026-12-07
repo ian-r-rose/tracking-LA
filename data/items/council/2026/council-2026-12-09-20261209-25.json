@@ -8,5 +8,17 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-09-council-v2.pdf",
     "https://lms.lacity.gov/files/16-0358-S1"
-  ]
+  ],
+  "summary": "Authorizes LAPD to extend its police services contract with LA Metro by one year and add $119.9 million, covering police service at the new D Line stations.",
+  "topics": [
+    "public_safety",
+    "transportation",
+    "budget"
+  ],
+  "locations": [],
+  "details": {
+    "action": "contract amendments",
+    "amount": "$119,858,363.72",
+    "council_file": "16-0358-S1"
+  }
 }

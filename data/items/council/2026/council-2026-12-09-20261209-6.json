@@ -9,5 +9,35 @@
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-09-council-v2.pdf",
     "https://lms.lacity.gov/files/26-1635"
   ],
-  "follows": "council-plum-2026-12-08-20261208-36"
+  "follows": "council-plum-2026-12-08-20261208-36",
+  "summary": "Council action on zoning and General Plan changes around the Van Nuys, Sepulveda and North Hollywood Orange Line stations, including repealing the NoHo Commercial and Artcraft District overlay.",
+  "topics": [
+    "land_use",
+    "transportation"
+  ],
+  "locations": [
+    {
+      "text": "Van Nuys Orange Line Station, Los Angeles, CA"
+    },
+    {
+      "text": "Sepulveda Orange Line Station, Los Angeles, CA"
+    },
+    {
+      "text": "Lankershim Blvd & Chandler Blvd, Los Angeles, CA",
+      "lat": 34.168914,
+      "lon": -118.377072,
+      "neighborhood": "North Hollywood"
+    }
+  ],
+  "details": {
+    "case_numbers": [
+      "CPC-2018-3723-GPA-ZC-CDOBL-CA",
+      "CPC-2025-5486-GPA",
+      "ENV-2025-5487-CE"
+    ],
+    "plan_area": "Orange (G) Line Transit Neighborhood Plan (OLTNP)",
+    "applicant": "City of Los Angeles",
+    "action": "General Plan amendment and zoning changes",
+    "council_file": "26-1635"
+  }
 }

@@ -8,5 +8,17 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-08-council-v2.pdf",
     "https://lms.lacity.gov/files/25-1081-S1"
-  ]
+  ],
+  "summary": "Council would create a pilot program, run with the Academy of Television Arts and Sciences Foundation, to award $750,000 in grants to creators of vertical-video microdramas in the city. The Academy contract would be capped at $250,000.",
+  "topics": [
+    "other",
+    "budget"
+  ],
+  "locations": [],
+  "details": {
+    "council_file": "25-1081-S1",
+    "council_district": 3,
+    "action": "sole-source contract and microdrama grant pilot program",
+    "amount": "$750,000"
+  }
 }

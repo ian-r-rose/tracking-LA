@@ -9,5 +9,19 @@
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-09-council-v2.pdf",
     "https://lms.lacity.gov/files/25-0775"
   ],
-  "follows": "council-plum-2026-12-08-20261208-4"
+  "follows": "council-plum-2026-12-08-20261208-4",
+  "summary": "Council considers draft zoning ordinances and maps to put the updated Harbor Gateway Community Plan into effect, including a zone change ordinance and alcohol permission area maps.",
+  "topics": [
+    "land_use"
+  ],
+  "locations": [],
+  "details": {
+    "case_numbers": [
+      "25-0775"
+    ],
+    "council_district": 15,
+    "council_file": "25-0775",
+    "plan_area": "Harbor Gateway Community Plan",
+    "action": "zone change ordinance"
+  }
 }

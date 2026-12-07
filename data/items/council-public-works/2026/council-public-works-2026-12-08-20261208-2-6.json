@@ -8,5 +8,14 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-08-public-works-2-v1.pdf",
     "https://lms.lacity.gov/files/23-0704-S1"
-  ]
+  ],
+  "summary": "Council motion to add the designated Vincent Thomas Bridge detour routes to the list of projects under review for the city's Capital Improvement Plan.",
+  "topics": [
+    "transportation"
+  ],
+  "locations": [],
+  "details": {
+    "council_file": "23-0704-S1",
+    "action": "motion"
+  }
 }

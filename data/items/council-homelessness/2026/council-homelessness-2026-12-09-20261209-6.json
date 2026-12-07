@@ -8,5 +8,18 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-09-homelessness-and-health-committee-v2.pdf",
     "https://lms.lacity.gov/files/20-1506-S2"
-  ]
+  ],
+  "summary": "Council considers a City Administrative Officer request to amend a contract with Didi Hirsch Mental Health Services for mental health call diversion under the LAPD's CRESS program.",
+  "topics": [
+    "public_safety",
+    "budget"
+  ],
+  "locations": [],
+  "details": {
+    "case_numbers": [
+      "20-1506-S2"
+    ],
+    "council_file": "20-1506-S2",
+    "action": "contract amendment"
+  }
 }

@@ -8,5 +8,19 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-09-council-v2.pdf",
     "https://lms.lacity.gov/files/06-2035-S2"
-  ]
+  ],
+  "summary": "Advances an ordinance approving a Port of Los Angeles tariff change that raises vessel traffic service user fees, which are paid directly to the Marine Exchange of Southern California.",
+  "topics": [
+    "transportation"
+  ],
+  "locations": [
+    {
+      "text": "Port of Los Angeles"
+    }
+  ],
+  "details": {
+    "council_district": 15,
+    "action": "tariff amendment (ordinance first consideration)",
+    "council_file": "06-2035-S2"
+  }
 }

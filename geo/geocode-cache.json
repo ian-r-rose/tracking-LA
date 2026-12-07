@@ -109,6 +109,12 @@
   "lon": -118.354341,
   "score": 100
  },
+ "1032 West Pacific Coast Highway": {
+  "address": "1032 W PACIFIC COAST HWY, 90744",
+  "lat": 33.790443,
+  "lon": -118.275494,
+  "score": 100
+ },
  "10336 N DE SOTO AVE": {
   "address": "10336 N DE SOTO AVE, 91311",
   "lat": 34.257945,
@@ -215,6 +221,12 @@
   "address": "10740 W VENTURA BLVD, 91604",
   "lat": 34.138403,
   "lon": -118.365173,
+  "score": 100
+ },
+ "10778 North Glenoaks Boulevard": {
+  "address": "10778 N GLENOAKS BLVD, 91040",
+  "lat": 34.2656,
+  "lon": -118.40274,
   "score": 100
  },
  "10827 W HUSTON ST": {
@@ -327,6 +339,12 @@
   "lon": -118.373814,
   "score": 100
  },
+ "1116 South Mariposa": {
+  "address": "1116 S MARIPOSA AVE, 90006",
+  "lat": 34.050545,
+  "lon": -118.298885,
+  "score": 97.59
+ },
  "11200 W Dona Lola Dr": {
   "address": "11200 W DONA LOLA DR, 91604",
   "lat": 34.133596,
@@ -344,6 +362,12 @@
   "lat": 33.932772,
   "lon": -118.378515,
   "score": 99.06
+ },
+ "11201 South Alvaro Street": {
+  "address": "11201 S ALVARO ST, 90059",
+  "lat": 33.933075,
+  "lon": -118.253263,
+  "score": 100
  },
  "1124 S SAN JULIAN ST": {
   "address": "1124 S SAN JULIAN ST, 90015",
@@ -499,6 +523,12 @@
   "address": "11725 W SUNSET BLVD, 90049",
   "lat": 34.064721,
   "lon": -118.470642,
+  "score": 100
+ },
+ "11738 West Darlington Avenue": {
+  "address": "11738 W DARLINGTON AVE, 90049",
+  "lat": 34.051967,
+  "lon": -118.464876,
   "score": 100
  },
  "11800 Foothill Blvd": {
@@ -688,6 +718,12 @@
   "lon": -118.411853,
   "score": 88
  },
+ "12811 West Sherman Way Boulevard": {
+  "address": "12811 W SHERMAN WAY, 91605",
+  "lat": 34.201266,
+  "lon": -118.411853,
+  "score": 80.71
+ },
  "12831 W MACLAY ST": {
   "address": "12831 W MACLAY ST, 91342",
   "lat": 34.304329,
@@ -776,6 +812,12 @@
   "address": "1309 N LOGAN ST, 90026",
   "lat": 34.077399,
   "lon": -118.258389,
+  "score": 100
+ },
+ "13200 West Bloomfield Street": {
+  "address": "13200 W BLOOMFIELD ST, 91423",
+  "lat": 34.149252,
+  "lon": -118.420147,
   "score": 100
  },
  "13200-14500 West Van Nuys Boulevard": {
@@ -1183,10 +1225,22 @@
   "lon": -118.367302,
   "score": 100
  },
+ "15720 West Horace Street": {
+  "address": "15720 W HORACE ST, 91344",
+  "lat": 34.269913,
+  "lon": -118.474728,
+  "score": 100
+ },
  "1600 East Lomita Boulevard": {
   "address": "1600 E LOMITA BLVD, 90744",
   "lat": 33.800043,
   "lon": -118.244675,
+  "score": 100
+ },
+ "1601 East 41st Street": {
+  "address": "1601 E 41ST ST, 90011",
+  "lat": 34.008432,
+  "lon": -118.245415,
   "score": 100
  },
  "1601 S VERMONT AVE 101-109": {
@@ -1301,6 +1355,12 @@
   "address": "16500 W NORDHOFF ST, 91343",
   "lat": 34.23562,
   "lon": -118.491681,
+  "score": 100
+ },
+ "1663 North Crescent Heights Boulevard": {
+  "address": "1663 N CRESCENT HEIGHTS BLVD, 90069",
+  "lat": 34.101095,
+  "lon": -118.369095,
   "score": 100
  },
  "1700 W SUNSET BLVD": {
@@ -1755,6 +1815,12 @@
   "lon": -118.200147,
   "score": 100
  },
+ "2127 West Yosemite Drive": {
+  "address": "2127 W YOSEMITE DR, 90041",
+  "lat": 34.134987,
+  "lon": -118.214303,
+  "score": 100
+ },
  "21326 W VENTURA BLVD": {
   "address": "21326 W VENTURA BLVD, 91364",
   "lat": 34.167517,
@@ -1793,6 +1859,18 @@
   "score": 100
  },
  "2201 S A St, Perris": null,
+ "22030 West Tulsa Street": {
+  "address": "22030 W TULSA ST, 91311",
+  "lat": 34.266193,
+  "lon": -118.606797,
+  "score": 100
+ },
+ "2222 South Vineyard Avenue": {
+  "address": "2222 S VINEYARD AVE, 90016",
+  "lat": 34.036731,
+  "lon": -118.340986,
+  "score": 100
+ },
  "2236 W Avenue 33": {
   "address": "2236 W AVENUE 33, 90065",
   "lat": 34.106568,
@@ -2046,6 +2124,12 @@
   "score": 100
  },
  "2534 W ARTHUR ST": {
+  "address": "2534 W ARTHUR ST, 90065",
+  "lat": 34.111637,
+  "lon": -118.23412,
+  "score": 100
+ },
+ "2534 W Arthur St": {
   "address": "2534 W ARTHUR ST, 90065",
   "lat": 34.111637,
   "lon": -118.23412,
@@ -2420,6 +2504,12 @@
   "lon": -118.298969,
   "score": 100
  },
+ "3481 South 3rd Avenue": {
+  "address": "3481 S 3RD AVE, 90018",
+  "lat": 34.024481,
+  "lon": -118.320132,
+  "score": 100
+ },
  "350 La Cienega Blvd": {
   "address": "350 N LA CIENEGA BLVD, 90048",
   "lat": 34.077239,
@@ -2450,6 +2540,12 @@
   "lon": -118.513915,
   "score": 92.78
  },
+ "355 S Kingsley Dr": {
+  "address": "355 S KINGSLEY DR, 90020",
+  "lat": 34.068014,
+  "lon": -118.30292,
+  "score": 100
+ },
  "3593 N Multiview Dr": {
   "address": "3593 N MULTIVIEW DR, 90068",
   "lat": 34.129912,
@@ -2463,6 +2559,12 @@
   "score": 100
  },
  "3600 W WILSHIRE BLVD": {
+  "address": "3600 W WILSHIRE BLVD, 90010",
+  "lat": 34.061663,
+  "lon": -118.303165,
+  "score": 100
+ },
+ "3600 W Wilshire Blvd": {
   "address": "3600 W WILSHIRE BLVD, 90010",
   "lat": 34.061663,
   "lon": -118.303165,
@@ -2652,6 +2754,12 @@
   "address": "3913 S ESPLANADE WEST, 90292",
   "lat": 33.975694,
   "lon": -118.461251,
+  "score": 100
+ },
+ "3929 North Randolph Avenue": {
+  "address": "3929 N RANDOLPH AVE, 90032",
+  "lat": 34.092627,
+  "lon": -118.17929,
   "score": 100
  },
  "3947 North Fredonia Drive": {
@@ -2966,6 +3074,12 @@
   "lon": -118.340847,
   "score": 100
  },
+ "4808 South Van Ness Avenue": {
+  "address": "4808 S VAN NESS AVE, 90062",
+  "lat": 33.9999,
+  "lon": -118.317066,
+  "score": 100
+ },
  "481 N QUAIL DR": {
   "address": "481 W QUAIL DR, 90065",
   "lat": 34.102963,
@@ -2973,6 +3087,12 @@
   "score": 92.78
  },
  "481 N Quail Dr": {
+  "address": "481 W QUAIL DR, 90065",
+  "lat": 34.102963,
+  "lon": -118.209734,
+  "score": 92.78
+ },
+ "481 North Quail Drive": {
   "address": "481 W QUAIL DR, 90065",
   "lat": 34.102963,
   "lon": -118.209734,
@@ -3032,11 +3152,23 @@
   "lon": -118.548741,
   "score": 100
  },
+ "4952 Columbus Ave": {
+  "address": "4952 N COLUMBUS AVE, 91403",
+  "lat": 34.160405,
+  "lon": -118.463928,
+  "score": 99.06
+ },
  "5000 South Beethoven Street": null,
  "5003 N KESTER AVE": {
   "address": "5003 N KESTER AVE, 91403",
   "lat": 34.161342,
   "lon": -118.457495,
+  "score": 100
+ },
+ "501 West 95th Street": {
+  "address": "501 W 95TH ST, 90044",
+  "lat": 33.950184,
+  "lon": -118.282767,
   "score": 100
  },
  "5020 W MELROSE AVE": {
@@ -3049,6 +3181,12 @@
   "address": "5020 W MELROSE AVE, 90038",
   "lat": 34.083444,
   "lon": -118.309645,
+  "score": 100
+ },
+ "5031 N Greenbush Ave": {
+  "address": "5031 N GREENBUSH AVE, 91423",
+  "lat": 34.161811,
+  "lon": -118.425846,
   "score": 100
  },
  "5035 W COLISEUM ST": {
@@ -3165,6 +3303,12 @@
   "lon": -118.5759,
   "score": 100
  },
+ "537 North Muskingum Avenue": {
+  "address": "537 N MUSKINGUM AVE, 90272",
+  "lat": 34.044063,
+  "lon": -118.539127,
+  "score": 100
+ },
  "5412 N BELLINGHAM AVE": {
   "address": "5412 N BELLINGHAM AVE, 91607",
   "lat": 34.168913,
@@ -3261,6 +3405,12 @@
   "lon": -118.312337,
   "score": 100
  },
+ "5625 W Hollywood Blvd": {
+  "address": "5625 W HOLLYWOOD BLVD, 90028",
+  "lat": 34.101789,
+  "lon": -118.312337,
+  "score": 100
+ },
  "5653 East Irvington Place": {
   "address": "5653 N IRVINGTON PL, 90042",
   "lat": 34.115271,
@@ -3327,6 +3477,12 @@
   "lon": -118.362136,
   "score": 99.06
  },
+ "5834 North Saint Clair Avenue": {
+  "address": "5834 N ST CLAIR AVE, 91607",
+  "lat": 34.176414,
+  "lon": -118.399893,
+  "score": 100
+ },
  "5845 Cleon Avenue": {
   "address": "5845 N CLEON AVE, 91601",
   "lat": 34.176621,
@@ -3347,6 +3503,12 @@
  },
  "5923 North Monterey Road": null,
  "5929 W SUNSET BLVD": {
+  "address": "5929 W SUNSET BLVD, 90028",
+  "lat": 34.098118,
+  "lon": -118.318999,
+  "score": 100
+ },
+ "5929 W Sunset Blvd": {
   "address": "5929 W SUNSET BLVD, 90028",
   "lat": 34.098118,
   "lon": -118.318999,
@@ -3392,6 +3554,12 @@
   "address": "601 W PICO BLVD, 90015",
   "lat": 34.040158,
   "lon": -118.266878,
+  "score": 100
+ },
+ "6011 South 5th Avenue": {
+  "address": "6011 S 5TH AVE, 90043",
+  "lat": 33.985316,
+  "lon": -118.322618,
   "score": 100
  },
  "6023 W RODGERTON DR": {
@@ -3677,6 +3845,18 @@
   "lon": -118.444308,
   "score": 100
  },
+ "6638 North Atoll Avenue": {
+  "address": "6638 N ATOLL AVE, 91606",
+  "lat": 34.190943,
+  "lon": -118.419482,
+  "score": 100
+ },
+ "6650 North Van Nuys Boulevard": {
+  "address": "6650 N VAN NUYS BLVD, 91405",
+  "lat": 34.191605,
+  "lon": -118.448673,
+  "score": 100
+ },
  "6725 Kester Ave": {
   "address": "6725 N KESTER AVE, 91405",
   "lat": 34.192777,
@@ -3713,6 +3893,12 @@
   "lon": -118.304242,
   "score": 100
  },
+ "6829 North Lankershim Boulevard": {
+  "address": "6829 N LANKERSHIM BLVD, 91605",
+  "lat": 34.194635,
+  "lon": -118.387848,
+  "score": 100
+ },
  "6851 West Imperial Highway": {
   "address": "6851 W IMPERIAL HWY, 90045",
   "lat": 33.931536,
@@ -3742,6 +3928,12 @@
   "lat": 34.196837,
   "lon": -118.448677,
   "score": 99.06
+ },
+ "6961 North Jellico Avenue": {
+  "address": "6961 N JELLICO AVE, 91406",
+  "lat": 34.196775,
+  "lon": -118.51746,
+  "score": 100
  },
  "6th St & Harbor Blvd": {
   "address": "W 6TH ST & S HARBOR BLVD, 90731",
@@ -3778,6 +3970,18 @@
   "lat": 34.090773,
   "lon": -118.341686,
   "score": 100
+ },
+ "7029 North Reseda Boulevard": {
+  "address": "7029 N RESEDA BLVD, 91335",
+  "lat": 34.198159,
+  "lon": -118.536111,
+  "score": 100
+ },
+ "7033 Owensmouth Avenue": {
+  "address": "7033 N OWENSMOUTH AVE, 91303",
+  "lat": 34.198,
+  "lon": -118.601627,
+  "score": 99.06
  },
  "7075 W FOOTHILL BLVD": {
   "address": "7075 W FOOTHILL BLVD, 91042",
@@ -3996,6 +4200,12 @@
   "score": 100
  },
  "806 N Waterloo St": {
+  "address": "806 N WATERLOO ST, 90026",
+  "lat": 34.075755,
+  "lon": -118.268129,
+  "score": 100
+ },
+ "806 North Waterloo Street": {
   "address": "806 N WATERLOO ST, 90026",
   "lat": 34.075755,
   "lon": -118.268129,
@@ -4438,7 +4648,14 @@
   "lon": -118.311219,
   "score": 100
  },
+ "9968 North Bordeaux Avenue": {
+  "address": "9968 N BORDEAUX AVE, 91331",
+  "lat": 34.252519,
+  "lon": -118.44483,
+  "score": 100
+ },
  "Adams Blvd": null,
+ "Ahmanson Recruit Training Center": null,
  "Aiglon Street & Almar Avenue": {
   "address": "W AIGLON ST & N ALMAR AVE, 90272",
   "lat": 34.043877,
@@ -4478,6 +4695,12 @@
   "lon": -118.265202,
   "score": 98.18
  },
+ "Avalon Blvd & Manchester Ave": {
+  "address": "S AVALON BLVD & E MANCHESTER AVE, 90003",
+  "lat": 33.960087,
+  "lon": -118.26513,
+  "score": 98.18
+ },
  "Avalon Blvd & Martin Luther King Jr. Blvd": {
   "address": "S AVALON BLVD & E MARTIN LUTHER KING, JR BLVD, 90011",
   "lat": 34.011081,
@@ -4494,6 +4717,7 @@
  "Badger Avenue Bridge, Port of Los Angeles": null,
  "Balboa Sports Complex": null,
  "Balboa Sports Complex, Sepulveda Basin Recreation Area": null,
+ "Ballona Wetlands": null,
  "Bartlett Hill Manor": null,
  "Berth 260/261, Fish Harbor, Terminal Island": null,
  "Berths 195-200A, Port of": null,
@@ -4783,6 +5007,12 @@
  "John S. Gibson Boulevard, Wilmington": null,
  "Jordan Downs": null,
  "Keswick Pocket Park": null,
+ "Kingsley Dr & 4th St": {
+  "address": "S KINGSLEY DR & W 4TH ST, 90020",
+  "lat": 34.067196,
+  "lon": -118.302863,
+  "score": 98.18
+ },
  "Kingsley Drive": null,
  "Kinney Street": null,
  "Kling St & Beeman Ave": {
@@ -4816,6 +5046,12 @@
   "lon": -118.4553,
   "score": 98.18
  },
+ "Lankershim Blvd & Chandler Blvd": {
+  "address": "N LANKERSHIM BLVD & W CHANDLER BLVD, 91601",
+  "lat": 34.168914,
+  "lon": -118.377072,
+  "score": 98.18
+ },
  "Las Palmas Senior Center": null,
  "Laurel Canyon Boulevard & Sheldon Street": {
   "address": "N LAUREL CANYON BLVD & W SHELDON ST, 91352",
@@ -4832,6 +5068,7 @@
  "Los Angeles City Hall": null,
  "Los Angeles Convention Center": null,
  "Los Angeles International Airport": null,
+ "Los Angeles River": null,
  "Los Angeles River Bike Path": null,
  "Los Angeles Union Station West": null,
  "Los Angeles Zoo, 5333 Zoo Drive": null,
@@ -4859,6 +5096,7 @@
   "lon": -118.338597,
   "score": 98.18
  },
+ "Metropolitan Detention Center": null,
  "Mission Community Police Station": null,
  "Mission Mile": null,
  "Mount Carmel Park": null,
@@ -4888,6 +5126,7 @@
   "lon": -118.295568,
   "score": 99.09
  },
+ "North Hollywood B and G line station": null,
  "North Hollywood Station": null,
  "Northeast Community Police Station": null,
  "Northridge Recreation Center": null,
@@ -4960,6 +5199,12 @@
  "Palisades Tennis Courts": null,
  "Park Mesa Heights": null,
  "Park Place Head Start Center": null,
+ "Paseo Del Mar & Gaffey St": {
+  "address": "W PASEO DEL MAR & S GAFFEY ST, 90731",
+  "lat": 33.706503,
+  "lon": -118.292855,
+  "score": 98.14
+ },
  "Pico Blvd": null,
  "Pico Rivera Regional Rail Station": null,
  "Pico/Genessee Community Pocket Park": null,
@@ -5003,8 +5248,15 @@
  "Senator Bill Greene Memorial Park": null,
  "Sepulveda Basin": null,
  "Sepulveda Basin Sports Complex": null,
+ "Sepulveda Blvd & Valley Meadow Dr": {
+  "address": "N SEPULVEDA BLVD & N VALLEY MEADOW ROAD, 91403",
+  "lat": 34.138071,
+  "lon": -118.479425,
+  "score": 95.91
+ },
  "Sepulveda Boulevard Tunnel near Mulholland Drive": null,
  "Sepulveda House": null,
+ "Sepulveda Orange Line Station": null,
  "Shoreline Drive, Long Beach": null,
  "Sixth Street Viaduct": null,
  "Skid Row": null,
@@ -5084,6 +5336,7 @@
  "TRACT: TR 8254 BLOCK: LOT: 96": null,
  "TRACT: TR 8254 BLOCK: LOT: 97 ARB: 2": null,
  "Taxco Theater": null,
+ "Taylor Yard Paseo del Rio": null,
  "Terminal 4, Los Angeles International Airport": null,
  "Terminal 6, Los Angeles International Airport": null,
  "Terminal 7, Los Angeles International Airport": null,
@@ -5107,6 +5360,7 @@
   "lon": -118.236632,
   "score": 98.18
  },
+ "Universal City Metro Station": null,
  "Vacant parcel across Friar St, APN 2241-007-027": null,
  "Valley Glen": null,
  "Van Nuys Airport": null,
@@ -5124,6 +5378,7 @@
   "score": 98.18
  },
  "Van Nuys Community Police Station": null,
+ "Van Nuys Orange Line Station": null,
  "Van Nuys Sherman Oaks Aquatic Center": null,
  "Van Nuys Sherman Oaks War Memorial Park": null,
  "Vanalden Avenue & Balboa Boulevard": null,

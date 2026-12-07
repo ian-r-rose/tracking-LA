@@ -8,5 +8,30 @@
   "urls": [
     "https://planning.lacity.gov/pdiscaseinfo/caseNumber/DIR-2026-6354-SPPC-HCA",
     "https://planning.lacity.gov/pdiscaseinfo/caseNumber/ENV-2026-6355-EAF"
-  ]
+  ],
+  "summary": "Major remodel and expansion of a single-family home at 2534 W Arthur St in Northeast Los Angeles, with a 923-square-foot rear addition and a new 355-square-foot attached accessory dwelling unit (ADU).",
+  "topics": [
+    "land_use",
+    "housing"
+  ],
+  "locations": [
+    {
+      "text": "2534 W Arthur St, Los Angeles, CA",
+      "lat": 34.111637,
+      "lon": -118.23412,
+      "neighborhood": "Glassell Park"
+    }
+  ],
+  "details": {
+    "case_numbers": [
+      "DIR-2026-6354-SPPC-HCA",
+      "ENV-2026-6355-EAF"
+    ],
+    "council_district": 1,
+    "plan_area": "Northeast Los Angeles",
+    "action": "major remodel"
+  },
+  "flag": {
+    "reason": "Glassell Park, a watched neighborhood."
+  }
 }

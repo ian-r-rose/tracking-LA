@@ -8,5 +8,23 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-08-planning-and-land-use-management-v1.pdf",
     "https://lms.lacity.gov/files/26-0160-S161"
-  ]
+  ],
+  "summary": "A hearing on protests against a $4,073.39 city lien for nuisance abatement and code-violation costs at 4808 South Van Ness Avenue, where the council will decide whether to confirm the lien.",
+  "topics": [
+    "other"
+  ],
+  "locations": [
+    {
+      "text": "4808 South Van Ness Avenue, Los Angeles, CA",
+      "lat": 33.9999,
+      "lon": -118.317066,
+      "neighborhood": "Vermont Square"
+    }
+  ],
+  "details": {
+    "council_file": "26-0160-S161",
+    "council_district": 8,
+    "action": "lien confirmation hearing",
+    "amount": "$4,073.39"
+  }
 }

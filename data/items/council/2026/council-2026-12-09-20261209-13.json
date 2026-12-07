@@ -8,5 +8,14 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-09-council-v2.pdf",
     "https://lms.lacity.gov/files/26-1588"
-  ]
+  ],
+  "summary": "Council would receive LAPD's annual report on military equipment under AB 481 and renew the city ordinance that governs how that equipment is used.",
+  "topics": [
+    "public_safety"
+  ],
+  "locations": [],
+  "details": {
+    "council_file": "26-1588",
+    "action": "renewal of military equipment use ordinance"
+  }
 }

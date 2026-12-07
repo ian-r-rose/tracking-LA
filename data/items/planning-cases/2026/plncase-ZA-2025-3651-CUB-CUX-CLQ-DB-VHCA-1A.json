@@ -7,5 +7,28 @@
   "text": "[New City Planning case filing (application, not yet decided)]\nCase numbers: ZA-2025-3651-CUB-CUX-CLQ-DB-VHCA-1A\nAddress: 5929 W SUNSET BLVD\nFiled: 2026-12-04\nCouncil district: 13\nCommunity plan area: Hollywood",
   "urls": [
     "https://planning.lacity.gov/pdiscaseinfo/caseNumber/ZA-2025-3651-CUB-CUX-CLQ-DB-VHCA-1A"
-  ]
+  ],
+  "summary": "A new land-use application for 5929 W Sunset Blvd in Hollywood, filed December 4, 2026; the filing notice does not yet say what is proposed.",
+  "topics": [
+    "land_use"
+  ],
+  "locations": [
+    {
+      "text": "5929 W Sunset Blvd, Los Angeles, CA",
+      "lat": 34.098118,
+      "lon": -118.318999,
+      "neighborhood": "Hollywood"
+    }
+  ],
+  "details": {
+    "case_numbers": [
+      "ZA-2025-3651-CUB-CUX-CLQ-DB-VHCA-1A"
+    ],
+    "council_district": 13,
+    "plan_area": "Hollywood",
+    "action": "new case filing"
+  },
+  "flag": {
+    "reason": "Hollywood, a watched neighborhood."
+  }
 }

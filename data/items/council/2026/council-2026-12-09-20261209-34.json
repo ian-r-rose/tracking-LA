@@ -8,5 +8,16 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-09-council-v2.pdf",
     "https://lms.lacity.gov/files/26-1633"
-  ]
+  ],
+  "summary": "Approves $1.5 million from the police department's revolving training fund for 2026-27, split among executive development, professional development and tuition reimbursement.",
+  "topics": [
+    "budget",
+    "public_safety"
+  ],
+  "locations": [],
+  "details": {
+    "action": "training fund distribution",
+    "amount": "$1,500,000",
+    "council_file": "26-1633"
+  }
 }

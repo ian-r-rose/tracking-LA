@@ -8,5 +8,22 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-08-council-v2.pdf",
     "https://lms.lacity.gov/files/26-1632"
-  ]
+  ],
+  "summary": "Authorizes a sole-source contract of up to $2.7 million with Onterris Air Quality Services for air monitoring equipment and services at the Hyperion Water Reclamation Plant fence line, for five years plus an optional two-year renewal.",
+  "topics": [
+    "environment",
+    "budget"
+  ],
+  "locations": [
+    {
+      "text": "Hyperion Water Reclamation Plant"
+    }
+  ],
+  "details": {
+    "council_district": 11,
+    "action": "sole-source service agreement",
+    "amount": "$2,700,000",
+    "bureau": "Bureau of Sanitation",
+    "council_file": "26-1632"
+  }
 }

@@ -9,5 +9,16 @@
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-09-council-v2.pdf",
     "https://lms.lacity.gov/files/26-0906-S10"
   ],
-  "follows": "council-plum-2026-12-08-20261208-2"
+  "follows": "council-plum-2026-12-08-20261208-2",
+  "summary": "A draft urgency interim control ordinance that would block permits for large cold storage and distribution warehouses on industrial and light-industrial land in Boyle Heights.",
+  "topics": [
+    "land_use"
+  ],
+  "locations": [],
+  "details": {
+    "council_file": "26-0906-S10",
+    "council_district": 14,
+    "plan_area": "Boyle Heights Community Plan",
+    "action": "adoption of interim control ordinance"
+  }
 }

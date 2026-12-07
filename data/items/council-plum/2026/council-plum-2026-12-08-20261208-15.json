@@ -8,5 +8,23 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-08-planning-and-land-use-management-v1.pdf",
     "https://lms.lacity.gov/files/26-0160-S147"
-  ]
+  ],
+  "summary": "Council hearing on protests against a $3,951.03 lien for nuisance-abatement and code-violation costs at 13200 West Bloomfield Street, with a vote on whether to confirm it.",
+  "topics": [
+    "other"
+  ],
+  "locations": [
+    {
+      "text": "13200 West Bloomfield Street, Los Angeles, CA",
+      "lat": 34.149252,
+      "lon": -118.420147,
+      "neighborhood": "Sherman Oaks"
+    }
+  ],
+  "details": {
+    "council_district": 4,
+    "action": "lien confirmation hearing",
+    "amount": "$3,951.03",
+    "council_file": "26-0160-S147"
+  }
 }

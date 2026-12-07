@@ -9,5 +9,33 @@
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-09-council-v2.pdf",
     "https://lms.lacity.gov/files/26-1685"
   ],
-  "follows": "council-plum-2026-12-08-20261208-34"
+  "follows": "council-plum-2026-12-08-20261208-34",
+  "summary": "Appeal by the Sunset Hills Homeowners Association and neighbors of a haul route approval to export 3,619.2 cubic yards of earth from 9000 West Hopen Place and 1481 North Blue Jay Way.",
+  "topics": [
+    "land_use",
+    "environment"
+  ],
+  "locations": [
+    {
+      "text": "9000 West Hopen Place, Los Angeles, CA",
+      "lat": 34.099373,
+      "lon": -118.386731,
+      "neighborhood": "Hollywood Hills West"
+    },
+    {
+      "text": "1481 North Blue Jay Way, Los Angeles, CA",
+      "lat": 34.09904,
+      "lon": -118.386548,
+      "neighborhood": "Hollywood Hills West"
+    }
+  ],
+  "details": {
+    "case_numbers": [
+      "ENV-2025-878-CE"
+    ],
+    "council_district": 4,
+    "applicant": "Jimmy Toetz",
+    "action": "appeal of haul route approval",
+    "council_file": "26-1685"
+  }
 }

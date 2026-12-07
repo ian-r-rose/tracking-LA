@@ -8,5 +8,23 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-08-planning-and-land-use-management-v1.pdf",
     "https://lms.lacity.gov/files/26-0160-S149"
-  ]
+  ],
+  "summary": "A hearing on protests against a $4,025.51 city lien for nuisance abatement and code-violation costs at 9968 North Bordeaux Avenue, where the council will decide whether to confirm the lien.",
+  "topics": [
+    "other"
+  ],
+  "locations": [
+    {
+      "text": "9968 North Bordeaux Avenue, Los Angeles, CA",
+      "lat": 34.252519,
+      "lon": -118.44483,
+      "neighborhood": "Arleta"
+    }
+  ],
+  "details": {
+    "council_file": "26-0160-S149",
+    "council_district": 6,
+    "action": "lien confirmation hearing",
+    "amount": "$4,025.51"
+  }
 }

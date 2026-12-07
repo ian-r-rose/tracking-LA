@@ -8,5 +8,15 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-09-council-v2.pdf",
     "https://lms.lacity.gov/files/24-0919"
-  ]
+  ],
+  "summary": "Directs the Fire Department to identify idle oil wells in the city with state regulators, decide which should be plugged and abandoned, and determine what city enforcement is feasible.",
+  "topics": [
+    "environment",
+    "public_safety"
+  ],
+  "locations": [],
+  "details": {
+    "action": "idle oil well enforcement directives",
+    "council_file": "24-0919"
+  }
 }

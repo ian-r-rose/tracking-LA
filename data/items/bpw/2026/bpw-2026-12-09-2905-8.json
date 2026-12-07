@@ -8,5 +8,18 @@
   "urls": [
     "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=25686",
     "https://dpwlacity.primegov.com/api/compilemeetingattachmenthistory/historyattachment/?historyId=1a05ca98-208f-4689-b87d-d342f12da265"
-  ]
+  ],
+  "summary": "Authorization for the Bureau of Sanitation to sign a personal services contract with Samsara, Inc.",
+  "topics": [
+    "other"
+  ],
+  "locations": [],
+  "details": {
+    "case_numbers": [
+      "BPW-2026-0652"
+    ],
+    "applicant": "Samsara, Inc.",
+    "action": "personal services contract",
+    "bureau": "Bureau of Sanitation"
+  }
 }

@@ -9,5 +9,26 @@
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-09-council-v2.pdf",
     "https://lms.lacity.gov/files/26-1686"
   ],
-  "follows": "council-plum-2026-12-08-20261208-35"
+  "follows": "council-plum-2026-12-08-20261208-35",
+  "summary": "An appeal of a city approval for a haul route to export 3,935 cubic yards of earth from 516 North Carmelina Avenue. The council's last day to act is December 15, 2026.",
+  "topics": [
+    "land_use"
+  ],
+  "locations": [
+    {
+      "text": "516 North Carmelina Avenue, Los Angeles, CA",
+      "lat": 34.06461,
+      "lon": -118.48626,
+      "neighborhood": "Brentwood"
+    }
+  ],
+  "details": {
+    "case_numbers": [
+      "ENV-2026-1458-CE"
+    ],
+    "council_district": 11,
+    "council_file": "26-1686",
+    "applicant": "Benjamin Eshaghian",
+    "action": "appeal of Board of Building and Safety Commissioners approval of haul route application"
+  }
 }

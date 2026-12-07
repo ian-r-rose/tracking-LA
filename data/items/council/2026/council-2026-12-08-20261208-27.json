@@ -8,5 +8,16 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-08-council-v2.pdf",
     "https://lms.lacity.gov/files/26-1640"
-  ]
+  ],
+  "summary": "Council would approve a ten-year master services agreement with Axon Enterprise, Inc., worth up to $258,708,341.34, for LAPD body-worn cameras, TASER 10 conducted electrical weapons, in-car video and digital evidence management.",
+  "topics": [
+    "public_safety",
+    "budget"
+  ],
+  "locations": [],
+  "details": {
+    "council_file": "26-1640",
+    "action": "master services agreement",
+    "amount": "$258,708,341.34"
+  }
 }

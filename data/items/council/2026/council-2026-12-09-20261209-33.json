@@ -8,5 +8,14 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-09-council-v2.pdf",
     "https://lms.lacity.gov/files/25-0478"
-  ]
+  ],
+  "summary": "Asks city staff to report on training and authorizing more personnel to assess and approve the disposal of recreational vehicles stored in police garages, to ease yard crowding.",
+  "topics": [
+    "public_safety"
+  ],
+  "locations": [],
+  "details": {
+    "action": "report on RV valuation and disposal",
+    "council_file": "25-0478"
+  }
 }

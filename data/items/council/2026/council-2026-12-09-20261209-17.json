@@ -8,5 +8,14 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-09-council-v2.pdf",
     "https://lms.lacity.gov/files/25-1015-S2"
-  ]
+  ],
+  "summary": "Council would receive, for information, LAPD's semi-annual report on its Revolving Training Fund covering July 2025 through June 2026.",
+  "topics": [
+    "public_safety"
+  ],
+  "locations": [],
+  "details": {
+    "council_file": "25-1015-S2",
+    "action": "note and file report"
+  }
 }

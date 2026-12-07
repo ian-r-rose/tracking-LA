@@ -8,5 +8,26 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-08-planning-and-land-use-management-v1.pdf",
     "https://lms.lacity.gov/files/26-0160-S166"
-  ]
+  ],
+  "summary": "Council hears protests and decides whether to confirm a $4,073.71 city lien on 3929 North Randolph Avenue for nuisance abatement and code-violation costs.",
+  "topics": [
+    "other"
+  ],
+  "locations": [
+    {
+      "text": "3929 North Randolph Avenue, Los Angeles, CA",
+      "lat": 34.092627,
+      "lon": -118.17929,
+      "neighborhood": "El Sereno"
+    }
+  ],
+  "details": {
+    "case_numbers": [
+      "26-0160-S166"
+    ],
+    "council_district": 14,
+    "council_file": "26-0160-S166",
+    "action": "lien confirmation hearing",
+    "amount": "$4,073.71"
+  }
 }

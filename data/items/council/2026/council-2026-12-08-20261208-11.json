@@ -26,5 +26,8 @@
     "council_file": "26-1626",
     "council_district": 14,
     "action": "use agreement"
+  },
+  "flag": {
+    "reason": "Public lot in Downtown, a watched neighborhood."
   }
 }

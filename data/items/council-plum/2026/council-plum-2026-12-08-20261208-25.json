@@ -8,5 +8,26 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-08-planning-and-land-use-management-v1.pdf",
     "https://lms.lacity.gov/files/26-0160-S163"
-  ]
+  ],
+  "summary": "Council hears protests and decides whether to confirm an $8,762.23 city lien on 1032 West Pacific Coast Highway for nuisance abatement and code-violation costs.",
+  "topics": [
+    "other"
+  ],
+  "locations": [
+    {
+      "text": "1032 West Pacific Coast Highway, Los Angeles, CA",
+      "lat": 33.790443,
+      "lon": -118.275494,
+      "neighborhood": "Wilmington"
+    }
+  ],
+  "details": {
+    "case_numbers": [
+      "26-0160-S163"
+    ],
+    "council_district": 15,
+    "council_file": "26-0160-S163",
+    "action": "lien confirmation hearing",
+    "amount": "$8,762.23"
+  }
 }

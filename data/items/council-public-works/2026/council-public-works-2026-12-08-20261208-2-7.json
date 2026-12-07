@@ -8,5 +8,22 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-08-public-works-2-v1.pdf",
     "https://lms.lacity.gov/files/26-1654"
-  ]
+  ],
+  "summary": "Council motion to let work proceed on Columbus Avenue despite the city's one-year street cut moratorium, so water service can be installed at 4952 Columbus Avenue.",
+  "topics": [
+    "transportation"
+  ],
+  "locations": [
+    {
+      "text": "4952 Columbus Ave, Los Angeles, CA",
+      "lat": 34.160405,
+      "lon": -118.463928,
+      "neighborhood": "Sherman Oaks"
+    }
+  ],
+  "details": {
+    "council_file": "26-1654",
+    "council_district": 4,
+    "action": "motion for street cut moratorium exception"
+  }
 }

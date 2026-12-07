@@ -8,5 +8,26 @@
   "urls": [
     "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=25686",
     "https://dpwlacity.primegov.com/api/compilemeetingattachmenthistory/historyattachment/?historyId=ee23070b-95d2-4cc0-92bb-586056af3aa7"
-  ]
+  ],
+  "summary": "A third revision to Stantec's task order raises its budget from $2.2 million to $2.87 million for design support on the Los Angeles River and Arroyo Seco low-flow diversion projects.",
+  "topics": [
+    "environment"
+  ],
+  "locations": [
+    {
+      "text": "Los Angeles River"
+    },
+    {
+      "text": "Arroyo Seco"
+    }
+  ],
+  "details": {
+    "case_numbers": [
+      "BPW-2026-0649"
+    ],
+    "applicant": "Stantec Consulting Services, Inc.",
+    "action": "task order budget increase",
+    "amount": "$2,870,000",
+    "bureau": "Bureau of Engineering"
+  }
 }

@@ -8,5 +8,17 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-09-council-v2.pdf",
     "https://lms.lacity.gov/files/26-1080"
-  ]
+  ],
+  "summary": "Council would let LAPD retroactively accept a $100,000 state Alcohol Policing Partnership grant for July 2026 through June 2027. The funds would go to LAPD's grant fund and cover overtime and related costs.",
+  "topics": [
+    "public_safety",
+    "budget"
+  ],
+  "locations": [],
+  "details": {
+    "council_file": "26-1080",
+    "applicant": "Los Angeles Police Department",
+    "action": "grant acceptance",
+    "amount": "$100,000"
+  }
 }

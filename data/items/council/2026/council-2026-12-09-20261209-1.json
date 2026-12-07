@@ -8,5 +8,24 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-09-council-v2.pdf",
     "https://lms.lacity.gov/files/26-1667"
-  ]
+  ],
+  "summary": "Council would release the city's storm drain and sanitary sewer easement at 537 North Muskingum Avenue, under an ordinance authorizing the quitclaim after a $12,000 processing fee was paid.",
+  "topics": [
+    "land_use"
+  ],
+  "locations": [
+    {
+      "text": "537 North Muskingum Avenue, Los Angeles, CA",
+      "lat": 34.044063,
+      "lon": -118.539127,
+      "neighborhood": "Pacific Palisades"
+    }
+  ],
+  "details": {
+    "council_file": "26-1667",
+    "council_district": 11,
+    "action": "quitclaim of storm drain and sanitary sewer easement",
+    "amount": "$12,000",
+    "bureau": "Bureau of Engineering"
+  }
 }

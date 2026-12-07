@@ -8,5 +8,23 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-08-planning-and-land-use-management-v1.pdf",
     "https://lms.lacity.gov/files/14-0160-S432"
-  ]
+  ],
+  "summary": "Council hearing on protests against a $9,677.55 lien for nuisance-abatement and code-violation costs at 10778 North Glenoaks Boulevard, with a vote on whether to confirm it.",
+  "topics": [
+    "other"
+  ],
+  "locations": [
+    {
+      "text": "10778 North Glenoaks Boulevard, Los Angeles, CA",
+      "lat": 34.2656,
+      "lon": -118.40274,
+      "neighborhood": "Pacoima"
+    }
+  ],
+  "details": {
+    "council_district": 7,
+    "action": "lien confirmation hearing",
+    "amount": "$9,677.55",
+    "council_file": "14-0160-S432"
+  }
 }

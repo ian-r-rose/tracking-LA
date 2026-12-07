@@ -8,5 +8,33 @@
   "urls": [
     "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=25686",
     "https://dpwlacity.primegov.com/api/compilemeetingattachmenthistory/historyattachment/?historyId=2d0f73c6-0101-49b2-981e-281b973eaa92"
-  ]
+  ],
+  "summary": "Award of a $19.8 million contract to Sully-Miller Contracting to improve Avalon Boulevard from 56th Street to Manchester Avenue.",
+  "topics": [
+    "transportation"
+  ],
+  "locations": [
+    {
+      "text": "Avalon Blvd & 56th St, Los Angeles, CA",
+      "lat": 33.991569,
+      "lon": -118.265202,
+      "neighborhood": "South Park"
+    },
+    {
+      "text": "Avalon Blvd & Manchester Ave, Los Angeles, CA",
+      "lat": 33.960087,
+      "lon": -118.26513,
+      "neighborhood": "Green Meadows"
+    }
+  ],
+  "details": {
+    "case_numbers": [
+      "BPW-2026-0650"
+    ],
+    "council_district": 9,
+    "applicant": "Sully-Miller Contracting Company",
+    "action": "contract award",
+    "amount": "$19,789,084.50",
+    "bureau": "Bureau of Engineering; Bureau of Contract Administration"
+  }
 }

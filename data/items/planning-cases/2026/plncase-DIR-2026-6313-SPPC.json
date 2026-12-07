@@ -8,5 +8,29 @@
   "urls": [
     "https://planning.lacity.gov/pdiscaseinfo/caseNumber/DIR-2026-6313-SPPC",
     "https://planning.lacity.gov/pdiscaseinfo/caseNumber/ENV-2026-6314-EAF"
-  ]
+  ],
+  "summary": "Application to convert a 3,250-square-foot coffee shop at 5625 W Hollywood Blvd in Hollywood into a restaurant.",
+  "topics": [
+    "land_use"
+  ],
+  "locations": [
+    {
+      "text": "5625 W Hollywood Blvd, Los Angeles, CA",
+      "lat": 34.101789,
+      "lon": -118.312337,
+      "neighborhood": "Hollywood"
+    }
+  ],
+  "details": {
+    "case_numbers": [
+      "DIR-2026-6313-SPPC",
+      "ENV-2026-6314-EAF"
+    ],
+    "council_district": 13,
+    "plan_area": "Hollywood",
+    "action": "change of use"
+  },
+  "flag": {
+    "reason": "Hollywood, a watched neighborhood."
+  }
 }

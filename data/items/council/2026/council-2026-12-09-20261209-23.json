@@ -8,5 +8,18 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-09-council-v2.pdf",
     "https://lms.lacity.gov/files/26-1547"
-  ]
+  ],
+  "summary": "Council would ask LAPD to report on its response to an August 8, 2026 incident near the Metropolitan Detention Center, including its de-escalation rules at demonstrations involving federal agents. It would also ask for safeguards against city resources being used for civil immigration enforcement.",
+  "topics": [
+    "public_safety"
+  ],
+  "locations": [
+    {
+      "text": "Metropolitan Detention Center"
+    }
+  ],
+  "details": {
+    "council_file": "26-1547",
+    "action": "request for LAPD reports"
+  }
 }

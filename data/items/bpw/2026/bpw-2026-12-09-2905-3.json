@@ -8,5 +8,17 @@
   "urls": [
     "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=25686",
     "https://dpwlacity.primegov.com/api/compilemeetingattachmenthistory/historyattachment/?historyId=c9e50a5c-54bb-4005-9c1c-c70d27b7906b"
-  ]
+  ],
+  "summary": "Bid opening for Sidewalk Repair Program Package No. 88, covering sidewalks in seven council districts, with an estimate of $3.16 million.",
+  "topics": [
+    "transportation"
+  ],
+  "locations": [],
+  "details": {
+    "case_numbers": [
+      "BPW-2026-0648"
+    ],
+    "action": "bid opening",
+    "amount": "$3,156,769"
+  }
 }

@@ -8,5 +8,15 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-08-public-works-2-v1.pdf",
     "https://lms.lacity.gov/files/25-0752"
-  ]
+  ],
+  "summary": "A Bureau of Engineering report on the intake process for capital projects and the guiding principles for the Capital Infrastructure Program.",
+  "topics": [
+    "other"
+  ],
+  "locations": [],
+  "details": {
+    "council_file": "25-0752",
+    "bureau": "Bureau of Engineering",
+    "action": "report on intake process and guiding principles"
+  }
 }

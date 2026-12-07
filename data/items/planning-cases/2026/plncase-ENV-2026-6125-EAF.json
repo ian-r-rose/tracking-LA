@@ -7,5 +7,25 @@
   "text": "[New City Planning case filing (application, not yet decided)]\nCase numbers: ENV-2026-6125-EAF\nAddress: 1801 E 4TH ST\nFiled: 2026-11-19\nCouncil district: 14\nCommunity plan area: Boyle Heights\nDescription: Continue of nonconformng use of an existing mechanic/repair building; no any improvements or changes to eixsting building or use.",
   "urls": [
     "https://planning.lacity.gov/pdiscaseinfo/caseNumber/ENV-2026-6125-EAF"
-  ]
+  ],
+  "summary": "Request to let an existing mechanic and repair building at 1801 E 4th St in Boyle Heights keep operating as a nonconforming use, with no changes to the building or use.",
+  "topics": [
+    "land_use"
+  ],
+  "locations": [
+    {
+      "text": "1801 E 4th St, Los Angeles, CA",
+      "lat": 34.04313,
+      "lon": -118.219574,
+      "neighborhood": "Boyle Heights"
+    }
+  ],
+  "details": {
+    "case_numbers": [
+      "ENV-2026-6125-EAF"
+    ],
+    "council_district": 14,
+    "plan_area": "Boyle Heights",
+    "action": "continuation of nonconforming use"
+  }
 }

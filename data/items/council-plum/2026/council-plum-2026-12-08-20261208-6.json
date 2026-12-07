@@ -8,5 +8,28 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-08-planning-and-land-use-management-v1.pdf",
     "https://lms.lacity.gov/files/26-1498"
-  ]
+  ],
+  "summary": "Zone change that would allow demolishing a single-family house at 9247 North Wakefield Avenue and subdividing the lot into eight small lots, each with a two-story home.",
+  "topics": [
+    "land_use",
+    "housing"
+  ],
+  "locations": [
+    {
+      "text": "9247 North Wakefield Avenue, Los Angeles, CA",
+      "lat": 34.238202,
+      "lon": -118.448132,
+      "neighborhood": "Panorama City"
+    }
+  ],
+  "details": {
+    "case_numbers": [
+      "APCNV-2023-8204-ZC-HCA",
+      "VTT-84182-SL-HCA"
+    ],
+    "council_district": 6,
+    "applicant": "Nousheen Bai Memon, Trustee of The Family Values Irrevocable Trust",
+    "action": "zone change with subdivision",
+    "council_file": "26-1498"
+  }
 }

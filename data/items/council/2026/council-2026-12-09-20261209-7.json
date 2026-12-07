@@ -9,5 +9,20 @@
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-09-council-v2.pdf",
     "https://lms.lacity.gov/files/26-1635-S1"
   ],
-  "follows": "council-plum-2026-12-08-20261208-37"
+  "follows": "council-plum-2026-12-08-20261208-37",
+  "summary": "Council action on Mobility Plan 2035 street reclassifications in North Hollywood, Sherman Oaks, Valley Village and Van Nuys, adding wider sidewalks on streets that lead to Orange Line stations.",
+  "topics": [
+    "transportation",
+    "land_use"
+  ],
+  "locations": [],
+  "details": {
+    "case_numbers": [
+      "CPC-2025-5486-GPA",
+      "CPC-2018-3723-GPA-ZC-CDO-BL-CA"
+    ],
+    "applicant": "City of Los Angeles",
+    "action": "Mobility Plan street reclassifications",
+    "council_file": "26-1635-S1"
+  }
 }

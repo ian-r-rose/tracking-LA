@@ -8,5 +8,17 @@
   "urls": [
     "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=25686",
     "https://dpwlacity.primegov.com/api/compilemeetingattachmenthistory/historyattachment/?historyId=72c79a5b-f5f3-45c6-82b2-5d617f08b3fe"
-  ]
+  ],
+  "summary": "Board adoption of specifications and authorization to advertise bids for a $43 million construction services contract (CiSCo 14) across all council districts, with bids due January 20, 2027.",
+  "topics": [
+    "other"
+  ],
+  "locations": [],
+  "details": {
+    "case_numbers": [
+      "BPW-2026-0645"
+    ],
+    "action": "invitation for bids authorization",
+    "amount": "$43,000,000"
+  }
 }

@@ -8,5 +8,14 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-08-public-works-2-v1.pdf",
     "https://lms.lacity.gov/files/24-1347"
-  ]
+  ],
+  "summary": "Council motion asking that the climate-related needs of unhoused Angelenos be addressed with thought and urgency.",
+  "topics": [
+    "other"
+  ],
+  "locations": [],
+  "details": {
+    "council_file": "24-1347",
+    "action": "motion"
+  }
 }

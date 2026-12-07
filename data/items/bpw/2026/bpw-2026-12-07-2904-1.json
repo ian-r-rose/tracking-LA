@@ -8,5 +8,16 @@
   "urls": [
     "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=25616",
     "https://dpwlacity.primegov.com/api/compilemeetingattachmenthistory/historyattachment/?historyId=ab06c8e3-d627-4885-8901-528dfe61e53c"
-  ]
+  ],
+  "summary": "Update from Metro and the Department of Transportation on transportation projects, presented to the Board of Public Works.",
+  "topics": [
+    "transportation"
+  ],
+  "locations": [],
+  "details": {
+    "case_numbers": [
+      "BPW-2026-0644"
+    ],
+    "action": "report"
+  }
 }

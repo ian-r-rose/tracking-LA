@@ -8,5 +8,14 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-09-council-v2.pdf",
     "https://lms.lacity.gov/files/26-0029"
-  ]
+  ],
+  "summary": "Council would receive, for information only, LAPD's report on its current cannabis enforcement practices and the staffing and resources it says are needed to address illegal cannabis operations.",
+  "topics": [
+    "public_safety"
+  ],
+  "locations": [],
+  "details": {
+    "council_file": "26-0029",
+    "action": "note and file report"
+  }
 }

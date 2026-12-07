@@ -8,5 +8,23 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-08-planning-and-land-use-management-v1.pdf",
     "https://lms.lacity.gov/files/26-0160-S159"
-  ]
+  ],
+  "summary": "Council hearing on protests against a $4,158.51 lien for nuisance-abatement and code-violation costs at 6638 North Atoll Avenue, with a vote on whether to confirm it.",
+  "topics": [
+    "other"
+  ],
+  "locations": [
+    {
+      "text": "6638 North Atoll Avenue, Los Angeles, CA",
+      "lat": 34.190943,
+      "lon": -118.419482,
+      "neighborhood": "Valley Glen"
+    }
+  ],
+  "details": {
+    "council_district": 2,
+    "action": "lien confirmation hearing",
+    "amount": "$4,158.51",
+    "council_file": "26-0160-S159"
+  }
 }

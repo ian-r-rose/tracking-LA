@@ -7,5 +7,12 @@
   "text": "[4. CONSENT AGENDA ITEMS]\nDEPARTMENT’S REPORT dated November 13, 2026, relative to a donation valued at $2,500.00 to\n  fund Central Area’s holiday party, as set forth.  [BPC #26-373]\n\n  Recommendation(s) for Board action:\n\n  APPROVE the Department’s report.",
   "urls": [
     "https://ens.lacity.org/lapd/agendas/lapdagendas261201857_12082026.pdf"
-  ]
+  ],
+  "summary": "Approval of a $2,500 donation to fund the holiday party for the Central Area.",
+  "topics": ["public_safety", "budget"],
+  "locations": [],
+  "details": {
+    "amount": "$2,500.00",
+    "action": "donation acceptance"
+  }
 }

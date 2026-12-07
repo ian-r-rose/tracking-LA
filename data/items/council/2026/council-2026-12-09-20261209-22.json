@@ -8,5 +8,14 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-09-council-v2.pdf",
     "https://lms.lacity.gov/files/26-1514"
-  ]
+  ],
+  "summary": "Asks LAPD and the City Attorney to report on when LAPD must or may join federal search warrant operations, including its role in the October 19 Wilmington operations.",
+  "topics": [
+    "public_safety"
+  ],
+  "locations": [],
+  "details": {
+    "action": "report on federal search warrant participation",
+    "council_file": "26-1514"
+  }
 }

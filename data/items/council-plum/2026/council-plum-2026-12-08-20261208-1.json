@@ -8,5 +8,27 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-08-planning-and-land-use-management-v1.pdf",
     "https://lms.lacity.gov/files/26-0497"
-  ]
+  ],
+  "summary": "An appeal by the West Valley Alliance for Optimal Living of approval for a 1,479 sq ft Starbucks drive-through coffee shop at 23717 West Victory Boulevard, including a zone boundary adjustment so the site sits within commercial zoning. The item was continued from August 25, 2026.",
+  "topics": [
+    "land_use"
+  ],
+  "locations": [
+    {
+      "text": "23717 West Victory Boulevard, Los Angeles, CA",
+      "lat": 34.186712,
+      "lon": -118.643015,
+      "neighborhood": "West Hills"
+    }
+  ],
+  "details": {
+    "case_numbers": [
+      "ZA-2024-5222-CU2-ZBA-1A",
+      "ZA-2024-5222-CU2-ZBA"
+    ],
+    "council_district": 12,
+    "council_file": "26-0497",
+    "applicant": "Megdal Pizza, LLC",
+    "action": "appeal of conditional use permit and zone boundary adjustment approval"
+  }
 }

@@ -8,5 +8,24 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-08-council-v2.pdf",
     "https://lms.lacity.gov/files/26-0011-S29"
-  ]
+  ],
+  "summary": "Council would shift $109,000 from the District 15 street furniture fund to install speed tables and other safety work on Paseo Del Mar, plus $25,000 for related labor costs.",
+  "topics": [
+    "transportation",
+    "budget"
+  ],
+  "locations": [
+    {
+      "text": "Paseo Del Mar & Gaffey St, Los Angeles, CA",
+      "lat": 33.706503,
+      "lon": -118.292855,
+      "neighborhood": "San Pedro"
+    }
+  ],
+  "details": {
+    "council_file": "26-0011-S29",
+    "council_district": 15,
+    "action": "funding transfer",
+    "amount": "$109,000"
+  }
 }

@@ -8,5 +8,26 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-08-planning-and-land-use-management-v1.pdf",
     "https://lms.lacity.gov/files/26-0160-S170"
-  ]
+  ],
+  "summary": "Council hears protests and decides whether to confirm a $12,098.50 city lien on 5031 N Greenbush Ave for nuisance abatement and code-violation costs.",
+  "topics": [
+    "other"
+  ],
+  "locations": [
+    {
+      "text": "5031 N Greenbush Ave, Los Angeles, CA",
+      "lat": 34.161811,
+      "lon": -118.425846,
+      "neighborhood": "Sherman Oaks"
+    }
+  ],
+  "details": {
+    "case_numbers": [
+      "26-0160-S170"
+    ],
+    "council_district": 4,
+    "council_file": "26-0160-S170",
+    "action": "lien confirmation hearing",
+    "amount": "$12,098.50"
+  }
 }

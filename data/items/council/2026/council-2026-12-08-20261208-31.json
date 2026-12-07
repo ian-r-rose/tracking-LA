@@ -8,5 +8,22 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-08-council-v2.pdf",
     "https://lms.lacity.gov/files/26-1729"
-  ]
+  ],
+  "summary": "Final approval of a parcel map subdividing property at 5834 North Saint Clair Avenue, north of Emelita Street.",
+  "topics": [
+    "land_use"
+  ],
+  "locations": [
+    {
+      "text": "5834 North Saint Clair Avenue, Los Angeles, CA",
+      "lat": 34.176414,
+      "lon": -118.399893,
+      "neighborhood": "Valley Glen"
+    }
+  ],
+  "details": {
+    "council_district": 2,
+    "action": "final parcel map approval",
+    "council_file": "26-1729"
+  }
 }

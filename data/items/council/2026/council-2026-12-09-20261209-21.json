@@ -8,5 +8,19 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-09-council-v2.pdf",
     "https://lms.lacity.gov/files/26-1403"
-  ]
+  ],
+  "summary": "Approves a $50,000 city reward for information leading to the arrest and conviction of the person responsible for a hit-and-run case, paid from the Reserve Fund through the Police Department.",
+  "topics": [
+    "public_safety",
+    "budget"
+  ],
+  "locations": [],
+  "details": {
+    "case_numbers": [
+      "DR No. 2307-17100"
+    ],
+    "action": "reward payment",
+    "amount": "$50,000",
+    "council_file": "26-1403"
+  }
 }

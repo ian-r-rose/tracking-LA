@@ -8,5 +8,26 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-08-planning-and-land-use-management-v1.pdf",
     "https://lms.lacity.gov/files/26-1534"
-  ]
+  ],
+  "summary": "Council review of a vesting zone change at 9236 North Burnet Avenue from RA-1 to RD3-1 across the entire property, after the North Valley Area Planning Commission missed its deadline to act. The council must act by January 20, 2027.",
+  "topics": [
+    "land_use"
+  ],
+  "locations": [
+    {
+      "text": "9236 North Burnet Avenue, Los Angeles, CA",
+      "lat": 34.238228,
+      "lon": -118.463152,
+      "neighborhood": "North Hills"
+    }
+  ],
+  "details": {
+    "case_numbers": [
+      "APCNV-2024-7726-VZC-ADJ-HCA"
+    ],
+    "council_district": 7,
+    "council_file": "26-1534",
+    "applicant": "Henry Wang, Vibehen Porperty, LLC",
+    "action": "vesting zone change"
+  }
 }

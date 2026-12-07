@@ -8,5 +8,23 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-09-council-v2.pdf",
     "https://lms.lacity.gov/files/10-2468-S1"
-  ]
+  ],
+  "summary": "Council would adopt the updated Fire Hazard Severity Zone map for the city into the municipal code and ask the fire department for an outreach plan. It also asks for a 30-day report on whether the Ballona Wetlands can keep its fire hazard zone designation.",
+  "topics": [
+    "public_safety",
+    "land_use",
+    "parks"
+  ],
+  "locations": [
+    {
+      "text": "Ballona Wetlands"
+    }
+  ],
+  "details": {
+    "council_file": "10-2468-S1",
+    "action": "ordinance adoption"
+  },
+  "flag": {
+    "reason": "Citywide hazard map that touches the Ballona Wetlands, public open space."
+  }
 }

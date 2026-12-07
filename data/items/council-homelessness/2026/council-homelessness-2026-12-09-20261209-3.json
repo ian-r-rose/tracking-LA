@@ -8,5 +8,33 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-09-homelessness-and-health-committee-v2.pdf",
     "https://lms.lacity.gov/files/23-1022-S42"
-  ]
+  ],
+  "summary": "Council considers the third Fiscal Year 2026-27 homelessness funding report, including funding to operate interim housing sites at 1116-1118 South Mariposa (up to five years) and 7033 and 7019 Owensmouth Avenue (up to 15 years), both found exempt from CEQA.",
+  "topics": [
+    "budget"
+  ],
+  "locations": [
+    {
+      "text": "1116 South Mariposa, Los Angeles, CA",
+      "lat": 34.050545,
+      "lon": -118.298885,
+      "neighborhood": "Pico-Union"
+    },
+    {
+      "text": "7033 Owensmouth Avenue, Los Angeles, CA",
+      "lat": 34.198,
+      "lon": -118.601627,
+      "neighborhood": "Canoga Park"
+    }
+  ],
+  "details": {
+    "case_numbers": [
+      "23-1022-S42"
+    ],
+    "council_file": "23-1022-S42",
+    "action": "funding allocation"
+  },
+  "flag": {
+    "reason": "Interim housing site in Pico-Union, a watched neighborhood."
+  }
 }

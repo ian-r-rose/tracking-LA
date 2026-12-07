@@ -22,5 +22,8 @@
   "details": {
     "council_file": "26-1663",
     "action": "motion"
+  },
+  "flag": {
+    "reason": "Changes a public street with a protected bikeway."
   }
 }

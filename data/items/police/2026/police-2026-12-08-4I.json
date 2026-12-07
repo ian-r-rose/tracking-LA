@@ -7,5 +7,22 @@
   "text": "[4. CONSENT AGENDA ITEMS]\nDEPARTMENT’S REPORT dated November 18, 2026, relative to a donation valued at $26,000.00\n  for a replacement sign at Ahmanson Recruit Training Center, as set forth. [BPC #26-375]\n\n  Recommendation(s) for Board action:\n\n  APPROVE the Department’s report and TRANSMIT to the Mayor and City Council.",
   "urls": [
     "https://ens.lacity.org/lapd/agendas/lapdagendas261201857_12082026.pdf"
-  ]
+  ],
+  "summary": "Acceptance of a $26,000.00 donation for a replacement sign at the Ahmanson Recruit Training Center.",
+  "topics": [
+    "budget",
+    "other"
+  ],
+  "locations": [
+    {
+      "text": "Ahmanson Recruit Training Center"
+    }
+  ],
+  "details": {
+    "case_numbers": [
+      "BPC #26-375"
+    ],
+    "action": "donation acceptance",
+    "amount": "$26,000.00"
+  }
 }

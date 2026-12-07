@@ -8,5 +8,14 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-09-council-v2.pdf",
     "https://lms.lacity.gov/files/27-0001"
-  ]
+  ],
+  "summary": "Council would adopt its 2027 recess calendar, setting its winter, spring, summer, conference and holiday breaks for the year.",
+  "topics": [
+    "other"
+  ],
+  "locations": [],
+  "details": {
+    "council_file": "27-0001",
+    "action": "approval of 2027 Council recess schedule"
+  }
 }

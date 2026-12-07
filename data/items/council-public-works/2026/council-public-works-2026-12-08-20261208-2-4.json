@@ -8,5 +8,15 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-08-public-works-2-v1.pdf",
     "https://lms.lacity.gov/files/26-0758"
-  ]
+  ],
+  "summary": "Board of Public Works recommendations on the city's Capital Infrastructure Program.",
+  "topics": [
+    "other"
+  ],
+  "locations": [],
+  "details": {
+    "council_file": "26-0758",
+    "bureau": "Board of Public Works",
+    "action": "recommendations report"
+  }
 }

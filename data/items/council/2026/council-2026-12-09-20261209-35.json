@@ -8,5 +8,15 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-09-council-v2.pdf",
     "https://lms.lacity.gov/files/26-1650"
-  ]
+  ],
+  "summary": "Council would approve transferring the city's Official Police Garage contract for Service Area 4 from Absolute Tow Service, Inc. to Jon Nissley, owner of Kelmark Tow.",
+  "topics": [
+    "public_safety"
+  ],
+  "locations": [],
+  "details": {
+    "council_file": "26-1650",
+    "action": "transfer of ownership of Official Police Garage contract",
+    "applicant": "Jon Nissley, owner of Kelmark Tow"
+  }
 }

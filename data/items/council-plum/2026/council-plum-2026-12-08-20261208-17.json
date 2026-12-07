@@ -8,5 +8,23 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-08-planning-and-land-use-management-v1.pdf",
     "https://lms.lacity.gov/files/26-0160-S150"
-  ]
+  ],
+  "summary": "Council hearing on protests against a $4,009.55 lien for nuisance-abatement and code-violation costs at 15720 West Horace Street, with a vote on whether to confirm it.",
+  "topics": [
+    "other"
+  ],
+  "locations": [
+    {
+      "text": "15720 West Horace Street, Los Angeles, CA",
+      "lat": 34.269913,
+      "lon": -118.474728,
+      "neighborhood": "Granada Hills"
+    }
+  ],
+  "details": {
+    "council_district": 12,
+    "action": "lien confirmation hearing",
+    "amount": "$4,009.55",
+    "council_file": "26-0160-S150"
+  }
 }

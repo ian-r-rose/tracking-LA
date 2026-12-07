@@ -8,5 +8,24 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-08-council-v2.pdf",
     "https://lms.lacity.gov/files/26-1707"
-  ]
+  ],
+  "summary": "Council would let the Community Investment Department's Office of Youth Development use the City Hall Rotunda, Tom Bradley Tower and City Hall Forecourt on April 3, 2027 for its annual Youth Summit. The department would reimburse the city for costs.",
+  "topics": [
+    "other"
+  ],
+  "locations": [
+    {
+      "text": "City Hall Rotunda"
+    },
+    {
+      "text": "Tom Bradley Tower"
+    },
+    {
+      "text": "City Hall Forecourt"
+    }
+  ],
+  "details": {
+    "council_file": "26-1707",
+    "action": "facility use authorization"
+  }
 }

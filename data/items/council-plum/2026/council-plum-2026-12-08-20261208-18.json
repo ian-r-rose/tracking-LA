@@ -8,5 +8,26 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-08-planning-and-land-use-management-v1.pdf",
     "https://lms.lacity.gov/files/26-0160-S153"
-  ]
+  ],
+  "summary": "Council hears protests and decides whether to confirm a $4,148.73 city lien on 2222 South Vineyard Avenue for nuisance abatement and code-violation costs.",
+  "topics": [
+    "other"
+  ],
+  "locations": [
+    {
+      "text": "2222 South Vineyard Avenue, Los Angeles, CA",
+      "lat": 34.036731,
+      "lon": -118.340986,
+      "neighborhood": "Mid-City"
+    }
+  ],
+  "details": {
+    "case_numbers": [
+      "26-0160-S153"
+    ],
+    "council_district": 10,
+    "council_file": "26-0160-S153",
+    "action": "lien confirmation hearing",
+    "amount": "$4,148.73"
+  }
 }

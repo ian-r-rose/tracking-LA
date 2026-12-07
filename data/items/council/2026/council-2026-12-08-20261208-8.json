@@ -27,5 +27,8 @@
     ],
     "action": "grant acceptance and signage for renaming",
     "council_file": "26-1471"
+  },
+  "flag": {
+    "reason": "Public LA River greenway."
   }
 }

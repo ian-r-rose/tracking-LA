@@ -8,5 +8,34 @@
   "urls": [
     "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=25686",
     "https://dpwlacity.primegov.com/api/compilemeetingattachmenthistory/historyattachment/?historyId=15e881b7-a69a-4491-93ba-2a3d359d6705"
-  ]
+  ],
+  "summary": "Permit to remove 34 street trees along North Vineland Avenue and West Colorado Boulevard for the North Hollywood to Pasadena Bus Rapid Transit project, with replacement trees required.",
+  "topics": [
+    "transportation",
+    "environment"
+  ],
+  "locations": [
+    {
+      "text": "4900 N Vineland Ave, Los Angeles, CA",
+      "lat": 34.159661,
+      "lon": -118.370188,
+      "neighborhood": "North Hollywood"
+    },
+    {
+      "text": "1500 W Colorado Blvd, Los Angeles, CA",
+      "lat": 34.139121,
+      "lon": -118.19823,
+      "neighborhood": "Eagle Rock"
+    }
+  ],
+  "details": {
+    "case_numbers": [
+      "BPW-2026-0637"
+    ],
+    "action": "tree removal permit",
+    "bureau": "Bureau of Street Services"
+  },
+  "flag": {
+    "reason": "Tree removal along a transit project in Eagle Rock, a watched neighborhood."
+  }
 }

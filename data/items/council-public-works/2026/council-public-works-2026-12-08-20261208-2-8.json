@@ -8,5 +8,23 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-08-public-works-2-v1.pdf",
     "https://lms.lacity.gov/files/19-0767-S1"
-  ]
+  ],
+  "summary": "Engineering staff report on their investigation of recurring water runoff that sheets across Sepulveda Boulevard west of Valley Meadow Drive.",
+  "topics": [
+    "transportation"
+  ],
+  "locations": [
+    {
+      "text": "Sepulveda Blvd & Valley Meadow Dr, Los Angeles, CA",
+      "lat": 34.138071,
+      "lon": -118.479425,
+      "neighborhood": "Encino"
+    }
+  ],
+  "details": {
+    "council_file": "19-0767-S1",
+    "council_district": 4,
+    "bureau": "Bureau of Engineering",
+    "action": "investigation report"
+  }
 }
