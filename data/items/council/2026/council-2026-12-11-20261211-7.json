@@ -1,0 +1,33 @@
+{
+  "id": "council-2026-12-11-20261211-7",
+  "body": "council",
+  "meeting_date": "2026-12-11",
+  "item_number": "7",
+  "title": "HOUSING COMMITTEE REPORT and RESOLUTION relative to removing the property at 8204 South Harvard Boulevard (Case No. 795319), Assessor I.D. No. 6034-015-001,…",
+  "text": "[Council File 26-0005-S208; CD 8]\n[Items for which Public Hearings Have Been Held]\nHOUSING COMMITTEE REPORT and RESOLUTION relative to removing the property at 8204 South Harvard Boulevard (Case No. 795319), Assessor I.D. No. 6034-015-001, from the Rent Escrow Account Program (REAP).\nRecommendation(s) for Council action:\nAPPROVE the Housing Department (LAHD) report dated November 23, 2026, attached to the Council file, and ADOPT the accompanying RESOLUTION removing the property at 8204 South Harvard Boulevard (Case No. 795319), Assessor I.D. No. 6034-015-001, from the REAP.\nFiscal Impact Statement:\nNone submitted by the LAHD. Neither the City Administrative Officer nor the City Legislative Analyst has completed a financial analysis of this report.\nCommunity Impact Statement:\nNone submitted",
+  "urls": [
+    "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-11-council-v1.pdf",
+    "https://lms.lacity.gov/files/26-0005-S208"
+  ],
+  "follows": "council-housing-2026-12-02-20261202-5",
+  "summary": "The Housing Department asks council to remove the property at 8204 South Harvard Boulevard from the Rent Escrow Account Program.",
+  "topics": [
+    "other"
+  ],
+  "locations": [
+    {
+      "text": "8204 S Harvard Blvd, Los Angeles, CA",
+      "lat": 33.964496,
+      "lon": -118.306774,
+      "neighborhood": "Manchester Square"
+    }
+  ],
+  "details": {
+    "case_numbers": [
+      "795319"
+    ],
+    "council_file": "26-0005-S208",
+    "council_district": 8,
+    "action": "removal from Rent Escrow Account Program"
+  }
+}

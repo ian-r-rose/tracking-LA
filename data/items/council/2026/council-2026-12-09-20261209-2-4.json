@@ -1,0 +1,32 @@
+{
+  "id": "council-2026-12-09-20261209-2-4",
+  "body": "council",
+  "meeting_date": "2026-12-09",
+  "item_number": "4",
+  "title": "ARTS, PARKS, AND CITY FACILITIES COMMITTEE REPORT relative to a no-cost, revocable License Agreement with Palisades Village Co., LLC for the installment and…",
+  "text": "[Council File 26-1641; CD 11]\n[Items for which Public Hearings Have Been Held]\nARTS, PARKS, AND CITY FACILITIES COMMITTEE REPORT relative to a no-cost, revocable License Agreement with Palisades Village Co., LLC for the installment and operation of Los Angeles Police Department (LAPD) drone- related equipment on rooftop space located at 15279 Sunset Boulevard.\nRecommendation for Council action:\nAUTHORIZE the General Services Department (GSD) to negotiate and execute a no-cost, revocable rooftop license agreement with Palisades Village Co., LLC (Licensor) for approximately 300 square feet of rooftop space at 15279 Sunset Boulevard, Pacific Palisades, California 90272, for LAPD unmanned aircraft systems operations, substantially in accordance with the terms and conditions outlined in the Municipal Facilities Committee (MFC) report dated November 13, 2026, attached to the Council file, and the executed term sheet attached to said MFC report, including the Licensor’s responsibility for initial electrical infrastructure and ongoing electrical service at no cost to the City.\nFiscal Impact Statement:\nThe MFC reports that there is no General Fund impact as this is a no-cost license agreement. All maintenance and operational equipment costs are budgeted in LAPD’s Fiscal Year 2026-27 operational budget. The landlord will be financially responsible for all electrical infrastructure costs.\nCommunity Impact Statement:\nNone submitted",
+  "urls": [
+    "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-09-council-2-v1.pdf",
+    "https://lms.lacity.gov/files/26-1641"
+  ],
+  "follows": "council-arts-parks-2026-12-02-20261202-8",
+  "summary": "Authorization for General Services to sign a no-cost, revocable license with Palisades Village Co., LLC for LAPD drone equipment on rooftop space at 15279 Sunset Boulevard.",
+  "topics": [
+    "public_safety",
+    "other"
+  ],
+  "locations": [
+    {
+      "text": "15279 Sunset Boulevard, Los Angeles, CA",
+      "lat": 34.046986,
+      "lon": -118.525442,
+      "neighborhood": "Pacific Palisades"
+    }
+  ],
+  "details": {
+    "council_file": "26-1641",
+    "council_district": 11,
+    "applicant": "Palisades Village Co., LLC",
+    "action": "no-cost revocable license agreement"
+  }
+}

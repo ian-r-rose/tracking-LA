@@ -1,0 +1,33 @@
+{
+  "id": "council-2026-12-11-20261211-3",
+  "body": "council",
+  "meeting_date": "2026-12-11",
+  "item_number": "3",
+  "title": "HOUSING COMMITTEE REPORT and RESOLUTION relative to removing the property at 25507 South Frampton Avenue (Case No. 920386), Assessor I.D. No. 7410-028-040,…",
+  "text": "[Council File 24-0005-S156; CD 15]\n[Items for which Public Hearings Have Been Held]\nHOUSING COMMITTEE REPORT and RESOLUTION relative to removing the property at 25507 South Frampton Avenue (Case No. 920386), Assessor I.D. No. 7410-028-040, from the Rent Escrow Account Program (REAP).\nRecommendation(s) for Council action:\nAPPROVE the Housing Department (LAHD) report dated September 4, 2026, attached to the Council file, and ADOPT the accompanying RESOLUTION removing the property at 25507 South Frampton Avenue (Case No. 920386), Assessor I.D. No. 7410-028-040, from the REAP.\nFiscal Impact Statement:\nNone submitted by the LAHD. Neither the City Administrative Officer nor the CLA has completed a financial analysis of this report.\nCommunity Impact Statement:\nNone submitted",
+  "urls": [
+    "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-11-council-v1.pdf",
+    "https://lms.lacity.gov/files/24-0005-S156"
+  ],
+  "follows": "council-housing-2026-12-02-20261202-1",
+  "summary": "Housing Department request to remove a rental property at 25507 South Frampton Avenue from the Rent Escrow Account Program.",
+  "topics": [
+    "housing"
+  ],
+  "locations": [
+    {
+      "text": "25507 South Frampton Avenue, Los Angeles, CA",
+      "lat": 33.79238,
+      "lon": -118.299987,
+      "neighborhood": "Harbor City"
+    }
+  ],
+  "details": {
+    "case_numbers": [
+      "920386"
+    ],
+    "council_file": "24-0005-S156",
+    "council_district": 15,
+    "action": "removal from Rent Escrow Account Program"
+  }
+}

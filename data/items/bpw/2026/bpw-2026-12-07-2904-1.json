@@ -19,5 +19,11 @@
       "BPW-2026-0644"
     ],
     "action": "report"
+  },
+  "outcome": {
+    "status": "filed",
+    "text": "RECEIVED",
+    "source": "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=25718",
+    "recorded": "2026-12-08"
   }
 }

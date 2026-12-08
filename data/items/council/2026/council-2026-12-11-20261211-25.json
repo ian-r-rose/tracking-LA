@@ -1,0 +1,30 @@
+{
+  "id": "council-2026-12-11-20261211-25",
+  "body": "council",
+  "meeting_date": "2026-12-11",
+  "item_number": "25",
+  "title": "CONSIDERATION OF MOTION (YAROSLAVSKY FOR RAMAN – HERNANDEZ) relative to an exception to the City's one-year, street cut moratorium on Columbus Avenue to…",
+  "text": "[Council File 26-1654; CD 4]\n[Items for which Public Hearings Have Been Held]\nCONSIDERATION OF MOTION (YAROSLAVSKY FOR RAMAN – HERNANDEZ) relative to an exception to the City's one-year, street cut moratorium on Columbus Avenue to allow for the installation of water service at 4952 Columbus Avenue. (Public Works Committee report to be submitted in Council. If public hearing is not held in Committee, an opportunity for public comment will be provided.)\n(Please visit lms.lacity.gov for background documents.)\nCommunity Impact Statement:\nNone submitted",
+  "urls": [
+    "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-11-council-v1.pdf",
+    "https://lms.lacity.gov/files/26-1654"
+  ],
+  "follows": "council-public-works-2026-12-08-20261208-2-7",
+  "summary": "Council motion to let work proceed on Columbus Avenue despite the city's one-year street cut moratorium, so water service can be installed at 4952 Columbus Avenue.",
+  "topics": [
+    "transportation"
+  ],
+  "locations": [
+    {
+      "text": "4952 Columbus Ave, Los Angeles, CA",
+      "lat": 34.160405,
+      "lon": -118.463928,
+      "neighborhood": "Sherman Oaks"
+    }
+  ],
+  "details": {
+    "council_file": "26-1654",
+    "council_district": 4,
+    "action": "motion for street cut moratorium exception"
+  }
+}

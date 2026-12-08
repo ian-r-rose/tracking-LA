@@ -1,0 +1,32 @@
+{
+  "id": "council-2026-12-09-20261209-2-5",
+  "body": "council",
+  "meeting_date": "2026-12-09",
+  "item_number": "5",
+  "title": "ARTS, PARKS, AND CITY FACILITIES COMMITTEE REPORT relative to a no-cost revocable license agreement for the installment and operation of Los Angeles Police…",
+  "text": "[Council File 26-1648; CD 5]\n[Items for which Public Hearings Have Been Held]\nARTS, PARKS, AND CITY FACILITIES COMMITTEE REPORT relative to a no-cost revocable license agreement for the installment and operation of Los Angeles Police Department (LAPD) drone-related equipment on rooftop space located at 189 The Grove Drive.\nRecommendation for Council action:\nAUTHORIZE the General Services Department (GSD) to negotiate and execute a no-cost, revocable rooftop license agreement with The Grove, LLC (Licensor) for approximately 600 square feet of rooftop space at 189 The Grove Drive, Los Angeles, California 90036, for LAPD unmanned aircraft systems operations, substantially in accordance with the terms and conditions outlined in the Municipal Facilities Committee (MFC) report dated November 13, 2026, attached to the Council file, and the executed term sheet attached to said MFC report, including the Licensor’s responsibility for initial electrical infrastructure and ongoing electrical service at no cost to the City.\nFiscal Impact Statement:\nThe MFC reports that there is no General Fund impact as this is a no-cost license agreement. All maintenance and operational equipment costs are budgeted in LAPD’s Fiscal Year 2026-27 operational budget. The landlord will be financially responsible for all electrical infrastructure costs.\nCommunity Impact Statement:\nNone submitted",
+  "urls": [
+    "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-09-council-2-v1.pdf",
+    "https://lms.lacity.gov/files/26-1648"
+  ],
+  "follows": "council-arts-parks-2026-12-02-20261202-9",
+  "summary": "Authorization for General Services to sign a no-cost, revocable license with The Grove, LLC for LAPD drone equipment on rooftop space at 189 The Grove Drive.",
+  "topics": [
+    "public_safety",
+    "other"
+  ],
+  "locations": [
+    {
+      "text": "189 The Grove Drive, Los Angeles, CA",
+      "lat": 34.073006,
+      "lon": -118.356384,
+      "neighborhood": "Fairfax"
+    }
+  ],
+  "details": {
+    "council_file": "26-1648",
+    "council_district": 5,
+    "applicant": "The Grove, LLC",
+    "action": "no-cost revocable license agreement"
+  }
+}

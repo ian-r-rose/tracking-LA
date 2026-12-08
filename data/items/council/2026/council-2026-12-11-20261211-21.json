@@ -1,0 +1,38 @@
+{
+  "id": "council-2026-12-11-20261211-21",
+  "body": "council",
+  "meeting_date": "2026-12-11",
+  "item_number": "21",
+  "title": "STATUTORY EXEMPTION, COMMUNICATIONS FROM THE CITY ADMINISTRATIVE OFFICER, THE MAYOR, and THE BUREAU OF ENGINEERING relative to the Fiscal Year 2026-27 Third…",
+  "text": "[Council File 23-1022-S42]\n[Items for which Public Hearings Have Been Held]\nSTATUTORY EXEMPTION, COMMUNICATIONS FROM THE CITY ADMINISTRATIVE OFFICER, THE MAYOR, and THE BUREAU OF ENGINEERING relative to the Fiscal Year 2026-27 Third Homelessness Funding Report.\nFunding allocation and operation for a period of up to five years for the Interim housing site at 1116-1118 South Mariposa for those experiencing homelessness, are statutorily exempt from the California Environment Quality Act (CEQA) under PRC Section 21080.27.5, applicable to low barrier navigation centers; and Government Code Section 8698.4(a)(4) governing homeless shelter projects under a shelter crisis declaration.\nFunding allocation and operation for a period of up to 15 years for the Interim housing site at 7033 and 7019 Owensmouth Avenue for those experiencing homelessness, are statutorily exempt from CEQA under PRC Section 21080.27.5, applicable to low barrier navigation centers; and Government Code Section 8698.4(a)(4) governing homeless shelter projects under a shelter crisis declaration.\n(Homelessness and Health Committee report to be submitted in Council. If public hearing is not held in Committee, an opportunity for public comment will be provided.)\n(Please visit lms.lacity.gov for background documents.)\nCommunity Impact Statement:\nNone submitted",
+  "urls": [
+    "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-11-council-v1.pdf",
+    "https://lms.lacity.gov/files/23-1022-S42"
+  ],
+  "follows": "council-homelessness-2026-12-09-20261209-3",
+  "summary": "Council considers the third Fiscal Year 2026-27 homelessness funding report, including funding to operate interim housing sites at 1116-1118 South Mariposa (up to five years) and 7033 and 7019 Owensmouth Avenue (up to 15 years), both found exempt from CEQA.",
+  "topics": [
+    "budget"
+  ],
+  "locations": [
+    {
+      "text": "1116 South Mariposa, Los Angeles, CA",
+      "lat": 34.050545,
+      "lon": -118.298885,
+      "neighborhood": "Pico-Union"
+    },
+    {
+      "text": "7033 Owensmouth Avenue, Los Angeles, CA",
+      "lat": 34.198,
+      "lon": -118.601627,
+      "neighborhood": "Canoga Park"
+    }
+  ],
+  "details": {
+    "case_numbers": [
+      "23-1022-S42"
+    ],
+    "council_file": "23-1022-S42",
+    "action": "funding allocation"
+  }
+}

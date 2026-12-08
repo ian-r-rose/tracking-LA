@@ -1,0 +1,33 @@
+{
+  "id": "council-2026-12-11-20261211-8",
+  "body": "council",
+  "meeting_date": "2026-12-11",
+  "item_number": "8",
+  "title": "HOUSING COMMITTEE REPORT and RESOLUTION relative to removing the property at 4081 South Hillcrest Drive (Case No. 967829), Assessor I.D. No. 5030-019-010,…",
+  "text": "[Council File 26-0005-S209; CD 10]\n[Items for which Public Hearings Have Been Held]\nHOUSING COMMITTEE REPORT and RESOLUTION relative to removing the property at 4081 South Hillcrest Drive (Case No. 967829), Assessor I.D. No. 5030-019-010, from the Rent Escrow Account Program (REAP).\nRecommendation(s) for Council action:\nAPPROVE the Housing Department (LAHD) report dated November 23, 2026, attached to the Council file, and ADOPT the accompanying RESOLUTION removing the property at 4081 South Hillcrest Drive (Case No. 967829), Assessor I.D. No. 5030-019-010, from the REAP.\nFiscal Impact Statement:\nNone submitted by the LAHD. Neither the City Administrative Officer nor the City Legislative Analyst has completed a financial analysis of this report.\nCommunity Impact Statement:\nNone submitted",
+  "urls": [
+    "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-11-council-v1.pdf",
+    "https://lms.lacity.gov/files/26-0005-S209"
+  ],
+  "follows": "council-housing-2026-12-02-20261202-6",
+  "summary": "The Housing Department asks council to remove the property at 4081 South Hillcrest Drive from the Rent Escrow Account Program.",
+  "topics": [
+    "other"
+  ],
+  "locations": [
+    {
+      "text": "4081 S Hillcrest Dr, Los Angeles, CA",
+      "lat": 34.011989,
+      "lon": -118.348442,
+      "neighborhood": "Baldwin Hills/Crenshaw"
+    }
+  ],
+  "details": {
+    "case_numbers": [
+      "967829"
+    ],
+    "council_file": "26-0005-S209",
+    "council_district": 10,
+    "action": "removal from Rent Escrow Account Program"
+  }
+}

@@ -32,5 +32,11 @@
   },
   "flag": {
     "reason": "New filing in Echo Park, a watched neighborhood."
+  },
+  "outcome": {
+    "status": "approved",
+    "text": "DIR action: APPROVED WITH CONDITIONS (Dec 8, 2026); appeal period ends 12/23/2026",
+    "source": "https://planning.lacity.gov/pdiscaseinfo/caseNumber/DIR-2026-5418-CDO",
+    "recorded": "2026-12-08"
   }
 }

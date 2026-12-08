@@ -1,0 +1,34 @@
+{
+  "id": "council-2026-12-09-20261209-2-7",
+  "body": "council",
+  "meeting_date": "2026-12-09",
+  "item_number": "7",
+  "title": "ARTS, PARKS, AND CITY FACILITIES COMMITTEE REPORT relative to the negotiation of a lease agreement with CIM Group for the City-owned retail/office space…",
+  "text": "[Council File 26-1326; CD 13]\n[Items for which Public Hearings Have Been Held]\nARTS, PARKS, AND CITY FACILITIES COMMITTEE REPORT relative to the negotiation of a lease agreement with CIM Group for the City-owned retail/office space located at 1710 North Cherokee Avenue, Suite C.\nRecommendation for Council action, pursuant to Motion (Soto-Martinez – Rodriguez):\nINSTRUCT the General Services Department, with the assistance of the City Attorney and City Administrative Officer (CAO), to negotiate a lease agreement at market rate with CIM Group at the City-owned retail/office space located at 1710 North Cherokee Avenue, Suite C.\nFiscal Impact Statement:\nNeither the CAO nor the Chief Legislative Analyst has completed a financial analysis of this report.\nCommunity Impact Statement:\nNone submitted",
+  "urls": [
+    "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-09-council-2-v1.pdf",
+    "https://lms.lacity.gov/files/26-1326"
+  ],
+  "follows": "council-arts-parks-2026-12-02-20261202-22",
+  "summary": "Directs negotiation of a lease with CIM Group for a City-owned retail/office suite at 1710 North Cherokee Avenue, Suite C.",
+  "topics": [
+    "other"
+  ],
+  "locations": [
+    {
+      "text": "1710 North Cherokee Avenue, Los Angeles, CA",
+      "lat": 34.102039,
+      "lon": -118.334706,
+      "neighborhood": "Hollywood"
+    }
+  ],
+  "details": {
+    "council_district": 13,
+    "case_numbers": [
+      "26-1326"
+    ],
+    "applicant": "CIM Group",
+    "action": "negotiate lease agreement",
+    "council_file": "26-1326"
+  }
+}
