@@ -2312,6 +2312,12 @@
   "lon": -118.228718,
   "score": 100
  },
+ "300 N TIGERTAIL ROAD": {
+  "address": "300 N TIGERTAIL ROAD, 90049",
+  "lat": 34.063843,
+  "lon": -118.479912,
+  "score": 100
+ },
  "300 S Ferry St": {
   "address": "300 S FERRY ST, 90731",
   "lat": 33.747464,
@@ -3505,6 +3511,12 @@
   "address": "585 W 14TH ST, 90731",
   "lat": 33.731444,
   "lon": -118.289806,
+  "score": 100
+ },
+ "5900 W 85TH PL": {
+  "address": "5900 W 85TH PL, 90045",
+  "lat": 33.960387,
+  "lon": -118.386235,
   "score": 100
  },
  "5923 N CORBIN AVE": {
