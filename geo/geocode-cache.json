@@ -115,6 +115,12 @@
   "lon": -118.275494,
   "score": 100
  },
+ "10320 W VALLEY GLOW DR": {
+  "address": "10320 W VALLEY GLOW DR, 91040",
+  "lat": 34.250939,
+  "lon": -118.355722,
+  "score": 100
+ },
  "10336 N DE SOTO AVE": {
   "address": "10336 N DE SOTO AVE, 91311",
   "lat": 34.257945,
@@ -1177,6 +1183,12 @@
   "lon": -118.275388,
   "score": 100
  },
+ "15150 W SUNSET BLVD": {
+  "address": "15150 W SUNSET BLVD, 90272",
+  "lat": 34.045435,
+  "lon": -118.523555,
+  "score": 100
+ },
  "15202 W WEDDINGTON ST": {
   "address": "15202 W WEDDINGTON ST, 91411",
   "lat": 34.167225,
@@ -1429,10 +1441,22 @@
   "lon": -118.509982,
   "score": 100
  },
+ "1730 N MOUNT OLYMPUS DR": {
+  "address": "1730 N MOUNT OLYMPUS DR, 90046",
+  "lat": 34.104261,
+  "lon": -118.365272,
+  "score": 100
+ },
  "17317 West Ventura Boulevard": {
   "address": "17317 W VENTURA BLVD, 91316",
   "lat": 34.160984,
   "lon": -118.510139,
+  "score": 100
+ },
+ "1735 N MICHELTORENA ST": {
+  "address": "1735 N MICHELTORENA ST, 90026",
+  "lat": 34.092115,
+  "lon": -118.273022,
   "score": 100
  },
  "17401 W VENTURA BLVD": {
@@ -1457,6 +1481,12 @@
   "address": "1754 N MANDEVILLE CANYON ROAD, 90049",
   "lat": 34.065695,
   "lon": -118.493011,
+  "score": 100
+ },
+ "17565 W CHASE ST": {
+  "address": "17565 W CHASE ST, 91325",
+  "lat": 34.224125,
+  "lon": -118.516472,
   "score": 100
  },
  "17570 Posetano Road": {
@@ -1657,6 +1687,12 @@
   "lon": -118.563893,
   "score": 100
  },
+ "1982 N REDESDALE AVE": {
+  "address": "1982 N REDESDALE AVE, 90039",
+  "lat": 34.095063,
+  "lon": -118.266311,
+  "score": 100
+ },
  "19821 W RINALDI ST": null,
  "19821 W Rinaldi St": {
   "address": "19821 W RINALDI ST, 91326",
@@ -1749,6 +1785,12 @@
   "lon": -118.236192,
   "score": 100
  },
+ "2033 N GRAMERCY PL": {
+  "address": "2033 N GRAMERCY PL, 90068",
+  "lat": 34.108007,
+  "lon": -118.313295,
+  "score": 100
+ },
  "2040 N HILLHURST AVE": {
   "address": "2040 N HILLHURST AVE, 90027",
   "lat": 34.108846,
@@ -1795,6 +1837,12 @@
   "address": "2100 N LAUREL CANYON BLVD, 90046",
   "lat": 34.108906,
   "lon": -118.369694,
+  "score": 100
+ },
+ "21022 W SAN JOSE ST": {
+  "address": "21022 W SAN JOSE ST, 91311",
+  "lat": 34.260807,
+  "lon": -118.591297,
   "score": 100
  },
  "21126 West Chatsworth Street": {
