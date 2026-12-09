@@ -610,6 +610,12 @@
   "lon": -118.397791,
   "score": 100
  },
+ "1221 N ROSCOMARE ROAD": {
+  "address": "1221 N ROSCOMARE ROAD, 90077",
+  "lat": 34.091516,
+  "lon": -118.462299,
+  "score": 100
+ },
  "12222 W VENICE BLVD": {
   "address": "12222 W VENICE BLVD, 90066",
   "lat": 34.004787,
@@ -1459,6 +1465,12 @@
   "lon": -118.559492,
   "score": 99.06
  },
+ "17614 W POSETANO ROAD": {
+  "address": "17614 W POSETANO ROAD, 90272",
+  "lat": 34.040802,
+  "lon": -118.560089,
+  "score": 100
+ },
  "1767 N Vermont Ave": {
   "address": "1767 N VERMONT AVE, 90027",
   "lat": 34.103014,
@@ -1789,6 +1801,12 @@
   "address": "21126 W CHATSWORTH ST, 91311",
   "lat": 34.264434,
   "lon": -118.59337,
+  "score": 100
+ },
+ "2115 S ESTRELLA AVE": {
+  "address": "2115 S ESTRELLA AVE, 90007",
+  "lat": 34.033012,
+  "lon": -118.276069,
   "score": 100
  },
  "2115 West Jefferson Boulevard": {
@@ -2798,6 +2816,12 @@
   "lon": -118.310963,
   "score": 100
  },
+ "4014 N VERDUGO VIEW DR": {
+  "address": "4014 N VERDUGO ROAD, 90065",
+  "lat": 34.123307,
+  "lon": -118.231319,
+  "score": 89.59
+ },
  "402 North Coronado Terrace": {
   "address": "402 N CORONADO TER, 90026",
   "lat": 34.072097,
@@ -2958,6 +2982,12 @@
   "address": "4322 S HONDURAS ST, 90011",
   "lat": 34.005137,
   "lon": -118.243958,
+  "score": 100
+ },
+ "434 E SOUTH VENICE BLVD": {
+  "address": "434 E SOUTH VENICE BLVD, 90291",
+  "lat": 33.986132,
+  "lon": -118.466797,
   "score": 100
  },
  "436 South Cloverdale Avenue": {
@@ -3385,6 +3415,12 @@
   "address": "5521 N RESEDA BLVD, 91356",
   "lat": 34.17042,
   "lon": -118.536069,
+  "score": 100
+ },
+ "5537 W SUNSET BLVD": {
+  "address": "5537 W SUNSET BLVD, 90028",
+  "lat": 34.098167,
+  "lon": -118.310508,
   "score": 100
  },
  "5545 W PICO BLVD": {

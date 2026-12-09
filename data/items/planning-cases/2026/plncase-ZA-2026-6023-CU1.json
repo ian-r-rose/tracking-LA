@@ -34,9 +34,9 @@
     "reason": "Hollywood Hills is a watched neighborhood."
   },
   "outcome": {
-    "status": "withdrawn",
-    "text": "ZA action: ADMINISTRATIVE CLOSURE (Dec 2, 2026)",
+    "status": "other",
+    "text": "ZA action: PENDING (Dec 4, 2026)",
     "source": "https://planning.lacity.gov/pdiscaseinfo/caseNumber/ZA-2026-6023-CU1",
-    "recorded": "2026-12-03"
+    "recorded": "2026-12-09"
   }
 }

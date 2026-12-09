@@ -4,16 +4,20 @@
   "meeting_date": "2026-12-03",
   "item_number": "CPC-2026-6328-CA",
   "title": "CITYWIDE: Code Amendment to clarify and harmonize RV Park regulations.",
-  "text": "[New City Planning case filing (application, not yet decided)]\nCase numbers: CPC-2026-6328-CA, ENV-2026-6329-EAF\nAddress: CITYWIDE\nFiled: 2026-12-03\nDescription: Code Amendment to clarify and harmonize RV Park regulations.",
+  "text": "[New City Planning case filing (application, not yet decided)]\nCase numbers: CPC-2026-6328-CA\nAddress: CITYWIDE\nFiled: 2026-12-03\nDescription: Code Amendment to clarify and harmonize RV Park regulations.",
   "urls": [
-    "https://planning.lacity.gov/pdiscaseinfo/caseNumber/CPC-2026-6328-CA",
-    "https://planning.lacity.gov/pdiscaseinfo/caseNumber/ENV-2026-6329-EAF"
+    "https://planning.lacity.gov/pdiscaseinfo/caseNumber/CPC-2026-6328-CA"
   ],
   "summary": "Citywide code amendment to clarify and harmonize the city's rules for recreational vehicle (RV) parks.",
-  "topics": ["land_use"],
+  "topics": [
+    "land_use"
+  ],
   "locations": [],
   "details": {
-    "case_numbers": ["CPC-2026-6328-CA", "ENV-2026-6329-EAF"],
+    "case_numbers": [
+      "CPC-2026-6328-CA",
+      "ENV-2026-6329-EAF"
+    ],
     "action": "code amendment"
   }
 }
