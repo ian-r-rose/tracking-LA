@@ -30,5 +30,11 @@
   },
   "flag": {
     "reason": "Filing in Silver Lake, a watched neighborhood."
+  },
+  "outcome": {
+    "status": "other",
+    "text": "ADM action: AUTHORIZED (Dec 10, 2026)",
+    "source": "https://planning.lacity.gov/pdiscaseinfo/caseNumber/ADM-2026-5253-RBPA",
+    "recorded": "2026-12-10"
   }
 }

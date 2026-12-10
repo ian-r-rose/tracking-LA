@@ -598,6 +598,12 @@
   "lon": -118.295958,
   "score": 100
  },
+ "12011 W SAN VICENTE BLVD": {
+  "address": "12011 W SAN VICENTE BLVD, 90049",
+  "lat": 34.052282,
+  "lon": -118.473365,
+  "score": 100
+ },
  "121 N ROBINSON ST": {
   "address": "121 N ROBINSON ST, 90026",
   "lat": 34.073003,
@@ -705,6 +711,12 @@
   "lat": 34.151415,
   "lon": -118.407728,
   "score": 99.06
+ },
+ "12746 W JEFFERSON BLVD": {
+  "address": "12746 W JEFFERSON BLVD, 90094",
+  "lat": 33.977513,
+  "lon": -118.417481,
+  "score": 100
  },
  "12755 W BURBANK BLVD": {
   "address": "12755 W BURBANK BLVD, 91607",
@@ -2272,6 +2284,12 @@
   "lat": 34.046485,
   "lon": -118.407845,
   "score": 99.06
+ },
+ "2580 N CAHUENGA BLVD": {
+  "address": "2580 N CAHUENGA BLVD WEST, 90068",
+  "lat": 34.115116,
+  "lon": -118.33714,
+  "score": 99.08
  },
  "25926 S Western Ave": {
   "address": "25926 S WESTERN AVE, 90710",
@@ -4626,6 +4644,12 @@
   "lon": -118.527399,
   "score": 100
  },
+ "8665 W APPIAN WAY": {
+  "address": "8665 W APPIAN WAY, 90046",
+  "lat": 34.107443,
+  "lon": -118.380872,
+  "score": 100
+ },
  "8700 Beverly Blvd": {
   "address": "8700 W BEVERLYWOOD ST, 90034",
   "lat": 34.037004,
@@ -4826,6 +4850,12 @@
   "address": "9832 W WANDA PARK DR, 90210",
   "lat": 34.115707,
   "lon": -118.432642,
+  "score": 100
+ },
+ "9855 N ALDEA AVE": {
+  "address": "9855 N ALDEA AVE, 91325",
+  "lat": 34.24946,
+  "lon": -118.509033,
   "score": 100
  },
  "989 S St Andrews Pl": {
