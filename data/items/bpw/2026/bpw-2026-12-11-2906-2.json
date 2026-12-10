@@ -8,5 +8,20 @@
   "urls": [
     "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=25705",
     "https://dpwlacity.primegov.com/api/compilemeetingattachmenthistory/historyattachment/?historyId=2d0bea7c-8db7-44e1-b3a0-be8dfe11aea7"
-  ]
+  ],
+  "summary": "Board approval to encumber $70,000 for water utility charges at Green Acre Farm in Bakersfield for fiscal year 2026-27.",
+  "topics": [
+    "budget"
+  ],
+  "locations": [
+    {
+      "text": "Green Acre Farm, Bakersfield, CA"
+    }
+  ],
+  "details": {
+    "council_district": 11,
+    "bureau": "Bureau of Sanitation",
+    "action": "authority for expenditure",
+    "amount": "$70,000"
+  }
 }

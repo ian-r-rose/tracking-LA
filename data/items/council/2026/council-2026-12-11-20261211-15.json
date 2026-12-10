@@ -8,5 +8,15 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-11-council-v1.pdf",
     "https://lms.lacity.gov/files/10-1567-S2"
-  ]
+  ],
+  "summary": "Approves a 10-year luggage cart concession agreement at Los Angeles International Airport with Smarte Carte, Inc., with three one-year extension options. The agreement is expected to generate about $2.5 million over the base term, and LAWA would reimburse up to $800,000 for electrical installation costs.",
+  "topics": ["other"],
+  "locations": [{"text": "Los Angeles International Airport, Los Angeles, CA"}],
+  "details": {
+    "council_file": "10-1567-S2",
+    "council_district": 11,
+    "action": "concession agreement approval",
+    "applicant": "Smarte Carte, Inc.",
+    "amount": "$2.5 million"
+  }
 }

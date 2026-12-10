@@ -7,5 +7,22 @@
   "text": "[New City Planning case filing (application, not yet decided)]\nCase numbers: AA-2026-6398-PMUL\nAddress: 4014 N VERDUGO VIEW DR\nFiled: 2026-12-08\nCouncil district: 1\nCommunity plan area: Northeast Los Angeles\nDescription: SB 9 Urban Lot Split.",
   "urls": [
     "https://planning.lacity.gov/pdiscaseinfo/caseNumber/AA-2026-6398-PMUL"
-  ]
+  ],
+  "summary": "A proposed SB 9 urban lot split at 4014 N Verdugo View Dr in Northeast Los Angeles. The application was filed December 8, 2026 and has not been decided.",
+  "topics": [
+    "land_use"
+  ],
+  "locations": [
+    {
+      "text": "4014 N Verdugo View Dr, Los Angeles, CA"
+    }
+  ],
+  "details": {
+    "case_numbers": [
+      "AA-2026-6398-PMUL"
+    ],
+    "council_district": 1,
+    "plan_area": "Northeast Los Angeles",
+    "action": "SB 9 urban lot split"
+  }
 }

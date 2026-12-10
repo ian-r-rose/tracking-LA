@@ -8,5 +8,20 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-11-council-v1.pdf",
     "https://lms.lacity.gov/files/26-1644"
-  ]
+  ],
+  "summary": "Council would ask the airport agency to report on how elevator workers on the Automated People Mover project will be paid wages owed under an arbitration award, and to find the project's operator in breach of its contract and pursue remedies.",
+  "topics": [
+    "transportation",
+    "other"
+  ],
+  "locations": [
+    {
+      "text": "Los Angeles International Airport (LAX)"
+    }
+  ],
+  "details": {
+    "council_file": "26-1644",
+    "council_district": 11,
+    "action": "report request and contract breach finding"
+  }
 }

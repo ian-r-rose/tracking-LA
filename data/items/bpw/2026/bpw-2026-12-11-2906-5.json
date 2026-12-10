@@ -8,5 +8,21 @@
   "urls": [
     "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=25705",
     "https://dpwlacity.primegov.com/api/compilemeetingattachmenthistory/historyattachment/?historyId=05a8b234-3c37-46d0-b5d5-da9f07709f19"
-  ]
+  ],
+  "summary": "Board recommendation that the City Engineer raise the budget for a sole-source consultant task order with Converse Consultants from $1.2 million to $1.33 million, to continue groundwater monitoring and remediation at the Western District Refuse Yard Project.",
+  "topics": [
+    "environment",
+    "budget"
+  ],
+  "locations": [
+    {
+      "text": "Western District Refuse Yard Project"
+    }
+  ],
+  "details": {
+    "council_district": 5,
+    "bureau": "Bureau of Engineering",
+    "action": "revised sole source task order",
+    "amount": "$1,330,000"
+  }
 }

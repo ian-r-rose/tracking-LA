@@ -7,5 +7,18 @@
   "text": "[Board of Library Commissioners, Exhibit B]\nRecommendation to accept a gift of $8,500 for Library Materials for the Sherman Oaks Branch Library from the Friends of the Sherman Oaks Branch Library.",
   "urls": [
     "https://ens.lacity.org/lapl/agendas/laplagendas266201902_12102026.pdf"
-  ]
+  ],
+  "summary": "Accepts an $8,500 gift from the Friends of the Sherman Oaks Branch Library for library materials at that branch.",
+  "topics": [
+    "other"
+  ],
+  "locations": [
+    {
+      "text": "Sherman Oaks Branch Library"
+    }
+  ],
+  "details": {
+    "action": "accept gift",
+    "amount": "$8,500"
+  }
 }

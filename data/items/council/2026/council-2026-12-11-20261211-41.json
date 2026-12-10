@@ -8,5 +8,23 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-11-council-v1.pdf",
     "https://lms.lacity.gov/files/26-0794"
-  ]
+  ],
+  "summary": "Asks the City Attorney to release right away a completed report on the Rancho LPG facility in San Pedro and the JCI Jones Chemical plant in Harbor Gateway.",
+  "topics": [
+    "public_safety",
+    "environment"
+  ],
+  "locations": [
+    {
+      "text": "Rancho LPG Holdings facility, San Pedro, Los Angeles, CA"
+    },
+    {
+      "text": "JCI Jones Chemical Inc. facility, Harbor Gateway, Los Angeles, CA"
+    }
+  ],
+  "details": {
+    "council_district": 15,
+    "action": "request to transmit City Attorney report",
+    "council_file": "26-0794"
+  }
 }

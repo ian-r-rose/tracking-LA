@@ -8,5 +8,12 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-11-council-v1.pdf",
     "https://lms.lacity.gov/files/26-1683"
-  ]
+  ],
+  "summary": "Council consideration of a motion on Los Angeles Police Department sworn officers who have duty restrictions, with a Personnel and Hiring Committee report submitted in Council. The agenda text does not state what the motion asks for.",
+  "topics": ["public_safety"],
+  "locations": [],
+  "details": {
+    "council_file": "26-1683",
+    "action": "motion consideration"
+  }
 }

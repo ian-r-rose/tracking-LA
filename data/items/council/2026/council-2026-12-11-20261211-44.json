@@ -8,5 +8,15 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-11-council-v1.pdf",
     "https://lms.lacity.gov/files/26-1747"
-  ]
+  ],
+  "summary": "Final map approval for Tract No. 82112 at 12913-12917 West Woodbridge Street, west of Coldwater Canyon Avenue, along with its subdivision improvement agreement and security documents.",
+  "topics": ["land_use"],
+  "locations": [{"text": "12913 W Woodbridge St, Los Angeles, CA"}],
+  "details": {
+    "case_numbers": ["Tract No. 82112"],
+    "council_file": "26-1747",
+    "council_district": 4,
+    "action": "final tract map approval",
+    "amount": "$9,064"
+  }
 }

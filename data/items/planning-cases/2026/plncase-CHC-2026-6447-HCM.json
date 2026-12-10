@@ -7,5 +7,22 @@
   "text": "[New City Planning case filing (application, not yet decided)]\nCase numbers: CHC-2026-6447-HCM\nAddress: 2033 N GRAMERCY PL\nFiled: 2026-12-09\nCouncil district: 4\nCommunity plan area: Hollywood\nDescription: Historic-Cultural Monument Application for the James and Ruth Henderson House",
   "urls": [
     "https://planning.lacity.gov/pdiscaseinfo/caseNumber/CHC-2026-6447-HCM"
-  ]
+  ],
+  "summary": "Application to designate the James and Ruth Henderson House at 2033 N Gramercy Pl in Hollywood as a Historic-Cultural Monument. The application was filed and has not been decided.",
+  "topics": [
+    "land_use"
+  ],
+  "locations": [
+    {
+      "text": "2033 N Gramercy Pl, Los Angeles, CA"
+    }
+  ],
+  "details": {
+    "case_numbers": [
+      "CHC-2026-6447-HCM"
+    ],
+    "council_district": 4,
+    "plan_area": "Hollywood",
+    "action": "Historic-Cultural Monument application"
+  }
 }

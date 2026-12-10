@@ -8,5 +8,15 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-11-council-v1.pdf",
     "https://lms.lacity.gov/files/27-0002-S3"
-  ]
+  ],
+  "summary": "Asks Council to adopt the Port of Los Angeles's recommended positions for the City's 2027-28 federal and state legislative programs.",
+  "topics": [
+    "other"
+  ],
+  "locations": [],
+  "details": {
+    "applicant": "Port of Los Angeles",
+    "action": "adopt legislative program positions",
+    "council_file": "27-0002-S3"
+  }
 }

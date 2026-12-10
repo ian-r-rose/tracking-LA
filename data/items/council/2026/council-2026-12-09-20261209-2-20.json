@@ -8,5 +8,14 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-09-council-2-v1.pdf",
     "https://lms.lacity.gov/files/26-1733"
-  ]
+  ],
+  "summary": "Transfers $37,500 from Council District 4's Council Projects funds to the Recreation and Parks Department to pay for two security officers at Runyon Canyon Park from 7 p.m. to 1 a.m.",
+  "topics": ["parks", "public_safety"],
+  "locations": [{"text": "Runyon Canyon Park, Los Angeles, CA"}],
+  "details": {
+    "council_file": "26-1733",
+    "council_district": 4,
+    "action": "fund transfer for park security services",
+    "amount": "$37,500"
+  }
 }

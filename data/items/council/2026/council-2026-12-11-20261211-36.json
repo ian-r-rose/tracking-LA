@@ -8,5 +8,13 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-11-council-v1.pdf",
     "https://lms.lacity.gov/files/27-0002-S6"
-  ]
+  ],
+  "summary": "Adopts City positions for the 2027-28 federal and state legislative programs, as recommended by the Bureau of Sanitation, subject to the Mayor's concurrence. The positions are set out in the attached resolutions, which the agenda text does not summarize.",
+  "topics": ["other"],
+  "locations": [],
+  "details": {
+    "council_file": "27-0002-S6",
+    "action": "adopt legislative program positions",
+    "bureau": "Bureau of Sanitation"
+  }
 }

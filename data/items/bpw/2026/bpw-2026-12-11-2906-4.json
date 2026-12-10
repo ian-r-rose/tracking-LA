@@ -8,5 +8,20 @@
   "urls": [
     "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=25705",
     "https://dpwlacity.primegov.com/api/compilemeetingattachmenthistory/historyattachment/?historyId=a7fad908-8788-4bd1-a917-a77290b35158"
-  ]
+  ],
+  "summary": "Board approval to encumber $550,000 for electricity charges supporting Green Acres Farm operations in Bakersfield for fiscal year 2026-27.",
+  "topics": [
+    "budget"
+  ],
+  "locations": [
+    {
+      "text": "Green Acres Farm, Bakersfield, CA"
+    }
+  ],
+  "details": {
+    "council_district": 11,
+    "bureau": "Bureau of Sanitation",
+    "action": "authority for expenditure",
+    "amount": "$550,000"
+  }
 }

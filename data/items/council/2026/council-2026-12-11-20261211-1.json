@@ -8,5 +8,19 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-11-council-v1.pdf",
     "https://lms.lacity.gov/files/25-0006-S38"
-  ]
+  ],
+  "summary": "Opens the process to create a Pacific Palisades Disaster Recovery District, which would dedicate part of future property tax growth in the area to disaster recovery, and sets up a public financing authority to run it.",
+  "topics": [
+    "budget"
+  ],
+  "locations": [
+    {
+      "text": "Pacific Palisades, Los Angeles, CA"
+    }
+  ],
+  "details": {
+    "council_district": 11,
+    "action": "resolution of intention to establish a Disaster Recovery District",
+    "council_file": "25-0006-S38"
+  }
 }

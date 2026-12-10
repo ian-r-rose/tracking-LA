@@ -8,5 +8,25 @@
   "urls": [
     "https://planning.lacity.gov/dcpapi2/meetings/document/81850",
     "https://planning.lacity.gov/plndoc/Staff_Reports/2026/12-16-2026/ZA_2023_5864_ZAD_HCA_1A_Compiled_Agenda_Packet.pdf"
-  ]
+  ],
+  "summary": "Appeal of a Zoning Administrator decision that allowed a new four-story, roughly 11,326 square-foot single-family home at 1391-1403 North Tower Grove Drive in Bel Air - Beverly Crest, on a hillside street that does not meet roadway width standards. The appeal challenges the CEQA exemption and the approval.",
+  "topics": [
+    "land_use",
+    "housing"
+  ],
+  "locations": [
+    {
+      "text": "1391 N Tower Grove Dr, Los Angeles, CA"
+    }
+  ],
+  "details": {
+    "case_numbers": [
+      "ZA-2023-5864-ZAD-HCA-1A",
+      "ENV-2023-5865-CE"
+    ],
+    "council_district": 5,
+    "plan_area": "Bel Air - Beverly Crest",
+    "applicant": "ST SKY, LLC",
+    "action": "appeal of Zoning Administrator's Determination"
+  }
 }

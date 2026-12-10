@@ -8,5 +8,12 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-11-council-v1.pdf",
     "https://lms.lacity.gov/files/26-0464"
-  ]
+  ],
+  "summary": "Accepts a Fiscal Year 2025-26 state earmark grant from the California Department of Parks and Recreation for the Sepulveda Basin Park cleanup project.",
+  "topics": ["parks", "budget"],
+  "locations": [{"text": "Sepulveda Basin Park, Los Angeles, CA"}],
+  "details": {
+    "council_file": "26-0464",
+    "action": "accept state grant"
+  }
 }

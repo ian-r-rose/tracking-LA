@@ -8,5 +8,14 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-11-council-v1.pdf",
     "https://lms.lacity.gov/files/26-1721"
-  ]
+  ],
+  "summary": "Asks Council to accept the fiscal year 2026-27 state earmark grant awards and approve changes to earlier federal and state earmarks.",
+  "topics": [
+    "budget"
+  ],
+  "locations": [],
+  "details": {
+    "action": "accept grant awards and modify earmarks",
+    "council_file": "26-1721"
+  }
 }

@@ -8,5 +8,20 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-11-council-v1.pdf",
     "https://lms.lacity.gov/files/23-1022-S43"
-  ]
+  ],
+  "summary": "Approves a lease with Caltrans and an operating agreement with Harbor Interfaith for an interim bridge housing site at 515 North Beacon Street, awarded without competitive bidding.",
+  "topics": [
+    "housing"
+  ],
+  "locations": [
+    {
+      "text": "515 North Beacon Street, Los Angeles, CA"
+    }
+  ],
+  "details": {
+    "council_district": 15,
+    "applicant": "Harbor Interfaith",
+    "action": "lease and operating agreement for bridge housing; competitive bidding waived",
+    "council_file": "23-1022-S43"
+  }
 }

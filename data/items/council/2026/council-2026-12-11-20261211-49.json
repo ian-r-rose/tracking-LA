@@ -8,5 +8,12 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-11-council-v1.pdf",
     "https://lms.lacity.gov/files/26-0600-S119"
-  ]
+  ],
+  "summary": "The City Administrative Officer's second financial status report on the City's Fiscal Year 2026-27 budget, to be taken up in Council after Budget and Finance Committee review.",
+  "topics": ["budget"],
+  "locations": [],
+  "details": {
+    "council_file": "26-0600-S119",
+    "action": "financial status report"
+  }
 }

@@ -8,5 +8,24 @@
   "urls": [
     "https://planning.lacity.gov/pdiscaseinfo/caseNumber/ZA-2026-6401-NSO-HCA",
     "https://planning.lacity.gov/pdiscaseinfo/caseNumber/ENV-2026-6402-EAF"
-  ]
+  ],
+  "summary": "Converts an existing single-family house at 2115 S Estrella Ave in South Los Angeles into a duplex, with no added floor area or exterior changes. The house is a contributing feature in the University Park historic preservation overlay zone.",
+  "topics": [
+    "land_use",
+    "housing"
+  ],
+  "locations": [
+    {
+      "text": "2115 S Estrella Ave, Los Angeles, CA"
+    }
+  ],
+  "details": {
+    "case_numbers": [
+      "ZA-2026-6401-NSO-HCA",
+      "ENV-2026-6402-EAF"
+    ],
+    "council_district": 1,
+    "plan_area": "South Los Angeles",
+    "action": "conversion of single-family house to duplex"
+  }
 }

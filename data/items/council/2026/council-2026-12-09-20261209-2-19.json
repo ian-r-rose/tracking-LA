@@ -8,5 +8,23 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-09-council-2-v1.pdf",
     "https://lms.lacity.gov/files/26-1732"
-  ]
+  ],
+  "summary": "Moves $67,288 from a redevelopment fund to the Board of Public Works so the LA Conservation Corps can carry out beautification and clean-up work at the Children's Arboretum in Elysian Park.",
+  "topics": [
+    "parks",
+    "budget"
+  ],
+  "locations": [
+    {
+      "text": "Children's Arboretum, Elysian Park, Los Angeles, CA"
+    }
+  ],
+  "details": {
+    "council_district": 13,
+    "applicant": "Los Angeles Conservation Corps",
+    "action": "funding transfer and appropriation",
+    "amount": "$67,288",
+    "bureau": "Board of Public Works (Office of Community Beautification)",
+    "council_file": "26-1732"
+  }
 }

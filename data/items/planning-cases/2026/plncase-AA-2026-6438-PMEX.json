@@ -7,5 +7,22 @@
   "text": "[New City Planning case filing (application, not yet decided)]\nCase numbers: AA-2026-6438-PMEX\nAddress: 1730 N MOUNT OLYMPUS DR\nFiled: 2026-12-09\nCouncil district: 4\nCommunity plan area: Hollywood\nDescription: Lot Line Adjustment between two parcels.",
   "urls": [
     "https://planning.lacity.gov/pdiscaseinfo/caseNumber/AA-2026-6438-PMEX"
-  ]
+  ],
+  "summary": "A lot line adjustment between two parcels at 1730 N Mount Olympus Dr in Hollywood. The application was filed December 9, 2026 and has not been decided.",
+  "topics": [
+    "land_use"
+  ],
+  "locations": [
+    {
+      "text": "1730 N Mount Olympus Dr, Los Angeles, CA"
+    }
+  ],
+  "details": {
+    "case_numbers": [
+      "AA-2026-6438-PMEX"
+    ],
+    "council_district": 4,
+    "plan_area": "Hollywood",
+    "action": "lot line adjustment"
+  }
 }

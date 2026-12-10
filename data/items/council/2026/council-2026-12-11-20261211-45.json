@@ -8,5 +8,14 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-11-council-v1.pdf",
     "https://lms.lacity.gov/files/25-0756"
-  ]
+  ],
+  "summary": "Asks the City Attorney to draft an ordinance banning false impersonation of law enforcement officers in Los Angeles, and a declaratory measure affirming residents' right to ask for identification.",
+  "topics": [
+    "public_safety"
+  ],
+  "locations": [],
+  "details": {
+    "action": "request to prepare ordinance on impersonating law enforcement",
+    "council_file": "25-0756"
+  }
 }

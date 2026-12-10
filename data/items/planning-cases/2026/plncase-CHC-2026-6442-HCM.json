@@ -7,5 +7,22 @@
   "text": "[New City Planning case filing (application, not yet decided)]\nCase numbers: CHC-2026-6442-HCM\nAddress: 1735 N MICHELTORENA ST\nFiled: 2026-12-09\nCouncil district: 13\nCommunity plan area: Silver Lake - Echo Park - Elysian Valley\nDescription: Historic-Cultural Monument Application for the Yates-Mullen Studio and Residence",
   "urls": [
     "https://planning.lacity.gov/pdiscaseinfo/caseNumber/CHC-2026-6442-HCM"
-  ]
+  ],
+  "summary": "An application to designate the Yates-Mullen Studio and Residence at 1735 N Micheltorena St in Silver Lake as a Historic-Cultural Monument. The application was filed December 9, 2026 and has not been decided.",
+  "topics": [
+    "land_use"
+  ],
+  "locations": [
+    {
+      "text": "1735 N Micheltorena St, Los Angeles, CA"
+    }
+  ],
+  "details": {
+    "case_numbers": [
+      "CHC-2026-6442-HCM"
+    ],
+    "council_district": 13,
+    "plan_area": "Silver Lake - Echo Park - Elysian Valley",
+    "action": "Historic-Cultural Monument application"
+  }
 }

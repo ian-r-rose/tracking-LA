@@ -8,5 +8,21 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-11-council-v1.pdf",
     "https://lms.lacity.gov/files/20-0450-S1"
-  ]
+  ],
+  "summary": "Council approval of amendments to ten rental car concession agreements at LAX that extend each agreement's term by 12 months, which the airport says keeps about $73.7 million a year in revenue flowing.",
+  "topics": [
+    "transportation",
+    "budget"
+  ],
+  "locations": [
+    {
+      "text": "Los Angeles International Airport (LAX)"
+    }
+  ],
+  "details": {
+    "council_file": "20-0450-S1",
+    "council_district": 11,
+    "action": "concession agreement extensions",
+    "amount": "$73.7 million"
+  }
 }

@@ -7,5 +7,13 @@
   "text": "[Cultural Affairs Commission meeting. Agenda contents aren't retrievable automatically; see the commission page.]\nAgenda: CAC Meeting Agenda (CAC REGULAR MEETING Agenda 12-09-26 FINAL.pdf)",
   "urls": [
     "https://culture.lacity.gov/commission-meetings"
-  ]
+  ],
+  "summary": "Regular meeting of the Cultural Affairs Commission. The agenda contents aren't in the data here, so check the commission page for what was on it.",
+  "topics": [
+    "other"
+  ],
+  "locations": [],
+  "details": {
+    "action": "regular meeting"
+  }
 }

@@ -8,5 +8,15 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-11-council-v1.pdf",
     "https://lms.lacity.gov/files/26-1703"
-  ]
+  ],
+  "summary": "Asks Council to approve exempting one assistant director position at the Bureau of Sanitation from civil service rules.",
+  "topics": [
+    "other"
+  ],
+  "locations": [],
+  "details": {
+    "action": "civil service exemption for one position",
+    "bureau": "Bureau of Sanitation",
+    "council_file": "26-1703"
+  }
 }

@@ -8,5 +8,14 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-11-council-v1.pdf",
     "https://lms.lacity.gov/files/26-0588"
-  ]
+  ],
+  "summary": "Directs the CLA, City Attorney and city departments to report within 60 days on policy and legal options for a commercial tenant anti-harassment ordinance, with a draft ordinance to follow if Council directs.",
+  "topics": [
+    "other"
+  ],
+  "locations": [],
+  "details": {
+    "action": "instruct reports on commercial tenant anti-harassment ordinance",
+    "council_file": "26-0588"
+  }
 }

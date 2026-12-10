@@ -8,5 +8,14 @@
   "urls": [
     "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=25705",
     "https://dpwlacity.primegov.com/api/compilemeetingattachmenthistory/historyattachment/?historyId=8e8a2e6e-5744-4b14-8d6f-37fc2b935851"
-  ]
+  ],
+  "summary": "Bureau of Street Services status update to the Board on major street improvement and resurfacing projects.",
+  "topics": [
+    "transportation"
+  ],
+  "locations": [],
+  "details": {
+    "bureau": "Bureau of Street Services",
+    "action": "status report"
+  }
 }

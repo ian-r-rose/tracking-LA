@@ -8,5 +8,12 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-11-council-v1.pdf",
     "https://lms.lacity.gov/files/27-0002-S2"
-  ]
+  ],
+  "summary": "Adopts City positions for the 2027-28 federal and state legislative programs as recommended by Los Angeles World Airports, and asks the Chief Legislative Analyst to report on Penal Code Sections 830.1, 830.15 and 830.6 and on the authority to establish a reserve officer program.",
+  "topics": ["public_safety"],
+  "locations": [],
+  "details": {
+    "council_file": "27-0002-S2",
+    "action": "adopt legislative program positions and report instruction"
+  }
 }

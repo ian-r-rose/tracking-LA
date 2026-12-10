@@ -8,5 +8,22 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-11-council-v1.pdf",
     "https://lms.lacity.gov/files/26-1675"
-  ]
+  ],
+  "summary": "Approves a 12-year food and beverage concession agreement with Host International for Terminal 4 at LAX, with an option for one three-year extension.",
+  "topics": [
+    "other",
+    "budget"
+  ],
+  "locations": [
+    {
+      "text": "Terminal 4, Los Angeles International Airport, Los Angeles, CA"
+    }
+  ],
+  "details": {
+    "council_district": 11,
+    "applicant": "Host International, Inc.",
+    "action": "concession agreement award",
+    "amount": "approximately $2 million in first-year revenue; minimum of $30 million over the potential 15-year term",
+    "council_file": "26-1675"
+  }
 }

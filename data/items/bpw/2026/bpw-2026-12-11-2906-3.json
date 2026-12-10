@@ -8,5 +8,16 @@
   "urls": [
     "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=25705",
     "https://dpwlacity.primegov.com/api/compilemeetingattachmenthistory/historyattachment/?historyId=b903f460-c7ef-4c20-8519-7de9f5b81c56"
-  ]
+  ],
+  "summary": "Board approval to encumber $160,600 to pay property taxes levied by the Kern County Treasurer-Tax Collector for fiscal year 2026-27.",
+  "topics": [
+    "budget"
+  ],
+  "locations": [],
+  "details": {
+    "council_district": 11,
+    "bureau": "Bureau of Sanitation",
+    "action": "authority for expenditure",
+    "amount": "$160,600"
+  }
 }
