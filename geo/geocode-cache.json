@@ -121,6 +121,12 @@
   "lon": -118.355722,
   "score": 100
  },
+ "10321 W MCBROOM ST": {
+  "address": "10321 W MCBROOM ST, 91040",
+  "lat": 34.263755,
+  "lon": -118.355057,
+  "score": 100
+ },
  "10336 N DE SOTO AVE": {
   "address": "10336 N DE SOTO AVE, 91311",
   "lat": 34.257945,
@@ -2552,6 +2558,12 @@
   "lon": -118.26069,
   "score": 100
  },
+ "324 N DOUGLAS ST": {
+  "address": "324 N DOUGLAS ST, 90026",
+  "lat": 34.065368,
+  "lon": -118.257772,
+  "score": 100
+ },
  "3251 W 6th St": {
   "address": "3251 W 6TH ST, 90020",
   "lat": 34.063674,
@@ -4335,6 +4347,12 @@
   "address": "7820 N LINDLEY AVE, 91335",
   "lat": 34.212436,
   "lon": -118.527289,
+  "score": 100
+ },
+ "7850 S ZAYANTA DR": {
+  "address": "7850 S ZAYANTA DR, 90293",
+  "lat": 33.963713,
+  "lon": -118.435702,
   "score": 100
  },
  "7921 West Denivelle Road": {
