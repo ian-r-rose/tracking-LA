@@ -14,7 +14,10 @@
   ],
   "locations": [
     {
-      "text": "2033 N Gramercy Pl, Los Angeles, CA"
+      "text": "2033 N Gramercy Pl, Los Angeles, CA",
+      "lat": 34.108007,
+      "lon": -118.313295,
+      "neighborhood": "Hollywood Hills"
     }
   ],
   "details": {
@@ -24,5 +27,8 @@
     "council_district": 4,
     "plan_area": "Hollywood",
     "action": "Historic-Cultural Monument application"
+  },
+  "flag": {
+    "reason": "Monument application in the Hollywood Hills, a watched neighborhood."
   }
 }

@@ -16,7 +16,10 @@
   ],
   "locations": [
     {
-      "text": "1391 N Tower Grove Dr, Los Angeles, CA"
+      "text": "1391 N Tower Grove Dr, Los Angeles, CA",
+      "lat": 34.096856,
+      "lon": -118.425922,
+      "neighborhood": "Beverly Crest"
     }
   ],
   "details": {

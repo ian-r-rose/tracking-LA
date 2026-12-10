@@ -16,7 +16,10 @@
   ],
   "locations": [
     {
-      "text": "2115 S Estrella Ave, Los Angeles, CA"
+      "text": "2115 S Estrella Ave, Los Angeles, CA",
+      "lat": 34.033012,
+      "lon": -118.276069,
+      "neighborhood": "University Park"
     }
   ],
   "details": {

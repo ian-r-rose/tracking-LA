@@ -14,7 +14,10 @@
   ],
   "locations": [
     {
-      "text": "1735 N Micheltorena St, Los Angeles, CA"
+      "text": "1735 N Micheltorena St, Los Angeles, CA",
+      "lat": 34.092115,
+      "lon": -118.273022,
+      "neighborhood": "Silver Lake"
     }
   ],
   "details": {
@@ -24,5 +27,8 @@
     "council_district": 13,
     "plan_area": "Silver Lake - Echo Park - Elysian Valley",
     "action": "Historic-Cultural Monument application"
+  },
+  "flag": {
+    "reason": "Monument application in Silver Lake, a watched neighborhood."
   }
 }

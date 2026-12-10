@@ -10,8 +10,14 @@
     "https://lms.lacity.gov/files/26-1730"
   ],
   "summary": "Approves a non-event street banner program along Ventura Boulevard in Sherman Oaks, coordinated by the Sherman Oaks Business Improvement District, for January 2 through December 29, 2027, and approves the banner design.",
-  "topics": ["other"],
-  "locations": [{"text": "Ventura Blvd, Sherman Oaks, CA"}],
+  "topics": [
+    "other"
+  ],
+  "locations": [
+    {
+      "text": "Ventura Blvd, Sherman Oaks, CA"
+    }
+  ],
   "details": {
     "council_file": "26-1730",
     "council_district": 4,

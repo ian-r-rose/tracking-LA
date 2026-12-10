@@ -14,7 +14,10 @@
   ],
   "locations": [
     {
-      "text": "1730 N Mount Olympus Dr, Los Angeles, CA"
+      "text": "1730 N Mount Olympus Dr, Los Angeles, CA",
+      "lat": 34.104261,
+      "lon": -118.365272,
+      "neighborhood": "Hollywood Hills West"
     }
   ],
   "details": {

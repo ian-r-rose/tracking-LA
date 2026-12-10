@@ -15,7 +15,10 @@
   ],
   "locations": [
     {
-      "text": "515 North Beacon Street, Los Angeles, CA"
+      "text": "515 North Beacon Street, Los Angeles, CA",
+      "lat": 33.747511,
+      "lon": -118.280465,
+      "neighborhood": "San Pedro"
     }
   ],
   "details": {

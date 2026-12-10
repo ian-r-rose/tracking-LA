@@ -10,8 +10,18 @@
     "https://lms.lacity.gov/files/26-0156"
   ],
   "summary": "Transfers $10,000 from Council District 13 funds to the Bureau of Engineering for the environmental review needed before the potential sale of the City-owned property at 1345 N El Centro Avenue and 6207 West Afton Place.",
-  "topics": ["budget", "other"],
-  "locations": [{"text": "1345 N El Centro Ave, Los Angeles, CA"}],
+  "topics": [
+    "budget",
+    "other"
+  ],
+  "locations": [
+    {
+      "text": "1345 N El Centro Ave, Los Angeles, CA",
+      "lat": 34.095534,
+      "lon": -118.324019,
+      "neighborhood": "Hollywood"
+    }
+  ],
   "details": {
     "council_file": "26-0156",
     "council_district": 13,

@@ -784,6 +784,12 @@
   "lon": -118.427231,
   "score": 100
  },
+ "12913 W Woodbridge St": {
+  "address": "12913 W WOODBRIDGE ST, 91604",
+  "lat": 34.148292,
+  "lon": -118.41411,
+  "score": 100
+ },
  "12952 West Ratner Street": {
   "address": "12952 W RATNER ST, 91605",
   "lat": 34.21677,
@@ -900,6 +906,12 @@
   "lon": -118.265675,
   "score": 100
  },
+ "1345 N El Centro Ave": {
+  "address": "1345 N EL CENTRO AVE, 90028",
+  "lat": 34.095534,
+  "lon": -118.324019,
+  "score": 100
+ },
  "13456 W VAN NUYS BLVD": {
   "address": "13456 W VAN NUYS BLVD, 91331",
   "lat": 34.263005,
@@ -967,6 +979,12 @@
   "score": 99.06
  },
  "1391 N TOWER GROVE DR": {
+  "address": "1391 N TOWER GROVE DR, 90210",
+  "lat": 34.096856,
+  "lon": -118.425922,
+  "score": 100
+ },
+ "1391 N Tower Grove Dr": {
   "address": "1391 N TOWER GROVE DR, 90210",
   "lat": 34.096856,
   "lon": -118.425922,
@@ -1447,6 +1465,12 @@
   "lon": -118.365272,
   "score": 100
  },
+ "1730 N Mount Olympus Dr": {
+  "address": "1730 N MOUNT OLYMPUS DR, 90046",
+  "lat": 34.104261,
+  "lon": -118.365272,
+  "score": 100
+ },
  "17317 West Ventura Boulevard": {
   "address": "17317 W VENTURA BLVD, 91316",
   "lat": 34.160984,
@@ -1454,6 +1478,12 @@
   "score": 100
  },
  "1735 N MICHELTORENA ST": {
+  "address": "1735 N MICHELTORENA ST, 90026",
+  "lat": 34.092115,
+  "lon": -118.273022,
+  "score": 100
+ },
+ "1735 N Micheltorena St": {
   "address": "1735 N MICHELTORENA ST, 90026",
   "lat": 34.092115,
   "lon": -118.273022,
@@ -1693,6 +1723,12 @@
   "lon": -118.266311,
   "score": 100
  },
+ "1982 N Redesdale Ave": {
+  "address": "1982 N REDESDALE AVE, 90039",
+  "lat": 34.095063,
+  "lon": -118.266311,
+  "score": 100
+ },
  "19821 W RINALDI ST": null,
  "19821 W Rinaldi St": {
   "address": "19821 W RINALDI ST, 91326",
@@ -1791,6 +1827,12 @@
   "lon": -118.313295,
   "score": 100
  },
+ "2033 N Gramercy Pl": {
+  "address": "2033 N GRAMERCY PL, 90068",
+  "lat": 34.108007,
+  "lon": -118.313295,
+  "score": 100
+ },
  "2040 N HILLHURST AVE": {
   "address": "2040 N HILLHURST AVE, 90027",
   "lat": 34.108846,
@@ -1852,6 +1894,12 @@
   "score": 100
  },
  "2115 S ESTRELLA AVE": {
+  "address": "2115 S ESTRELLA AVE, 90007",
+  "lat": 34.033012,
+  "lon": -118.276069,
+  "score": 100
+ },
+ "2115 S Estrella Ave": {
   "address": "2115 S ESTRELLA AVE, 90007",
   "lat": 34.033012,
   "lon": -118.276069,
@@ -2870,6 +2918,12 @@
   "lon": -118.231319,
   "score": 89.59
  },
+ "4014 N Verdugo View Dr": {
+  "address": "4014 N VERDUGO ROAD, 90065",
+  "lat": 34.123307,
+  "lon": -118.231319,
+  "score": 89.59
+ },
  "402 North Coronado Terrace": {
   "address": "402 N CORONADO TER, 90026",
   "lat": 34.072097,
@@ -3291,6 +3345,12 @@
   "lon": -118.469533,
   "score": 100
  },
+ "515 North Beacon Street": {
+  "address": "515 N BEACON ST, 90731",
+  "lat": 33.747511,
+  "lon": -118.280465,
+  "score": 100
+ },
  "515 S Virgil Ave": {
   "address": "515 S VIRGIL AVE, 90020",
   "lat": 34.064937,
@@ -3466,6 +3526,12 @@
   "score": 100
  },
  "5537 W SUNSET BLVD": {
+  "address": "5537 W SUNSET BLVD, 90028",
+  "lat": 34.098167,
+  "lon": -118.310508,
+  "score": 100
+ },
+ "5537 W Sunset Blvd": {
   "address": "5537 W SUNSET BLVD, 90028",
   "lat": 34.098167,
   "lon": -118.310508,
@@ -4924,6 +4990,7 @@
   "lon": -118.361556,
   "score": 98.18
  },
+ "Children's Arboretum, Elysian Park": null,
  "City Hall": null,
  "City Hall Forecourt": null,
  "City Hall Rotunda": null,
@@ -5033,7 +5100,9 @@
  "Granada Hills": null,
  "Grant Lake Reservoir": null,
  "Greek Theatre, Griffith Park": null,
+ "Green Acre Farm, Bakersfield": null,
  "Green Acres Farm": null,
+ "Green Acres Farm, Bakersfield": null,
  "Griffith Park": null,
  "Griffith Park Golf Complex": null,
  "Hansen Dam Horse Park": null,
@@ -5091,6 +5160,7 @@
   "score": 98.18
  },
  "Intermodal Container Transfer Facility": null,
+ "JCI Jones Chemical Inc. facility, Harbor Gateway": null,
  "Jackie Tatum Harvard Recreation Center": null,
  "James M. Wood Boulevard & 11th Street": null,
  "Jane and Bert Boeckmann Park": null,
@@ -5176,6 +5246,7 @@
  "Los Angeles City Hall": null,
  "Los Angeles Convention Center": null,
  "Los Angeles International Airport": null,
+ "Los Angeles International Airport (LAX)": null,
  "Los Angeles River": null,
  "Los Angeles River Bike Path": null,
  "Los Angeles Union Station West": null,
@@ -5237,6 +5308,7 @@
  "North Hollywood B and G line station": null,
  "North Hollywood Station": null,
  "Northeast Community Police Station": null,
+ "Northridge Branch Library": null,
  "Northridge Recreation Center": null,
  "Obama Blvd & Coliseum St": {
   "address": "W OBAMA BLVD & W COLISEUM ST, 90018",
@@ -5331,6 +5403,7 @@
  "Public Works Building": null,
  "Rampart Community Police Station": null,
  "Rancho Cienega Park": null,
+ "Rancho LPG Holdings facility, San Pedro": null,
  "Rancho Park Golf Course": null,
  "Reseda Theatre": null,
  "Rhodes Ave & Tiara St": {
@@ -5355,6 +5428,7 @@
  },
  "Senator Bill Greene Memorial Park": null,
  "Sepulveda Basin": null,
+ "Sepulveda Basin Park": null,
  "Sepulveda Basin Sports Complex": null,
  "Sepulveda Blvd & Valley Meadow Dr": {
   "address": "N SEPULVEDA BLVD & N VALLEY MEADOW ROAD, 91403",
@@ -5365,6 +5439,7 @@
  "Sepulveda Boulevard Tunnel near Mulholland Drive": null,
  "Sepulveda House": null,
  "Sepulveda Orange Line Station": null,
+ "Sherman Oaks Branch Library": null,
  "Shoreline Drive, Long Beach": null,
  "Sixth Street Viaduct": null,
  "Skid Row": null,
@@ -5510,6 +5585,7 @@
   "lon": -118.624302,
   "score": 98.18
  },
+ "Ventura Blvd, Sherman Oaks": null,
  "Vermont Ave & 120th St": {
   "address": "S VERMONT AVE & W 120TH ST, 90044",
   "lat": 33.923691,
@@ -5551,6 +5627,7 @@
  "West Los Angeles Community Police Station": null,
  "West Valley Community Police Station": null,
  "Westchester Park": null,
+ "Western District Refuse Yard Project": null,
  "Westlake Relief Drain": null,
  "Westside Purple (D) Line Extension Section 2 Project": null,
  "Westwood Park": null,

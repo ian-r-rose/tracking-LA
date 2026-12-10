@@ -30,5 +30,8 @@
     "council_file": "26-0005-S205",
     "council_district": 4,
     "action": "removal from Rent Escrow Account Program"
+  },
+  "flag": {
+    "reason": "Property at 1747 N Kingsley Dr is in Los Feliz, a watched neighborhood."
   }
 }

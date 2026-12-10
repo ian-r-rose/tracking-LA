@@ -14,7 +14,10 @@
   ],
   "locations": [
     {
-      "text": "5537 W Sunset Blvd, Los Angeles, CA"
+      "text": "5537 W Sunset Blvd, Los Angeles, CA",
+      "lat": 34.098167,
+      "lon": -118.310508,
+      "neighborhood": "Hollywood"
     }
   ],
   "details": {
