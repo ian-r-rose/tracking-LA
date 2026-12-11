@@ -2510,6 +2510,12 @@
   "lon": -118.352608,
   "score": 100
  },
+ "3077 S UNIVERSITY AVE": {
+  "address": "3077 S UNIVERSITY AVE, 90007",
+  "lat": 34.025957,
+  "lon": -118.282311,
+  "score": 100
+ },
  "3100 W WILSHIRE BLVD": {
   "address": "3100 W WILSHIRE BLVD, 90010",
   "lat": 34.061744,

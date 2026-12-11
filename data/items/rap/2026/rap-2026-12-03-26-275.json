@@ -32,5 +32,11 @@
   },
   "flag": {
     "reason": "Park land used for a street safety and mobility project."
+  },
+  "outcome": {
+    "status": "withdrawn",
+    "text": "WITHDRAWN",
+    "source": "https://recreation.parks.lacity.gov/sites/default/files/pdf/commissioner/2026/dec03/120326mintelephonicregular.pdf",
+    "recorded": "2026-12-11"
   }
 }

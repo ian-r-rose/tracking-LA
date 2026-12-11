@@ -27,5 +27,11 @@
   },
   "flag": {
     "reason": "Equestrian Center funding next to Griffith Park."
+  },
+  "outcome": {
+    "status": "approved",
+    "text": "APPROVED",
+    "source": "https://recreation.parks.lacity.gov/sites/default/files/pdf/commissioner/2026/dec03/120326mintelephonicregular.pdf",
+    "recorded": "2026-12-11"
   }
 }

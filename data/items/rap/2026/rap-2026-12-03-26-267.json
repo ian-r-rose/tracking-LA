@@ -24,5 +24,12 @@
   "details": {
     "action": "signage approval",
     "applicant": "Children's Collective, Inc."
+  },
+  "outcome": {
+    "status": "approved",
+    "text": "APPROVED",
+    "source": "https://recreation.parks.lacity.gov/sites/default/files/pdf/commissioner/2026/dec03/120326mintelephonicregular.pdf",
+    "vote": "5-0",
+    "recorded": "2026-12-11"
   }
 }
