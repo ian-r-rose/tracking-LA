@@ -29,5 +29,11 @@
     "council_district": 13,
     "plan_area": "Hollywood",
     "action": "restaurant expansion and change of use"
+  },
+  "outcome": {
+    "status": "approved",
+    "text": "DIR action: APPROVED WITH CONDITIONS (Dec 11, 2026); appeal period ends 12/28/2026",
+    "source": "https://planning.lacity.gov/pdiscaseinfo/caseNumber/DIR-2026-4902-SPPC",
+    "recorded": "2026-12-11"
   }
 }

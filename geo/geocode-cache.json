@@ -1773,6 +1773,12 @@
   "score": 88
  },
  "1st Street, Long Beach": null,
+ "200 N MAIN ST": {
+  "address": "200 N NORTH MAIN ST, 90012",
+  "lat": 34.053119,
+  "lon": -118.242465,
+  "score": 99.06
+ },
  "200 South Orange Drive": {
   "address": "200 S ORANGE DR, 90036",
   "lat": 34.071,
@@ -3493,6 +3499,12 @@
   "address": "537 N MUSKINGUM AVE, 90272",
   "lat": 34.044063,
   "lon": -118.539127,
+  "score": 100
+ },
+ "5411 S CENTRAL AVE": {
+  "address": "5411 S CENTRAL AVE, 90011",
+  "lat": 33.99313,
+  "lon": -118.256516,
   "score": 100
  },
  "5412 N BELLINGHAM AVE": {
