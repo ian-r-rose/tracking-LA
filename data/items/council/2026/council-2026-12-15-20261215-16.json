@@ -8,5 +8,22 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-15-council-v1.pdf",
     "https://lms.lacity.gov/files/26-1768"
-  ]
+  ],
+  "summary": "Moves $85,000 from a road maintenance special fund into the Bureau of Street Lighting's salaries account to pay for design and construction support on the Sixth Street Viaduct light upgrade and fortification project in Council District 14.",
+  "topics": [
+    "transportation",
+    "budget"
+  ],
+  "locations": [
+    {
+      "text": "Sixth Street Viaduct"
+    }
+  ],
+  "details": {
+    "council_file": "26-1768",
+    "council_district": 14,
+    "action": "fund transfer and appropriation",
+    "amount": "$85,000",
+    "bureau": "Bureau of Street Lighting"
+  }
 }

@@ -8,5 +8,19 @@
   "urls": [
     "https://lawa.granicus.com/AgendaViewer.php?view_id=4&event_id=1798",
     "https://lawa.granicus.com/MetaViewer.php?view_id=4&event_id=1798&meta_id=81825"
-  ]
+  ],
+  "summary": "The Board is asked to add $7,918,500 to the Hensel Phelps contract for the Terminal 4 baggage handling system at LAX, bringing it to $216,802,533 and extending it one year, along with several related appropriations and fund transfers.",
+  "topics": [
+    "budget"
+  ],
+  "locations": [
+    {
+      "text": "Los Angeles International Airport"
+    }
+  ],
+  "details": {
+    "action": "contract amendment",
+    "applicant": "Hensel Phelps Construction Co.",
+    "amount": "$7,918,500"
+  }
 }

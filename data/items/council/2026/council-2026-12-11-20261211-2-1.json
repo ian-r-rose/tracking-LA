@@ -8,5 +8,25 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-11-council-2-v1.pdf",
     "https://lms.lacity.gov/files/14-1174-S31"
-  ]
+  ],
+  "summary": "Reprograms about $390,450 plus interest in leftover Reseda/Canoga Park redevelopment bond money from earlier completed projects to Council District 3 and sets it aside for improvements to the Reseda Skate Facility. The Council will authorize the spending after the CLA reports back to the CRA/LA Bond Oversight Committee.",
+  "topics": [
+    "parks",
+    "budget"
+  ],
+  "locations": [
+    {
+      "text": "Reseda Skate Facility",
+      "lat": 34.200751,
+      "lon": -118.528594,
+      "neighborhood": "Reseda"
+    }
+  ],
+  "details": {
+    "council_file": "14-1174-S31",
+    "council_district": 3,
+    "action": "reprogram and allocate redevelopment bond funds",
+    "amount": "approximately $390,450 plus all earned interest",
+    "bureau": "Bureau of Engineering"
+  }
 }

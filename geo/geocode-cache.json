@@ -289,6 +289,12 @@
   "lon": -118.461261,
   "score": 100
  },
+ "10990 W Pico Blvd": {
+  "address": "10990 W PICO BLVD, 90064",
+  "lat": 34.038345,
+  "lon": -118.432082,
+  "score": 100
+ },
  "10990 West Pico Boulevard": {
   "address": "10990 W PICO BLVD, 90064",
   "lat": 34.038345,
@@ -379,6 +385,12 @@
   "address": "11201 S ALVARO ST, 90059",
   "lat": 33.933075,
   "lon": -118.253263,
+  "score": 100
+ },
+ "11228 West Blix Street": {
+  "address": "11228 W BLIX ST, 91602",
+  "lat": 34.156533,
+  "lon": -118.375744,
   "score": 100
  },
  "1124 S SAN JULIAN ST": {
@@ -499,6 +511,12 @@
   "address": "11600 N INDIAN HILLS ROAD, 91345",
   "lat": 34.280219,
   "lon": -118.45889,
+  "score": 100
+ },
+ "1161 N Angelo Dr": {
+  "address": "1161 N ANGELO DR, 90210",
+  "lat": 34.089903,
+  "lon": -118.432795,
   "score": 100
  },
  "11628 W SANTA MONICA BLVD": {
@@ -634,10 +652,28 @@
   "lon": -118.462299,
   "score": 100
  },
+ "12212 W Laurel Terrace Dr": {
+  "address": "12212 W LAUREL TERRACE DR, 91604",
+  "lat": 34.140324,
+  "lon": -118.398524,
+  "score": 100
+ },
+ "12218 W Laurel Terrace Dr": {
+  "address": "12218 W LAUREL TERRACE DR, 91604",
+  "lat": 34.140509,
+  "lon": -118.398705,
+  "score": 100
+ },
  "12222 W VENICE BLVD": {
   "address": "12222 W VENICE BLVD, 90066",
   "lat": 34.004787,
   "lon": -118.43158,
+  "score": 100
+ },
+ "12226 W Laurel Terrace Dr": {
+  "address": "12226 W LAUREL TERRACE DR, 91604",
+  "lat": 34.14054,
+  "lon": -118.398888,
   "score": 100
  },
  "1223 S CABRILLO AVE": {
@@ -742,6 +778,12 @@
   "lon": -118.461491,
   "score": 100
  },
+ "12807 West Sherman Way Boulevard": {
+  "address": "12807 W SHERMAN WAY, 91605",
+  "lat": 34.201266,
+  "lon": -118.411768,
+  "score": 80.71
+ },
  "12811 W Sherman Way Blvd": {
   "address": "12811 W SHERMAN WAY, 91605",
   "lat": 34.201266,
@@ -765,6 +807,12 @@
   "lat": 34.303251,
   "lon": -118.47798,
   "score": 100
+ },
+ "12861 West Sherman Way Boulevard": {
+  "address": "12861 W SHERMAN WAY, 91605",
+  "lat": 34.201266,
+  "lon": -118.412921,
+  "score": 80.71
  },
  "12870 W Walsh Ave": {
   "address": "12870 W WALSH AVE, 90066",
@@ -1081,6 +1129,12 @@
   "lon": -118.291824,
   "score": 97.59
  },
+ "14318 Dickens Street": {
+  "address": "14318 W DICKENS ST, 91423",
+  "lat": 34.148977,
+  "lon": -118.444671,
+  "score": 99.06
+ },
  "14330 W. Moorpark Street": {
   "address": "14330 W MOORPARK ST, 91423",
   "lat": 34.15139,
@@ -1121,6 +1175,12 @@
   "address": "1463 S WELLESLEY AVE, 90025",
   "lat": 34.0392,
   "lon": -118.465105,
+  "score": 100
+ },
+ "147 North Reno Street": {
+  "address": "147 N RENO ST, 90026",
+  "lat": 34.072137,
+  "lon": -118.280904,
   "score": 100
  },
  "14701 Friar St": {
@@ -1507,10 +1567,28 @@
   "lon": -118.273022,
   "score": 100
  },
+ "1737 N Westridge Rd": {
+  "address": "1737 N WESTRIDGE ROAD, 90049",
+  "lat": 34.064138,
+  "lon": -118.496035,
+  "score": 100
+ },
+ "1739 N Westridge Rd": {
+  "address": "1739 N WESTRIDGE ROAD, 90049",
+  "lat": 34.064271,
+  "lon": -118.496127,
+  "score": 100
+ },
  "17401 W VENTURA BLVD": {
   "address": "17401 W VENTURA BLVD, 91316",
   "lat": 34.161198,
   "lon": -118.511622,
+  "score": 100
+ },
+ "1741 N Westridge Rd": {
+  "address": "1741 N WESTRIDGE ROAD, 90049",
+  "lat": 34.064413,
+  "lon": -118.496204,
   "score": 100
  },
  "1747 N Kingsley Dr": {
@@ -1703,6 +1781,12 @@
   "address": "1924 S FEDERAL AVE, 90025",
   "lat": 34.039334,
   "lon": -118.449278,
+  "score": 99.06
+ },
+ "1928 Federal Avenue": {
+  "address": "1928 S FEDERAL AVE, 90025",
+  "lat": 34.039276,
+  "lon": -118.449229,
   "score": 99.06
  },
  "1932 S ARMACOST AVE": {
@@ -2015,6 +2099,12 @@
   "lon": -118.340986,
   "score": 100
  },
+ "223 North Hobart Boulevard": {
+  "address": "223 N HOBART BLVD, 90004",
+  "lat": 34.075273,
+  "lon": -118.30558,
+  "score": 100
+ },
  "2236 W Avenue 33": {
   "address": "2236 W AVENUE 33, 90065",
   "lat": 34.106568,
@@ -2292,6 +2382,12 @@
   "score": 99.06
  },
  "2580 N CAHUENGA BLVD": {
+  "address": "2580 N CAHUENGA BLVD WEST, 90068",
+  "lat": 34.115116,
+  "lon": -118.33714,
+  "score": 99.08
+ },
+ "2580 N Cahuenga Blvd": {
   "address": "2580 N CAHUENGA BLVD WEST, 90068",
   "lat": 34.115116,
   "lon": -118.33714,
@@ -2589,6 +2685,12 @@
   "score": 100
  },
  "324 N DOUGLAS ST": {
+  "address": "324 N DOUGLAS ST, 90026",
+  "lat": 34.065368,
+  "lon": -118.257772,
+  "score": 100
+ },
+ "324 N Douglas St": {
   "address": "324 N DOUGLAS ST, 90026",
   "lat": 34.065368,
   "lon": -118.257772,
@@ -4115,6 +4217,18 @@
   "lon": -118.304242,
   "score": 100
  },
+ "679 South Harvard Boulevard": {
+  "address": "679 S HARVARD BLVD, 90005",
+  "lat": 34.060828,
+  "lon": -118.304242,
+  "score": 100
+ },
+ "681 North Venice Boulevard": {
+  "address": "681 E VENICE BLVD, 90291",
+  "lat": 33.990554,
+  "lon": -118.459533,
+  "score": 92.78
+ },
  "6829 North Lankershim Boulevard": {
   "address": "6829 N LANKERSHIM BLVD, 91605",
   "lat": 34.194635,
@@ -4834,6 +4948,12 @@
   "lon": -118.380245,
   "score": 98.18
  },
+ "970 N Hoover St": {
+  "address": "970 N HOOVER ST, 90029",
+  "lat": 34.089227,
+  "lon": -118.284473,
+  "score": 100
+ },
  "970 S GAYLEY AVE": {
   "address": "970 S GAYLEY AVE, 90024",
   "lat": 34.062373,
@@ -4844,6 +4964,12 @@
   "address": "9702 S GRAPE ST, 90002",
   "lat": 33.948138,
   "lon": -118.236696,
+  "score": 100
+ },
+ "975 South Manhattan Place": {
+  "address": "975 S MANHATTAN PL, 90019",
+  "lat": 34.053398,
+  "lon": -118.310195,
   "score": 100
  },
  "9767 W BLANTYRE DR": {
@@ -4929,6 +5055,7 @@
  "Arroyo Seco": null,
  "Asilomar View Park, 15900 Asilomar Boulevard, Pacific Palisades": null,
  "Asphalt Plant No. 1": null,
+ "Augustus Hawkins Nature Center": null,
  "Avalon Blvd & 56th St": {
   "address": "S AVALON BLVD & E 56TH ST, 90011",
   "lat": 33.991569,
@@ -5012,6 +5139,12 @@
   "lon": -118.278293,
   "score": 96.74
  },
+ "Broadway & Manchester Ave": {
+  "address": "S BROADWAY & W MANCHESTER AVE, 90003",
+  "lat": 33.960132,
+  "lon": -118.278293,
+  "score": 98.14
+ },
  "Broadway-Manchester Active Transportation Project (Broadway Sur)": null,
  "Brynhurst Ave & Florence Ave": {
   "address": "S BRYNHURST AVE & W FLORENCE AVE, 90043",
@@ -5056,6 +5189,7 @@
   "lon": -118.361556,
   "score": 98.18
  },
+ "Cheviot Hills Park": null,
  "Children's Arboretum, Elysian Park": null,
  "City Hall": null,
  "City Hall Forecourt": null,
@@ -5074,6 +5208,7 @@
   "score": 98.18
  },
  "Council Chambers": null,
+ "Crenshaw Manor": null,
  "DeGarmo Park": null,
  "Debris Basin No. 69": null,
  "Densmore Ave & Moorpark St": {
@@ -5105,11 +5240,16 @@
  "Dockweiler Beach Sand Dunes along Vista del Mar": null,
  "Donald Bruce Kaufman Brentwood Branch Library": null,
  "Doran Street": null,
+ "Dorothy J. & Benjamin B. Smith Park": null,
  "Downey Rec Center": null,
  "Dublin Ave": null,
  "E Opp St & Farragut Ave": null,
+ "Eagle Rock Boulevard": null,
+ "Eagle Rock Park": null,
+ "East Park": null,
  "East San Fernando Valley": null,
  "Echo Park Boathouse Café": null,
+ "El Corazón Art Park": null,
  "El Pueblo de Los Angeles Historical Monument": null,
  "El Pueblo de Los Angeles Historical Monument (Olvera Street)": null,
  "El Pueblo de Los Angeles Historical Monument, 125 Paseo de la Plaza": null,
@@ -5162,9 +5302,11 @@
   "score": 98.18
  },
  "Garth Avenue": null,
+ "Gordon Street Park": null,
  "Gramercy Pl": null,
  "Granada Hills": null,
  "Grant Lake Reservoir": null,
+ "Greek Theater, Griffith Park": null,
  "Greek Theatre, Griffith Park": null,
  "Green Acre Farm, Bakersfield": null,
  "Green Acres Farm": null,
@@ -5199,12 +5341,14 @@
   "lon": -118.381802,
   "score": 98.18
  },
+ "Hostetter Park – Lou Costello Jr Recreation Center": null,
  "Hyperion Avenue & Udell Court": {
   "address": "N HYPERION AVE & W UDELL CT, 90027",
   "lat": 34.097445,
   "lon": -118.275516,
   "score": 98.18
  },
+ "Hyperion Bioenergy Facility": null,
  "Hyperion Treatment Plant": null,
  "Hyperion Water Reclamation Plant": null,
  "Imperial Hwy & Mona Blvd, Lynwood": {
@@ -5283,6 +5427,7 @@
  },
  "Lafayette Park": null,
  "Lake Balboa": null,
+ "Lake Hollywood": null,
  "Lanark Park": null,
  "Lanark St & Willis Ave": {
   "address": "W LANARK ST & N WILLIS AVE, 91402",
@@ -5297,6 +5442,12 @@
   "score": 98.18
  },
  "Las Palmas Senior Center": null,
+ "Laurel Canyon Boulevard & Jerome Street": {
+  "address": "N LAUREL CANYON BLVD & W JEROME ST, 91352",
+  "lat": 34.233507,
+  "lon": -118.405373,
+  "score": 98.18
+ },
  "Laurel Canyon Boulevard & Sheldon Street": {
   "address": "N LAUREL CANYON BLVD & W SHELDON ST, 91352",
   "lat": 34.231986,
@@ -5305,7 +5456,9 @@
  },
  "Leimert Park": null,
  "Leimert Plaza Park": null,
+ "Liechty Middle & Neighborhood Elementary School": null,
  "Little Pedestrian Tunnel, 97 Ocean Way": null,
+ "Little Tokyo": null,
  "Loma Verde Avenue": null,
  "Long Dock, San Pedro": null,
  "Lopez Canyon Landfill": null,
@@ -5317,6 +5470,7 @@
  "Los Angeles River Bike Path": null,
  "Los Angeles Union Station West": null,
  "Los Angeles Zoo, 5333 Zoo Drive": null,
+ "Los Feliz Village Business Improvement District": null,
  "MacArthur Lake": null,
  "MacArthur Park": null,
  "Madrid Theatre": null,
@@ -5328,6 +5482,7 @@
  },
  "Main Street": null,
  "Martin Luther King Jr Blvd": null,
+ "Marty Tregnan Golf Academy": null,
  "Marvin Braude Bike Trail": null,
  "Melrose Avenue & Fairfax Avenue": {
   "address": "W MELROSE AVE & N FAIRFAX AVE, 90046",
@@ -5461,6 +5616,8 @@
   "lon": -118.248017,
   "score": 98.18
  },
+ "Plaza del Sol": null,
+ "Plunge Pool and Bathhouse, Griffith Park": null,
  "Poinsettia Park": null,
  "Pomona-Downtown Metrolink Station": null,
  "Port of Los Angeles": null,
@@ -5508,6 +5665,7 @@
  "Sherman Oaks Branch Library": null,
  "Shoreline Drive, Long Beach": null,
  "Sixth Street Viaduct": null,
+ "Sixth Street Viaduct Park": null,
  "Skid Row": null,
  "Slauson Connect Center": null,
  "Slauson Connect Recreation and Education Center": null,
@@ -5627,6 +5785,7 @@
   "score": 98.18
  },
  "Van Nuys Community Police Station": null,
+ "Van Nuys FlyAway Bus Depot": null,
  "Van Nuys Orange Line Station": null,
  "Van Nuys Sherman Oaks Aquatic Center": null,
  "Van Nuys Sherman Oaks War Memorial Park": null,
@@ -5665,10 +5824,13 @@
   "score": 98.18
  },
  "Vermont Transit Corridor": null,
+ "Victory Valley Child Care Ctr": null,
+ "Village at Sherman Oaks Business Improvement District": null,
  "Vincent Thomas Bridge": null,
  "Warner Center": null,
  "Warner Grand Theatre": null,
  "Watts Towers": null,
+ "Watts Towers Arts Center": null,
  "Weiland Ave": null,
  "West 130th Street": null,
  "West 132nd Street": null,
@@ -5699,8 +5861,10 @@
  "Westwood Park": null,
  "Whitnall Dog Park": null,
  "Whitsett Avenue": null,
+ "Whitsett Soccer Field": null,
  "Whitsett Soccer Fields": null,
  "Wilcox Triangle": null,
+ "Wilmington Recreation Park Center": null,
  "Wilshire Blvd & Bronson Ave": {
   "address": "W WILSHIRE BLVD & S BRONSON AVE, 90010",
   "lat": 34.061706,

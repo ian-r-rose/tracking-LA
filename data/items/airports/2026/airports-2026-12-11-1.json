@@ -8,5 +8,13 @@
   "urls": [
     "https://lawa.granicus.com/AgendaViewer.php?view_id=4&event_id=1798",
     "https://lawa.granicus.com/MetaViewer.php?view_id=4&event_id=1798&meta_id=81809"
-  ]
+  ],
+  "summary": "The Board is asked to appoint 11 investment banking firms to form the investment banking pool for Los Angeles World Airports.",
+  "topics": [
+    "budget"
+  ],
+  "locations": [],
+  "details": {
+    "action": "appointment of investment banking pool"
+  }
 }

@@ -8,5 +8,19 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-15-council-v1.pdf",
     "https://lms.lacity.gov/files/25-0408-S1"
-  ]
+  ],
+  "summary": "Authorizes the City Clerk to negotiate a sole-source contract with the Little Tokyo Owner's Association to reorganize and run the Little Tokyo Business Improvement District from January 2027 through December 2030.",
+  "topics": [
+    "other"
+  ],
+  "locations": [
+    {
+      "text": "Little Tokyo"
+    }
+  ],
+  "details": {
+    "council_file": "25-0408-S1",
+    "council_district": 14,
+    "action": "sole source contract"
+  }
 }

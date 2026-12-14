@@ -8,5 +8,89 @@
   "urls": [
     "https://recreation.parks.lacity.gov/sites/default/files/pdf/commissioner/2026/dec17/rap-meeting-agenda-12-17-2026-2.pdf",
     "https://recreation.parks.lacity.gov/sites/default/files/pdf/commissioner/2026/dec17/information-report-log-vc-numbers-12-17-26.pdf"
-  ]
+  ],
+  "summary": "Informational log of public comments sent to the Recreation and Parks Board, all referred to the General Manager, mostly about specific parks and facilities.",
+  "topics": [
+    "parks"
+  ],
+  "locations": [
+    {
+      "text": "Eagle Rock Park"
+    },
+    {
+      "text": "Westminster Dog Park",
+      "lat": 33.990268,
+      "lon": -118.473227,
+      "neighborhood": "Venice"
+    },
+    {
+      "text": "Whitsett Soccer Field"
+    },
+    {
+      "text": "Victory Valley Child Care Ctr"
+    },
+    {
+      "text": "Knapp Ranch Park",
+      "lat": 34.188409,
+      "lon": -118.662499,
+      "neighborhood": "West Hills"
+    },
+    {
+      "text": "Holmby Park",
+      "lat": 34.07267,
+      "lon": -118.429716,
+      "neighborhood": "Westwood"
+    },
+    {
+      "text": "Gordon Street Park"
+    },
+    {
+      "text": "Harbor Park Golf Course",
+      "lat": 33.787393,
+      "lon": -118.288629,
+      "neighborhood": "Harbor City"
+    },
+    {
+      "text": "Woodbridge Park",
+      "lat": 34.149268,
+      "lon": -118.37636,
+      "neighborhood": "Studio City"
+    },
+    {
+      "text": "Ascot Hills Park",
+      "lat": 34.073855,
+      "lon": -118.188835,
+      "neighborhood": "El Sereno"
+    },
+    {
+      "text": "San Pascual Park",
+      "lat": 34.119479,
+      "lon": -118.168746,
+      "neighborhood": null
+    },
+    {
+      "text": "Griffith Park Boys Camp",
+      "lat": 34.140867,
+      "lon": -118.296432,
+      "neighborhood": "Griffith Park"
+    },
+    {
+      "text": "Poinsettia Park"
+    },
+    {
+      "text": "Marty Tregnan Golf Academy"
+    },
+    {
+      "text": "Pan Pacific Park",
+      "lat": 34.073269,
+      "lon": -118.354972,
+      "neighborhood": "Fairfax"
+    },
+    {
+      "text": "El Corazón Art Park"
+    }
+  ],
+  "details": {
+    "action": "informational report of communications referred to the General Manager"
+  }
 }

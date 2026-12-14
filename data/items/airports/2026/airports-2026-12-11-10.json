@@ -8,5 +8,19 @@
   "urls": [
     "https://lawa.granicus.com/AgendaViewer.php?view_id=4&event_id=1798",
     "https://lawa.granicus.com/MetaViewer.php?view_id=4&event_id=1798&meta_id=81827"
-  ]
+  ],
+  "summary": "The Board is asked to add $8,098,000 in contract authority to the SITA contract for operating and maintaining the consolidated common use platform at LAX, for a new total not to exceed $44,205,379.",
+  "topics": [
+    "budget"
+  ],
+  "locations": [
+    {
+      "text": "Los Angeles International Airport"
+    }
+  ],
+  "details": {
+    "action": "third amendment to contract",
+    "applicant": "SITA Information Networking Computing USA Inc.",
+    "amount": "$8,098,000"
+  }
 }

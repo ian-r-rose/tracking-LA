@@ -8,5 +8,21 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-15-council-v1.pdf",
     "https://lms.lacity.gov/files/26-1778"
-  ]
+  ],
+  "summary": "Reimburses LADOT $210,799.19 from District 4's council projects fund for traffic control around the Hollywood Sign in the Lake Hollywood area from July 3 through September 7, 2026.",
+  "topics": [
+    "transportation",
+    "budget"
+  ],
+  "locations": [
+    {
+      "text": "Lake Hollywood"
+    }
+  ],
+  "details": {
+    "council_file": "26-1778",
+    "council_district": 4,
+    "action": "reimbursement and fund transfer",
+    "amount": "$210,799.19"
+  }
 }

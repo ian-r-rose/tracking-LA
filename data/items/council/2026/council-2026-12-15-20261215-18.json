@@ -8,5 +8,23 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-15-council-v1.pdf",
     "https://lms.lacity.gov/files/26-1769"
-  ]
+  ],
+  "summary": "Adopts the TEFRA resolution that lets the City issue up to $22 million in bonds to finance or refinance a 73-unit affordable rental housing project at 1928-1932 Federal Avenue. The Council is also asked to consider the results of the October 28, 2026 TEFRA public hearing.",
+  "topics": [
+    "housing"
+  ],
+  "locations": [
+    {
+      "text": "1928 Federal Avenue, Los Angeles, CA",
+      "lat": 34.039276,
+      "lon": -118.449229,
+      "neighborhood": "Sawtelle"
+    }
+  ],
+  "details": {
+    "council_file": "26-1769",
+    "council_district": 11,
+    "action": "TEFRA resolution for bond issuance",
+    "amount": "not to exceed $22,000,000"
+  }
 }

@@ -8,5 +8,21 @@
   "urls": [
     "https://recreation.parks.lacity.gov/sites/default/files/pdf/commissioner/2026/dec17/rap-meeting-agenda-12-17-2026-2.pdf",
     "https://recreation.parks.lacity.gov/sites/default/files/pdf/commissioner/2026/dec17/26-276.pdf"
-  ]
+  ],
+  "summary": "The Recreation and Parks Commission will consider replacing the roof of the Greek Theater in Griffith Park, and a categorical CEQA exemption for that work.",
+  "topics": [
+    "parks",
+    "environment"
+  ],
+  "locations": [
+    {
+      "text": "Greek Theater, Griffith Park, Los Angeles, CA"
+    }
+  ],
+  "details": {
+    "action": "categorical exemption for roof replacement project"
+  },
+  "flag": {
+    "reason": "Roof replacement at the Greek Theater in Griffith Park."
+  }
 }

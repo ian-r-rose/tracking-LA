@@ -8,5 +8,17 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-15-council-v1.pdf",
     "https://lms.lacity.gov/files/26-1759"
-  ]
+  ],
+  "summary": "Transfers and appropriates $200,000 from the Council District 12 line item to Volunteers of America, Los Angeles, for outreach and housing navigation services across the district.",
+  "topics": [
+    "budget",
+    "other"
+  ],
+  "locations": [],
+  "details": {
+    "council_file": "26-1759",
+    "council_district": 12,
+    "action": "funding transfer and appropriation",
+    "amount": "$200,000"
+  }
 }

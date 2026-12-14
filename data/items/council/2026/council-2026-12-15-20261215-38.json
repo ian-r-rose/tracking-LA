@@ -8,5 +8,15 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-15-council-v1.pdf",
     "https://lms.lacity.gov/files/26-1784"
-  ]
+  ],
+  "summary": "The council would approve a personal services contract with Headline Theory to provide expert services to the Council District 14 office, with the cost charged to the office's contractual services budget for fiscal year 2026-27.",
+  "topics": [
+    "budget"
+  ],
+  "locations": [],
+  "details": {
+    "council_file": "26-1784",
+    "council_district": 14,
+    "action": "personal services contract"
+  }
 }

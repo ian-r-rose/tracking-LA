@@ -8,5 +8,21 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-15-council-v1.pdf",
     "https://lms.lacity.gov/files/14-1411-S5"
-  ]
+  ],
+  "summary": "Moves $980,000 to the Board of Public Works' beautification office to fund the Plaza del Sol crosswalk project in Council District 14.",
+  "topics": [
+    "transportation",
+    "budget"
+  ],
+  "locations": [
+    {
+      "text": "Plaza del Sol"
+    }
+  ],
+  "details": {
+    "council_file": "14-1411-S5",
+    "council_district": 14,
+    "action": "fund transfer and appropriation",
+    "amount": "$980,000"
+  }
 }

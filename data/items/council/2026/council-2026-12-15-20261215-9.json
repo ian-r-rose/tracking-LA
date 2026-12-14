@@ -8,5 +8,26 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-15-council-v1.pdf",
     "https://lms.lacity.gov/files/26-1696"
-  ]
+  ],
+  "summary": "The council would authorize the Bureau of Street Services to withdraw two stormwater-capture street projects, one on Eagle Rock Boulevard and one on Broadway-Manchester, and return their unused Measure W funds to the Safe, Clean Water Program.",
+  "topics": [
+    "environment",
+    "budget"
+  ],
+  "locations": [
+    {
+      "text": "Eagle Rock Boulevard, Los Angeles, CA"
+    },
+    {
+      "text": "Broadway & Manchester Ave, Los Angeles, CA",
+      "lat": 33.960132,
+      "lon": -118.278293,
+      "neighborhood": "Florence"
+    }
+  ],
+  "details": {
+    "council_file": "26-1696",
+    "action": "withdrawal of Measure W projects",
+    "bureau": "Bureau of Street Services"
+  }
 }

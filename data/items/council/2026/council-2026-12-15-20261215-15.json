@@ -8,5 +8,17 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-15-council-v1.pdf",
     "https://lms.lacity.gov/files/26-1767"
-  ]
+  ],
+  "summary": "Uses $250,000 in Council District 7 redevelopment project funds to set up a scholarship fund coordinated by Occidental College.",
+  "topics": [
+    "budget",
+    "other"
+  ],
+  "locations": [],
+  "details": {
+    "council_file": "26-1767",
+    "council_district": 7,
+    "action": "funding for scholarship fund",
+    "amount": "$250,000"
+  }
 }

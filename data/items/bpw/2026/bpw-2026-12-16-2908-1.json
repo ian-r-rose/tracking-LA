@@ -8,5 +8,14 @@
   "urls": [
     "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=25746",
     "https://dpwlacity.primegov.com/api/compilemeetingattachmenthistory/historyattachment/?historyId=1fa4114a-1510-426a-b078-cb1576918983"
-  ]
+  ],
+  "summary": "The Board would open bids at 10 a.m. on December 16 for traffic signal improvements under Vision Zero Phase 2H, Backlog Reduction Phase 3 and Reap 2.0, with an estimate of $17,888,859 across nine council districts.",
+  "topics": [
+    "transportation"
+  ],
+  "locations": [],
+  "details": {
+    "action": "bid opening",
+    "amount": "$17,888,859"
+  }
 }

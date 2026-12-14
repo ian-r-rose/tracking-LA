@@ -8,5 +8,26 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-15-council-v1.pdf",
     "https://lms.lacity.gov/files/26-1779"
-  ]
+  ],
+  "summary": "Approves a TEFRA resolution that lets the California Municipal Finance Authority issue up to $50 million in bonds to finance a 147-unit affordable apartment building at 975 South Manhattan Place.",
+  "topics": [
+    "housing"
+  ],
+  "locations": [
+    {
+      "text": "975 South Manhattan Place, Los Angeles, CA",
+      "lat": 34.053398,
+      "lon": -118.310195,
+      "neighborhood": "Koreatown"
+    }
+  ],
+  "details": {
+    "council_file": "26-1779",
+    "council_district": 5,
+    "action": "bond issuance (TEFRA approval)",
+    "amount": "$50,000,000"
+  },
+  "flag": {
+    "reason": "147 affordable apartments in Koreatown, a watched neighborhood."
+  }
 }

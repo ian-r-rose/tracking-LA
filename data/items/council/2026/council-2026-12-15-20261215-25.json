@@ -8,5 +8,34 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-15-council-v1.pdf",
     "https://lms.lacity.gov/files/16-0020-S2"
-  ]
+  ],
+  "summary": "Asks the Bureau of Engineering and LADOT to refresh the Broadway Streetscape Plan and study bus lanes on Broadway and Hill Street, and closes out a federal pedestrian grant for the Broadway Historic Theater District at 4th to 6th Streets after moving $344,731 to cover costs the grant did not pay.",
+  "topics": [
+    "transportation",
+    "budget"
+  ],
+  "locations": [
+    {
+      "text": "Broadway & 4th St, Los Angeles, CA",
+      "lat": 34.049529,
+      "lon": -118.249371,
+      "neighborhood": "Downtown"
+    },
+    {
+      "text": "Broadway & 6th St, Los Angeles, CA",
+      "lat": 34.046649,
+      "lon": -118.252044,
+      "neighborhood": "Downtown"
+    }
+  ],
+  "details": {
+    "council_file": "16-0020-S2",
+    "council_district": 14,
+    "action": "grant closeout, fund transfer and reporting",
+    "amount": "$344,731",
+    "bureau": "Bureau of Engineering"
+  },
+  "flag": {
+    "reason": "Bus lane study and streetscape plan on Broadway in Downtown, a watched neighborhood."
+  }
 }

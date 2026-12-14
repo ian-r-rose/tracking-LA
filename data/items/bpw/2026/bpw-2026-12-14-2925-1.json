@@ -8,5 +8,20 @@
   "urls": [
     "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=25732",
     "https://dpwlacity.primegov.com/api/compilemeetingattachmenthistory/historyattachment/?historyId=c0eb63d7-ebc6-4d85-b223-bb1729f62f14"
-  ]
+  ],
+  "summary": "The Board would authorize up to $650,000 to pay natural gas utility fees for building heating and boiler operations at the Hyperion Water Reclamation Plant from July 2026 through June 2027.",
+  "topics": [
+    "budget"
+  ],
+  "locations": [
+    {
+      "text": "Hyperion Water Reclamation Plant"
+    }
+  ],
+  "details": {
+    "council_district": 11,
+    "action": "authority for expenditure",
+    "amount": "$650,000",
+    "bureau": "Bureau of Sanitation"
+  }
 }

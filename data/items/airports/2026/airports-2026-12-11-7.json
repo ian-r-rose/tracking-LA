@@ -8,5 +8,19 @@
   "urls": [
     "https://lawa.granicus.com/AgendaViewer.php?view_id=4&event_id=1798",
     "https://lawa.granicus.com/MetaViewer.php?view_id=4&event_id=1798&meta_id=81821"
-  ]
+  ],
+  "summary": "The Board is asked to appropriate $60,765,280 to build the first stage of the Century Boulevard Improvements Project at LAX before the 2028 Olympics.",
+  "topics": [
+    "budget",
+    "transportation"
+  ],
+  "locations": [
+    {
+      "text": "Los Angeles International Airport"
+    }
+  ],
+  "details": {
+    "action": "appropriation of funds",
+    "amount": "$60,765,280"
+  }
 }

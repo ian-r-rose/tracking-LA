@@ -8,5 +8,18 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-15-council-v1.pdf",
     "https://lms.lacity.gov/files/13-1724-S2"
-  ]
+  ],
+  "summary": "The council would start the yearly renewal of the Los Feliz Village business improvement district for 2027, which funds services paid for by assessments on businesses in the district. It would also approve the nonprofit that administers the district and appoint its advisory board.",
+  "topics": [
+    "other"
+  ],
+  "locations": [
+    {
+      "text": "Los Feliz Village Business Improvement District, Los Angeles, CA"
+    }
+  ],
+  "details": {
+    "council_file": "13-1724-S2",
+    "action": "BID reconfirmation and ordinance of intention"
+  }
 }

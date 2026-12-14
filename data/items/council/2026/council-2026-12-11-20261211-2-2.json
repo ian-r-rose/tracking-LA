@@ -8,5 +8,16 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-11-council-2-v1.pdf",
     "https://lms.lacity.gov/files/26-1640"
-  ]
+  ],
+  "summary": "Authorizes the LAPD to sign a revised ten-year agreement with Axon Enterprise for body-worn cameras, TASER 10 electrical weapons, in-car video and related software, with a not-to-exceed amount of about $241.7 million. The term runs from August 2026 through July 2036.",
+  "topics": [
+    "public_safety",
+    "budget"
+  ],
+  "locations": [],
+  "details": {
+    "council_file": "26-1640",
+    "action": "revised master services agreement",
+    "amount": "$241,657,005.51"
+  }
 }

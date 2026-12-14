@@ -8,5 +8,18 @@
   "urls": [
     "https://recreation.parks.lacity.gov/sites/default/files/pdf/commissioner/2026/dec17/rap-meeting-agenda-12-17-2026-2.pdf",
     "https://recreation.parks.lacity.gov/sites/default/files/pdf/commissioner/2026/dec17/26-282.pdf"
-  ]
+  ],
+  "summary": "Allocates Quimby park fees to a pool, bathhouse and outdoor improvements at Cheviot Hills Park.",
+  "topics": [
+    "parks",
+    "budget"
+  ],
+  "locations": [
+    {
+      "text": "Cheviot Hills Park"
+    }
+  ],
+  "details": {
+    "action": "allocation of Quimby fees"
+  }
 }

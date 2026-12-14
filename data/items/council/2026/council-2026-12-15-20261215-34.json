@@ -8,5 +8,17 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-15-council-v1.pdf",
     "https://lms.lacity.gov/files/26-1780"
-  ]
+  ],
+  "summary": "Sends $130,000 from Council District 14's homeless services funds to 211LA to pay for motel vouchers that help prevent homelessness.",
+  "topics": [
+    "budget",
+    "other"
+  ],
+  "locations": [],
+  "details": {
+    "council_file": "26-1780",
+    "council_district": 14,
+    "action": "fund transfer for homelessness prevention services",
+    "amount": "$130,000"
+  }
 }

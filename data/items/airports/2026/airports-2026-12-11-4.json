@@ -8,5 +8,13 @@
   "urls": [
     "https://lawa.granicus.com/AgendaViewer.php?view_id=4&event_id=1798",
     "https://lawa.granicus.com/MetaViewer.php?view_id=4&event_id=1798&meta_id=81815"
-  ]
+  ],
+  "summary": "The Board is asked to replace LAWA's 2019 Sustainability Action Plan with a 2026 update titled \"Charting the Course to Zero.\"",
+  "topics": [
+    "environment"
+  ],
+  "locations": [],
+  "details": {
+    "action": "sustainability action plan update"
+  }
 }

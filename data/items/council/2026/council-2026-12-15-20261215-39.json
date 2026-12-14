@@ -8,5 +8,25 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-15-council-v1.pdf",
     "https://lms.lacity.gov/files/14-1174-S98"
-  ]
+  ],
+  "summary": "The council would authorize up to $64,468.61 in former redevelopment bond funds to reimburse the Recreation and Parks Department for safety enhancements at Tobias Avenue Park, within the Pacoima/Panorama City redevelopment area. It also makes related budget adjustments.",
+  "topics": [
+    "parks",
+    "budget"
+  ],
+  "locations": [
+    {
+      "text": "Tobias Avenue Park",
+      "lat": 34.236368,
+      "lon": -118.450992,
+      "neighborhood": "Panorama City"
+    }
+  ],
+  "details": {
+    "council_file": "14-1174-S98",
+    "council_district": 6,
+    "plan_area": "Pacoima/Panorama City Redevelopment Project Area",
+    "action": "fund reimbursement and appropriation",
+    "amount": "$64,468.61"
+  }
 }

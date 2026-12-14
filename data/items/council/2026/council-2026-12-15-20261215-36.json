@@ -8,5 +8,22 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-15-council-v1.pdf",
     "https://lms.lacity.gov/files/26-1781"
-  ]
+  ],
+  "summary": "The council would move $173,429 from a Ventura/Cahuenga corridor trust fund to pay for new street lighting along Van Nuys and Ventura boulevards in the Village at Sherman Oaks business district. The lighting depends on a new Proposition 218 street lighting assessment district being approved first.",
+  "topics": [
+    "transportation",
+    "budget"
+  ],
+  "locations": [
+    {
+      "text": "Village at Sherman Oaks Business Improvement District, Los Angeles, CA"
+    }
+  ],
+  "details": {
+    "council_file": "26-1781",
+    "council_district": 4,
+    "action": "fund transfer for street lighting project",
+    "amount": "$173,429",
+    "bureau": "Bureau of Street Lighting"
+  }
 }

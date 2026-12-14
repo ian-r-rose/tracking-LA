@@ -8,5 +8,17 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-15-council-v1.pdf",
     "https://lms.lacity.gov/files/14-1174-S85"
-  ]
+  ],
+  "summary": "Redirects up to $1.5 million in leftover redevelopment bond money from the Wilshire/Koreatown area to the Olympic Gateway project, and corrects the accounts for earlier payments to the Los Angeles Neighborhood Initiative for that project.",
+  "topics": [
+    "budget"
+  ],
+  "locations": [],
+  "details": {
+    "council_file": "14-1174-S85",
+    "council_district": 10,
+    "plan_area": "Wilshire/Koreatown Redevelopment Project Area",
+    "action": "fund transfer and expenditure correction",
+    "amount": "$1,500,000"
+  }
 }

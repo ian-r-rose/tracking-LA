@@ -8,5 +8,25 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-15-council-v1.pdf",
     "https://lms.lacity.gov/files/14-1174-S60"
-  ]
+  ],
+  "summary": "The council would authorize up to $126,207.83 in former redevelopment bond funds to reimburse the Recreation and Parks Department for planning and design of Allegheny Park, within the Pacoima/Panorama City redevelopment area. It also makes related budget adjustments.",
+  "topics": [
+    "parks",
+    "budget"
+  ],
+  "locations": [
+    {
+      "text": "Allegheny Park",
+      "lat": 34.23697,
+      "lon": -118.393952,
+      "neighborhood": "Sun Valley"
+    }
+  ],
+  "details": {
+    "council_file": "14-1174-S60",
+    "council_district": 6,
+    "plan_area": "Pacoima/Panorama City Redevelopment Project Area",
+    "action": "fund reimbursement and appropriation",
+    "amount": "$126,207.83"
+  }
 }

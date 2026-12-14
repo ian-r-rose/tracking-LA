@@ -8,5 +8,26 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-15-council-v1.pdf",
     "https://lms.lacity.gov/files/14-1174-S31"
-  ]
+  ],
+  "summary": "Reprograms $377,789 in leftover redevelopment bond interest from the Reseda/Canoga Park area to resurface, restripe and add accessible paths and parking to the Reseda Skate Facility, after finding the work categorically exempt from CEQA.",
+  "topics": [
+    "parks",
+    "budget"
+  ],
+  "locations": [
+    {
+      "text": "Reseda Skate Facility",
+      "lat": 34.200751,
+      "lon": -118.528594,
+      "neighborhood": "Reseda"
+    }
+  ],
+  "details": {
+    "council_file": "14-1174-S31",
+    "council_district": 3,
+    "plan_area": "Reseda/Canoga Park Redevelopment Project Area",
+    "action": "CEQA categorical exemption and reprogramming of bond interest",
+    "amount": "$377,789",
+    "bureau": "Bureau of Engineering"
+  }
 }

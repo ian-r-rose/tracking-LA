@@ -7,5 +7,25 @@
   "text": "[C. PUBLIC NUISANCE HEARINGS regarding the abatement of vacant buildings or structures that are]\n147 NORTH RENO STREET; BOARD FILE NO. 260084\n  C.D.: 13 (Councilmember Hugo Soto-Martinez); Westlake Planning Area\n\n  STAFF MEMBER:  Zeydi Stewart\n  BUREAU/DIVISION:  Code Enforcement/Vacant Building Abatement\n\n  OWNER:  Bruce Jay Associates – c/o Jonathan Jay\n\n  SUBJECT:\n\n  The Department of Building and Safety (LADBS) requests that the Board of Building and\n  Safety Commissioners (BBSC) determine that the subject property, a fire-damaged, one-story,\n  single-family dwelling with an attached garage, that is continually breached and left open to\n  unauthorized entry, constitutes a public nuisance.\n\n  ACTION BY THE BBSC IS NOT APPEALABLE.",
   "urls": [
     "https://ens.lacity.org/ladbs/commagendas/ladbscommagendas253201949_12152026.pdf"
-  ]
+  ],
+  "summary": "The Board of Building and Safety Commissioners will decide whether the fire-damaged, vacant single-family home with an attached garage at 147 North Reno Street is a public nuisance, since it is left open to unauthorized entry. The decision is not appealable.",
+  "topics": [
+    "other"
+  ],
+  "locations": [
+    {
+      "text": "147 North Reno Street, Los Angeles, CA",
+      "lat": 34.072137,
+      "lon": -118.280904,
+      "neighborhood": "Westlake"
+    }
+  ],
+  "details": {
+    "council_district": 13,
+    "plan_area": "Westlake Planning Area",
+    "action": "public nuisance determination for vacant building abatement"
+  },
+  "flag": {
+    "reason": "Vacant fire-damaged house in Westlake, a watched neighborhood."
+  }
 }

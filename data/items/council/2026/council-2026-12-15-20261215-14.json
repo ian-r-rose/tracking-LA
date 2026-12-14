@@ -8,5 +8,17 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-15-council-v1.pdf",
     "https://lms.lacity.gov/files/26-1764"
-  ]
+  ],
+  "summary": "Creates a separate Controller account to hold funds the Porter Ranch Development Company must deposit under the Porter Ranch Specific Plan for an equestrian staging area. The motion also asks the City Attorney for an ordinance allowing those funds to be spent once a site south of the Ronald Reagan 118 Freeway is identified.",
+  "topics": [
+    "land_use",
+    "budget"
+  ],
+  "locations": [],
+  "details": {
+    "council_file": "26-1764",
+    "plan_area": "Porter Ranch Specific Plan",
+    "applicant": "Porter Ranch Development Company",
+    "action": "establish fund account"
+  }
 }

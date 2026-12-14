@@ -8,5 +8,24 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-15-council-v1.pdf",
     "https://lms.lacity.gov/files/14-1174-S118"
-  ]
+  ],
+  "summary": "The council would expand the scope of an earlier decision on former redevelopment bond funds for the Sixth Street Viaduct park project. The additions are building intrusion alarms and data network services at the administration building in East Park, plus public artwork; the original funding amount stays the same.",
+  "topics": [
+    "parks",
+    "budget"
+  ],
+  "locations": [
+    {
+      "text": "Sixth Street Viaduct Park"
+    },
+    {
+      "text": "East Park"
+    }
+  ],
+  "details": {
+    "council_file": "14-1174-S118",
+    "council_district": 14,
+    "plan_area": "Adelante Eastside Redevelopment Project Area",
+    "action": "amendment to prior Council action"
+  }
 }

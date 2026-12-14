@@ -8,5 +8,25 @@
   "urls": [
     "https://lawa.granicus.com/AgendaViewer.php?view_id=4&event_id=1798",
     "https://lawa.granicus.com/MetaViewer.php?view_id=4&event_id=1798&meta_id=81813"
-  ]
+  ],
+  "summary": "The Board is asked to award a five-year contract to Western Indoor Environmental Services for HVAC cleaning, restoration and mold abatement at LAX, Van Nuys Airport and the Van Nuys FlyAway Bus Depot, capped at $6,300,000.",
+  "topics": [
+    "budget"
+  ],
+  "locations": [
+    {
+      "text": "Los Angeles International Airport"
+    },
+    {
+      "text": "Van Nuys Airport"
+    },
+    {
+      "text": "Van Nuys FlyAway Bus Depot"
+    }
+  ],
+  "details": {
+    "action": "contract award",
+    "applicant": "Western Indoor Environmental Services",
+    "amount": "$6,300,000"
+  }
 }

@@ -8,5 +8,20 @@
   "urls": [
     "https://recreation.parks.lacity.gov/sites/default/files/pdf/commissioner/2026/dec17/rap-meeting-agenda-12-17-2026-2.pdf",
     "https://recreation.parks.lacity.gov/sites/default/files/pdf/commissioner/2026/dec17/26-287.pdf"
-  ]
+  ],
+  "summary": "Approves replacing a memorial bench plaque at the Van Nuys Sherman Oaks Recreation Center.",
+  "topics": [
+    "parks"
+  ],
+  "locations": [
+    {
+      "text": "Van Nuys Sherman Oaks Recreation Center",
+      "lat": 34.161729,
+      "lon": -118.442231,
+      "neighborhood": "Sherman Oaks"
+    }
+  ],
+  "details": {
+    "action": "approval for replacement of memorial bench plaque"
+  }
 }

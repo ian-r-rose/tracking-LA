@@ -8,5 +8,21 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-15-council-v1.pdf",
     "https://lms.lacity.gov/files/14-1174-S109"
-  ]
+  ],
+  "summary": "Moves $677,537.02 from former redevelopment bond funds into a transportation grant account for the Liechty Middle and Neighborhood Elementary School safety improvement project, to be paid out once LADOT submits documentation.",
+  "topics": [
+    "transportation",
+    "budget"
+  ],
+  "locations": [
+    {
+      "text": "Liechty Middle & Neighborhood Elementary School"
+    }
+  ],
+  "details": {
+    "council_file": "14-1174-S109",
+    "council_district": 1,
+    "action": "fund transfer and appropriation",
+    "amount": "$677,537.02"
+  }
 }

@@ -7,5 +7,28 @@
   "text": "[New City Planning case filing (application, not yet decided)]\nCase numbers: ENV-2026-6216-EAF\nAddress: 1615 N CAHUENGA BLVD\nFiled: 2026-11-25\nCouncil district: 13\nCommunity plan area: Hollywood",
   "urls": [
     "https://planning.lacity.gov/pdiscaseinfo/caseNumber/ENV-2026-6216-EAF"
-  ]
+  ],
+  "summary": "City Planning has opened an environmental review case for 1615 N Cahuenga Blvd in Hollywood. The item does not describe the underlying project, and it has not been decided yet.",
+  "topics": [
+    "environment"
+  ],
+  "locations": [
+    {
+      "text": "1615 N Cahuenga Blvd, Los Angeles, CA",
+      "lat": 34.100079,
+      "lon": -118.329593,
+      "neighborhood": "Hollywood"
+    }
+  ],
+  "details": {
+    "case_numbers": [
+      "ENV-2026-6216-EAF"
+    ],
+    "council_district": 13,
+    "plan_area": "Hollywood",
+    "action": "environmental assessment (new filing)"
+  },
+  "flag": {
+    "reason": "Environmental review case in Hollywood, a watched neighborhood."
+  }
 }

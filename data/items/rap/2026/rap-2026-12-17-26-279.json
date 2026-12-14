@@ -8,5 +8,24 @@
   "urls": [
     "https://recreation.parks.lacity.gov/sites/default/files/pdf/commissioner/2026/dec17/rap-meeting-agenda-12-17-2026-2.pdf",
     "https://recreation.parks.lacity.gov/sites/default/files/pdf/commissioner/2026/dec17/26-279.pdf"
-  ]
+  ],
+  "summary": "The Recreation and Parks Commission is asked to commit park fees to park improvements at the Ross Snyder Recreation Center, and to find the work exempt from CEQA review.",
+  "topics": [
+    "parks",
+    "environment"
+  ],
+  "locations": [
+    {
+      "text": "Ross Snyder Recreation Center, Los Angeles, CA",
+      "lat": 34.009728,
+      "lon": -118.247448,
+      "neighborhood": "Central-Alameda"
+    }
+  ],
+  "details": {
+    "action": "commitment of park fees, categorical exemption"
+  },
+  "flag": {
+    "reason": "Park fees for a recreation center near Downtown."
+  }
 }

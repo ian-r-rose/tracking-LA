@@ -8,5 +8,17 @@
   "urls": [
     "https://recreation.parks.lacity.gov/sites/default/files/pdf/commissioner/2026/dec17/rap-meeting-agenda-12-17-2026-2.pdf",
     "https://recreation.parks.lacity.gov/sites/default/files/pdf/commissioner/2026/dec17/26-283.pdf"
-  ]
+  ],
+  "summary": "Approves the final plans for the renovation of the Watts Towers Arts Center campus.",
+  "topics": [
+    "other"
+  ],
+  "locations": [
+    {
+      "text": "Watts Towers Arts Center"
+    }
+  ],
+  "details": {
+    "action": "approval of final plans"
+  }
 }

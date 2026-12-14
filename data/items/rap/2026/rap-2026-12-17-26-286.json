@@ -8,5 +8,18 @@
   "urls": [
     "https://recreation.parks.lacity.gov/sites/default/files/pdf/commissioner/2026/dec17/rap-meeting-agenda-12-17-2026-2.pdf",
     "https://recreation.parks.lacity.gov/sites/default/files/pdf/commissioner/2026/dec17/26-286.pdf"
-  ]
+  ],
+  "summary": "Accepts the completed playground replacement at the Lou Costello Jr Recreation Center in Hostetter Park and releases the park fees that were set aside for it.",
+  "topics": [
+    "parks",
+    "budget"
+  ],
+  "locations": [
+    {
+      "text": "Hostetter Park – Lou Costello Jr Recreation Center"
+    }
+  ],
+  "details": {
+    "action": "final acceptance and decommitment of park fees"
+  }
 }

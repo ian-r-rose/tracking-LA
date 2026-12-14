@@ -8,5 +8,28 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-15-council-v1.pdf",
     "https://lms.lacity.gov/files/23-0722-S1"
-  ]
+  ],
+  "summary": "Approves a grant of right that lets Public Works build and maintain a bike and pedestrian path with an adjacent equestrian trail through part of Griffith Park for the Los Angeles River Bike Path Phase IV extension, and takes first consideration of the ordinance that enables it.",
+  "topics": [
+    "parks",
+    "transportation",
+    "environment"
+  ],
+  "locations": [
+    {
+      "text": "Griffith Park",
+      "lat": 34.13199,
+      "lon": -118.296791,
+      "neighborhood": "Griffith Park"
+    }
+  ],
+  "details": {
+    "council_file": "23-0722-S1",
+    "council_district": 4,
+    "action": "grant of right and ordinance (first consideration)",
+    "bureau": "Bureau of Engineering"
+  },
+  "flag": {
+    "reason": "Path and equestrian trail through Griffith Park, a watched park area, and a Council vote on an item the Recreation and Parks Commission approved Dec 3."
+  }
 }

@@ -8,5 +8,13 @@
   "urls": [
     "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=25732",
     "https://dpwlacity.primegov.com/api/compilemeetingattachmenthistory/historyattachment/?historyId=3e7de39a-8db9-45b8-825d-588b039902ee"
-  ]
+  ],
+  "summary": "The Bureau of Sanitation is giving the Board an update on stormwater projects. The item lists no specific action for the Board to take.",
+  "topics": [
+    "environment"
+  ],
+  "locations": [],
+  "details": {
+    "bureau": "Bureau of Sanitation"
+  }
 }

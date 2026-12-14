@@ -8,5 +8,18 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-15-council-v1.pdf",
     "https://lms.lacity.gov/files/21-1330-S1"
-  ]
+  ],
+  "summary": "Authorizes the Board of Public Works to sign a fifth amendment to the city's agreement with Discovery Cube Los Angeles, for up to $1.8 million to run the Bureau of Sanitation's environmental events and programs.",
+  "topics": [
+    "environment",
+    "budget"
+  ],
+  "locations": [],
+  "details": {
+    "council_file": "21-1330-S1",
+    "council_district": 7,
+    "action": "amendment to memorandum of understanding",
+    "amount": "$1.8 million",
+    "bureau": "Bureau of Sanitation"
+  }
 }

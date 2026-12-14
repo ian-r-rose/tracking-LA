@@ -8,5 +8,21 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-15-council-v1.pdf",
     "https://lms.lacity.gov/files/14-1174-S40"
-  ]
+  ],
+  "summary": "Authorizes the Community Investment Department to sign a grant agreement with Hollywood Partnership Ventures for the Hollywood Walk of Fame public amenities project, with up to $1,000,000 disbursed from redevelopment bond funds. A second motion approves Controller accounting corrections for about $742,398 in Walk of Fame costs already incurred.",
+  "topics": [
+    "budget",
+    "other"
+  ],
+  "locations": [
+    {
+      "text": "Hollywood Walk of Fame"
+    }
+  ],
+  "details": {
+    "council_file": "14-1174-S40",
+    "council_district": 13,
+    "action": "grant agreement and bond fund expenditure",
+    "amount": "up to $1,000,000"
+  }
 }

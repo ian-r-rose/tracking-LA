@@ -8,5 +8,20 @@
   "urls": [
     "https://lawa.granicus.com/AgendaViewer.php?view_id=4&event_id=1798",
     "https://lawa.granicus.com/MetaViewer.php?view_id=4&event_id=1798&meta_id=81823"
-  ]
+  ],
+  "summary": "The Board is asked to extend the Skanska-Flatiron design-build contract for the LAX roadway improvements through November 30, 2031, convert it to a lump-sum contract, and lower its maximum payable amount to $1,452,803,941.",
+  "topics": [
+    "budget",
+    "transportation"
+  ],
+  "locations": [
+    {
+      "text": "Los Angeles International Airport"
+    }
+  ],
+  "details": {
+    "action": "contract restatement and amendment",
+    "applicant": "Skanska-Flatiron, a Joint Venture",
+    "amount": "$1,452,803,941"
+  }
 }

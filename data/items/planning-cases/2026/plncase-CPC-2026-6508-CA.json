@@ -7,5 +7,16 @@
   "text": "[New City Planning case filing (application, not yet decided)]\nCase numbers: CPC-2026-6508-CA\nAddress: CITYWIDE\nFiled: 2026-12-10\nDescription: An amendment to the sign regulations in Chapters I and 1A of the LAMC to strengthen off-site sign enforcement, enhance standards, and update temporary construction wall sign provisions.",
   "urls": [
     "https://planning.lacity.gov/pdiscaseinfo/caseNumber/CPC-2026-6508-CA"
-  ]
+  ],
+  "summary": "City Planning has filed a citywide proposal to amend the sign regulations in the LA Municipal Code. It would strengthen enforcement against off-site signs, tighten sign standards, and update the rules for temporary construction wall signs. The application has not been decided yet.",
+  "topics": [
+    "land_use"
+  ],
+  "locations": [],
+  "details": {
+    "case_numbers": [
+      "CPC-2026-6508-CA"
+    ],
+    "action": "code amendment (new filing)"
+  }
 }

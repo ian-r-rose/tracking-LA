@@ -8,5 +8,16 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-15-council-v1.pdf",
     "https://lms.lacity.gov/files/26-1647"
-  ]
+  ],
+  "summary": "The council would start a citywide Restaurant Assistance Program with $2 million in grants to restaurant businesses, $200,000 for technical assistance and $174,824 for city administration. The money would come from funds transferred from the former Economic Development Office.",
+  "topics": [
+    "budget",
+    "other"
+  ],
+  "locations": [],
+  "details": {
+    "council_file": "26-1647",
+    "action": "program authorization",
+    "amount": "$2,374,824.00"
+  }
 }

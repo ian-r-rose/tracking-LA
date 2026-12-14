@@ -8,5 +8,15 @@
   "urls": [
     "https://lawa.granicus.com/AgendaViewer.php?view_id=4&event_id=1798",
     "https://lawa.granicus.com/MetaViewer.php?view_id=4&event_id=1798&meta_id=81817"
-  ]
+  ],
+  "summary": "The Board is asked to award multiple three-year task order contracts to ten environmental consulting firms, with two one-year extension options, for up to $50,000,000 in combined funding for LAWA's environmental, sustainability, energy and planning work.",
+  "topics": [
+    "environment",
+    "budget"
+  ],
+  "locations": [],
+  "details": {
+    "action": "multiple award task order contracts",
+    "amount": "$50,000,000"
+  }
 }

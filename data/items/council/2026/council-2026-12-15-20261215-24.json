@@ -8,5 +8,23 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-15-council-v1.pdf",
     "https://lms.lacity.gov/files/26-1737"
-  ]
+  ],
+  "summary": "Authorizes the city to seek up to $8.5 million in state park grant funds for a stormwater capture and park revitalization project at Wilmington Recreation Park Center, and has Recreation and Parks operate and maintain the project through June 30, 2055.",
+  "topics": [
+    "parks",
+    "environment",
+    "budget"
+  ],
+  "locations": [
+    {
+      "text": "Wilmington Recreation Park Center"
+    }
+  ],
+  "details": {
+    "council_file": "26-1737",
+    "council_district": 15,
+    "action": "grant application and acceptance (Proposition 4 Round 5 Statewide Park Program)",
+    "amount": "$8,500,000",
+    "bureau": "LASAN"
+  }
 }

@@ -8,5 +8,24 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-15-council-v1.pdf",
     "https://lms.lacity.gov/files/26-0930"
-  ]
+  ],
+  "summary": "Accepts a $100,000 donation from McDonald's to pay for a pedestrian hybrid beacon at Laurel Canyon Boulevard and Jerome Street, and deposits it in the District 6 public benefits trust fund.",
+  "topics": [
+    "transportation",
+    "budget"
+  ],
+  "locations": [
+    {
+      "text": "Laurel Canyon Boulevard & Jerome Street, Los Angeles, CA",
+      "lat": 34.233507,
+      "lon": -118.405373,
+      "neighborhood": "Sun Valley"
+    }
+  ],
+  "details": {
+    "council_file": "26-0930",
+    "council_district": 6,
+    "action": "acceptance of contribution",
+    "amount": "$100,000"
+  }
 }

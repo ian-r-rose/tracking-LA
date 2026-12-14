@@ -8,5 +8,23 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-15-council-v1.pdf",
     "https://lms.lacity.gov/files/26-1783"
-  ]
+  ],
+  "summary": "The council would approve a bond resolution allowing up to $22 million in bonds to finance a 75-unit affordable apartment project at 14318 Dickens Street in Council District 4.",
+  "topics": [
+    "housing"
+  ],
+  "locations": [
+    {
+      "text": "14318 Dickens Street, Los Angeles, CA",
+      "lat": 34.148977,
+      "lon": -118.444671,
+      "neighborhood": "Sherman Oaks"
+    }
+  ],
+  "details": {
+    "council_file": "26-1783",
+    "council_district": 4,
+    "action": "bond issuance approval (TEFRA resolution)",
+    "amount": "$22,000,000"
+  }
 }

@@ -7,5 +7,13 @@
   "text": "[D. CONSENT ITEMS]\nSEMI-ANNUAL LEGISLATION TRACKING REPORT",
   "urls": [
     "https://ens.lacity.org/fppen/fppenagenda/fppenfppenagenda229202007_12172026.pdf"
-  ]
+  ],
+  "summary": "A semi-annual report tracking legislation is on the consent agenda.",
+  "topics": [
+    "other"
+  ],
+  "locations": [],
+  "details": {
+    "action": "report (consent item)"
+  }
 }

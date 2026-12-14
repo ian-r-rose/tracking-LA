@@ -8,5 +8,13 @@
   "urls": [
     "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=25746",
     "https://dpwlacity.primegov.com/api/compilemeetingattachmenthistory/historyattachment/?historyId=25f865f6-250b-4080-be51-e55f4c371812"
-  ]
+  ],
+  "summary": "The Board would establish and approve its holiday and recess schedule for calendar year 2027.",
+  "topics": [
+    "other"
+  ],
+  "locations": [],
+  "details": {
+    "action": "schedule approval"
+  }
 }

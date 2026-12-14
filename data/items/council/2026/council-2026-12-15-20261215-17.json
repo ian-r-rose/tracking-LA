@@ -8,5 +8,17 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-15-council-v1.pdf",
     "https://lms.lacity.gov/files/22-1066"
-  ]
+  ],
+  "summary": "Moves $100,000 of unspent Council District 5 community services funds into the General City Purposes fund for tree maintenance and climate sustainability work on Melrose Avenue. The money goes to the Melrose Business Improvement District as part of the Melrose Avenue Pedestrian Improvements project.",
+  "topics": [
+    "environment",
+    "budget"
+  ],
+  "locations": [],
+  "details": {
+    "council_file": "22-1066",
+    "council_district": 5,
+    "action": "funding reversion and appropriation",
+    "amount": "$100,000"
+  }
 }

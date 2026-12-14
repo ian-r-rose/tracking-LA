@@ -8,5 +8,20 @@
   "urls": [
     "https://recreation.parks.lacity.gov/sites/default/files/pdf/commissioner/2026/dec17/rap-meeting-agenda-12-17-2026-2.pdf",
     "https://recreation.parks.lacity.gov/sites/default/files/pdf/commissioner/2026/dec17/26-278.pdf"
-  ]
+  ],
+  "summary": "The Recreation and Parks Commission is asked to commit supplemental park fees to pool and bathhouse improvements at the Lou Costello Jr. Recreation Center.",
+  "topics": [
+    "parks"
+  ],
+  "locations": [
+    {
+      "text": "Lou Costello Jr. Recreation Center, Los Angeles, CA",
+      "lat": 34.021023,
+      "lon": -118.211155,
+      "neighborhood": "Boyle Heights"
+    }
+  ],
+  "details": {
+    "action": "commitment of supplemental park fees"
+  }
 }

@@ -7,5 +7,11 @@
   "text": "[Information Items]\nElection update.",
   "urls": [
     "https://ens.lacity.org/eth/ethagendas/ethethagendas217202009_12162026.pdf"
-  ]
+  ],
+  "summary": "An update on the election, presented for information only; no decision is being made.",
+  "topics": [
+    "other"
+  ],
+  "locations": [],
+  "details": {}
 }

@@ -8,5 +8,13 @@
   "urls": [
     "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=25757",
     "https://dpwlacity.primegov.com/api/compilemeetingattachmenthistory/historyattachment/?historyId=4ed5e5e3-6f70-4f42-aebb-4d3cd8f11b09"
-  ]
+  ],
+  "summary": "The Board of Public Works would approve a three-year sole-source agreement with the Los Angeles Black Worker Center to run the Los Angeles Workforce Equity Demonstration Project, subject to City Attorney approval. The Board would also authorize the president or two commissioners to sign it.",
+  "topics": [
+    "other"
+  ],
+  "locations": [],
+  "details": {
+    "action": "sole source memorandum of agreement"
+  }
 }

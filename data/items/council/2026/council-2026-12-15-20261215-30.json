@@ -8,5 +8,21 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-15-council-v1.pdf",
     "https://lms.lacity.gov/files/26-0011-S30"
-  ]
+  ],
+  "summary": "Provides $100,000 from the District 10 street furniture fund for a LADOT plan to make Crenshaw Manor safer for biking and walking, and asks LADOT to report on the traffic calming measures already installed in the area bounded by Crenshaw Boulevard, Martin Luther King Jr. Boulevard, Chesapeake Avenue and Obama Boulevard.",
+  "topics": [
+    "transportation",
+    "budget"
+  ],
+  "locations": [
+    {
+      "text": "Crenshaw Manor"
+    }
+  ],
+  "details": {
+    "council_file": "26-0011-S30",
+    "council_district": 10,
+    "action": "funding and report back",
+    "amount": "$100,000"
+  }
 }

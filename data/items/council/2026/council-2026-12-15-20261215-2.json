@@ -8,5 +8,26 @@
   "urls": [
     "https://d22tgksh1zpp6f.cloudfront.net/OnlineDocs/agendas/2026/2026-12-15-council-v1.pdf",
     "https://lms.lacity.gov/files/26-1378"
-  ]
+  ],
+  "summary": "The Council is deciding whether to find that public convenience or necessity supports off-site alcohol sales at Royal Fresh Market on West Sherman Way, requested by Royal Marketplace, Inc. The item was continued from December 8 and must be acted on by December 15, 2026.",
+  "topics": [
+    "other"
+  ],
+  "locations": [
+    {
+      "text": "12811 West Sherman Way Boulevard, Los Angeles, CA"
+    },
+    {
+      "text": "12807 West Sherman Way Boulevard, Los Angeles, CA"
+    },
+    {
+      "text": "12861 West Sherman Way Boulevard, Los Angeles, CA"
+    }
+  ],
+  "details": {
+    "council_file": "26-1378",
+    "council_district": 2,
+    "applicant": "Royal Marketplace, Inc",
+    "action": "public convenience or necessity determination for off-site alcohol sales"
+  }
 }

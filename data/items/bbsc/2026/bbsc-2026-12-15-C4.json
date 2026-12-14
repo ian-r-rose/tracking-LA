@@ -7,5 +7,25 @@
   "text": "[C. PUBLIC NUISANCE HEARINGS regarding the abatement of vacant buildings or structures that are]\n223 NORTH HOBART BOULEVARD; BOARD FILE NO. 260086\n  C.D.: 10 (Councilmember Heather Hutt); Wilshire Planning Area\n\n  STAFF MEMBER:  Zeydi Stewart\n  BUREAU/DIVISION:  Code Enforcement/Vacant Building Abatement\n\n  OWNER:  Gracie M Davenport\n\n  SUBJECT:\n\n  The Department of Building and Safety (LADBS) requests that the Board of Building and\n  Safety Commissioners (BBSC) determine that the subject property, a fire-damaged, one-story,\n  single-family dwelling with a detached garage, that is continually breached and left open to\n  unauthorized entry, constitutes a public nuisance.\n\n  ACTION BY THE BBSC IS NOT APPEALABLE.",
   "urls": [
     "https://ens.lacity.org/ladbs/commagendas/ladbscommagendas253201949_12152026.pdf"
-  ]
+  ],
+  "summary": "The Board of Building and Safety Commissioners will decide whether the fire-damaged, vacant single-family home with a detached garage at 223 North Hobart Boulevard is a public nuisance, since it is left open to unauthorized entry. The decision is not appealable.",
+  "topics": [
+    "other"
+  ],
+  "locations": [
+    {
+      "text": "223 North Hobart Boulevard, Los Angeles, CA",
+      "lat": 34.075273,
+      "lon": -118.30558,
+      "neighborhood": "Koreatown"
+    }
+  ],
+  "details": {
+    "council_district": 10,
+    "plan_area": "Wilshire Planning Area",
+    "action": "public nuisance determination for vacant building abatement"
+  },
+  "flag": {
+    "reason": "Vacant fire-damaged house in Koreatown, a watched neighborhood."
+  }
 }

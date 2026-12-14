@@ -8,5 +8,30 @@
   "urls": [
     "https://planning.lacity.gov/pdiscaseinfo/caseNumber/DIR-2026-6467-SPPC-TOIA-WDI-HCA",
     "https://planning.lacity.gov/pdiscaseinfo/caseNumber/ENV-2026-6468-EAF"
-  ]
+  ],
+  "summary": "A developer has filed for a residential project at 324 N Douglas St in Westlake with 66 apartment units over two levels of underground parking. The application has not been decided yet.",
+  "topics": [
+    "land_use",
+    "housing"
+  ],
+  "locations": [
+    {
+      "text": "324 N Douglas St, Los Angeles, CA",
+      "lat": 34.065368,
+      "lon": -118.257772,
+      "neighborhood": "Echo Park"
+    }
+  ],
+  "details": {
+    "case_numbers": [
+      "DIR-2026-6467-SPPC-TOIA-WDI-HCA",
+      "ENV-2026-6468-EAF"
+    ],
+    "council_district": 1,
+    "plan_area": "Westlake",
+    "action": "new project application"
+  },
+  "flag": {
+    "reason": "66 new apartments in Westlake, a watched neighborhood."
+  }
 }
