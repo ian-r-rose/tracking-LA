@@ -3489,6 +3489,12 @@
   "lon": -118.469533,
   "score": 100
  },
+ "5077 N LANKERSHIM BLVD 1-156": {
+  "address": "5077 N LANKERSHIM BLVD, 91601",
+  "lat": 34.162506,
+  "lon": -118.373264,
+  "score": 89.57
+ },
  "515 North Beacon Street": {
   "address": "515 N BEACON ST, 90731",
   "lat": 33.747511,
@@ -3902,6 +3908,12 @@
   "address": "6023 W RODGERTON DR, 90068",
   "lat": 34.125701,
   "lon": -118.318128,
+  "score": 100
+ },
+ "603 W PACIFIC COAST HWY": {
+  "address": "603 W PACIFIC COAST HWY, 90744",
+  "lat": 33.791046,
+  "lon": -118.286553,
   "score": 100
  },
  "603 West Pacific Coast Highway": {
