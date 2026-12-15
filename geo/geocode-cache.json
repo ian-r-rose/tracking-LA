@@ -3573,6 +3573,12 @@
   "lon": -118.448655,
   "score": 100
  },
+ "523 E ROSE AVE": {
+  "address": "523 E ROSE AVE, 90291",
+  "lat": 33.998528,
+  "lon": -118.473349,
+  "score": 100
+ },
  "523 East 66th Street": {
   "address": "523 E 66TH ST, 90003",
   "lat": 33.979798,
@@ -4426,6 +4432,12 @@
   "lat": 34.207547,
   "lon": -118.409793,
   "score": 99.06
+ },
+ "755 E MARCO PL": {
+  "address": "755 E MARCO PL, 90291",
+  "lat": 33.992205,
+  "lon": -118.459733,
+  "score": 100
  },
  "755 South Los Angeles Street": {
   "address": "755 S LOS ANGELES ST, 90014",

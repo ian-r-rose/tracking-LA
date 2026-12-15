@@ -24,5 +24,12 @@
     "bureau": "Bureau of Engineering",
     "action": "revised sole source task order",
     "amount": "$1,330,000"
+  },
+  "outcome": {
+    "status": "approved",
+    "text": "REPORT ADOPTED, SUBJECT TO CONDITIONS, FORTHWITH",
+    "source": "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=25792",
+    "vote": "4-0",
+    "recorded": "2026-12-15"
   }
 }

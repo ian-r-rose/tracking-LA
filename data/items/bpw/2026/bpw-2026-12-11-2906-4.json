@@ -23,5 +23,12 @@
     "bureau": "Bureau of Sanitation",
     "action": "authority for expenditure",
     "amount": "$550,000"
+  },
+  "outcome": {
+    "status": "approved",
+    "text": "APPROVED, FORTHWITH",
+    "source": "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=25792",
+    "vote": "4-0",
+    "recorded": "2026-12-15"
   }
 }
