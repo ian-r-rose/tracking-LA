@@ -1477,6 +1477,12 @@
   "lon": -118.369095,
   "score": 100
  },
+ "16741 W VENTURA BLVD": {
+  "address": "16741 W VENTURA BLVD, 91436",
+  "lat": 34.158543,
+  "lon": -118.497722,
+  "score": 100
+ },
  "1700 W SUNSET BLVD": {
   "address": "1700 W SUNSET BLVD, 90026",
   "lat": 34.077196,
@@ -2749,6 +2755,12 @@
   "lat": 34.026462,
   "lon": -118.372155,
   "score": 97.59
+ },
+ "3423 S SAN PEDRO ST": {
+  "address": "3423 S SAN PEDRO ST, 90011",
+  "lat": 34.015182,
+  "lon": -118.265459,
+  "score": 100
  },
  "3424 W WILSHIRE BLVD": {
   "address": "3424 W WILSHIRE BLVD, 90010",
