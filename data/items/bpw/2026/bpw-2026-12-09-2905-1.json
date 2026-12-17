@@ -20,5 +20,12 @@
     ],
     "action": "invitation for bids authorization",
     "amount": "$43,000,000"
+  },
+  "outcome": {
+    "status": "approved",
+    "text": "ADOPTED, FORTHWITH",
+    "source": "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=25750",
+    "vote": "5-0",
+    "recorded": "2026-12-17"
   }
 }

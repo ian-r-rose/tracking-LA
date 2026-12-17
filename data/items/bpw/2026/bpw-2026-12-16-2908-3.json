@@ -16,5 +16,12 @@
   "locations": [],
   "details": {
     "action": "schedule approval"
+  },
+  "outcome": {
+    "status": "approved",
+    "text": "REPORT ADOPTED, FORTHWITH",
+    "source": "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=25797",
+    "vote": "4-0",
+    "recorded": "2026-12-17"
   }
 }

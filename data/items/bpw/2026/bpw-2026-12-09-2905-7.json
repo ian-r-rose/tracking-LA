@@ -21,5 +21,12 @@
     "applicant": "USA Waste of California, Inc.",
     "action": "personal services contract authorization",
     "bureau": "Bureau of Street Services"
+  },
+  "outcome": {
+    "status": "approved",
+    "text": "APPROVED, FORTHWITH",
+    "source": "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=25750",
+    "vote": "5-0",
+    "recorded": "2026-12-17"
   }
 }

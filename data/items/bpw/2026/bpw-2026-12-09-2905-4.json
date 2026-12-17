@@ -29,5 +29,12 @@
     "action": "task order budget increase",
     "amount": "$2,870,000",
     "bureau": "Bureau of Engineering"
+  },
+  "outcome": {
+    "status": "approved",
+    "text": "REPORT ADOPTED, SUBJECT TO CONDITIONS, FORTHWITH",
+    "source": "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=25750",
+    "vote": "5-0",
+    "recorded": "2026-12-17"
   }
 }

@@ -19,5 +19,12 @@
     "action": "request for authority",
     "amount": "$947,070",
     "bureau": "Bureau of Street Services"
+  },
+  "outcome": {
+    "status": "approved",
+    "text": "REPORT ADOPTED, SUBJECT TO CONDITIONS, FORTHWITH",
+    "source": "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=25797",
+    "vote": "4-0",
+    "recorded": "2026-12-17"
   }
 }

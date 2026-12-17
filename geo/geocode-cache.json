@@ -145,6 +145,12 @@
   "lon": -118.404094,
   "score": 99.06
  },
+ "10421 W NORTHVALE ROAD": {
+  "address": "10421 W NORTHVALE ROAD, 90064",
+  "lat": 34.033027,
+  "lon": -118.415076,
+  "score": 100
+ },
  "10440 W QUITO LANE": {
   "address": "10440 W QUITO LANE, 90077",
   "lat": 34.106075,
@@ -1013,6 +1019,12 @@
   "lat": 34.221732,
   "lon": -118.430158,
   "score": 99.06
+ },
+ "13691 N GAVINA AVE": {
+  "address": "13691 N GAVINA AVE, 91342",
+  "lat": 34.321512,
+  "lon": -118.404786,
+  "score": 100
  },
  "13750 N FENTON AVE": {
   "address": "13750 N FENTON AVE, 91342",
@@ -3230,6 +3242,12 @@
   "lon": -118.306972,
   "score": 100
  },
+ "4276 N VAN NUYS BLVD": {
+  "address": "4276 N VAN NUYS BLVD, 91403",
+  "lat": 34.148713,
+  "lon": -118.449176,
+  "score": 100
+ },
  "431 East 89th Street": {
   "address": "431 E 89TH ST, 90003",
   "lat": 33.955656,
@@ -3715,6 +3733,12 @@
   "address": "5545 W PICO BLVD, 90019",
   "lat": 34.049418,
   "lon": -118.358696,
+  "score": 100
+ },
+ "5553 W HOLLYWOOD BLVD": {
+  "address": "5553 W HOLLYWOOD BLVD, 90028",
+  "lat": 34.101797,
+  "lon": -118.310815,
   "score": 100
  },
  "5566 West 2nd Street": {
@@ -4745,6 +4769,12 @@
   "lat": 34.223493,
   "lon": -118.429597,
   "score": 99.06
+ },
+ "845 N ALFRED ST": {
+  "address": "845 N ALFRED ST, 90069",
+  "lat": 34.086092,
+  "lon": -118.375345,
+  "score": 100
  },
  "846 E SUPERBA AVE": {
   "address": "846 E SUPERBA AVE, 90291",

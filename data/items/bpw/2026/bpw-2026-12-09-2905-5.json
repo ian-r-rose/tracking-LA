@@ -37,5 +37,12 @@
   },
   "flag": {
     "reason": "Tree removal along a transit project in Eagle Rock, a watched neighborhood."
+  },
+  "outcome": {
+    "status": "approved",
+    "text": "REPORT ADOPTED, SUBJECT TO CONDITIONS, FORTHWITH",
+    "source": "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=25750",
+    "vote": "3-2",
+    "recorded": "2026-12-17"
   }
 }

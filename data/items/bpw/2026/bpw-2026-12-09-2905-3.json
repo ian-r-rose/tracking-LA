@@ -20,5 +20,12 @@
     ],
     "action": "bid opening",
     "amount": "$3,156,769"
+  },
+  "outcome": {
+    "status": "filed",
+    "text": "BIDS RECEIVED, OPENED AND DECLARED, FORTHWITH",
+    "source": "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=25750",
+    "vote": "5-0",
+    "recorded": "2026-12-17"
   }
 }
