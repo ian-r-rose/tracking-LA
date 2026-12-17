@@ -2714,6 +2714,12 @@
   "lon": -118.257772,
   "score": 100
  },
+ "3248 Riverside Drive": {
+  "address": "3248 W RIVERSIDE DR, 90027",
+  "lat": 34.114069,
+  "lon": -118.269415,
+  "score": 99.06
+ },
  "3251 W 6th St": {
   "address": "3251 W 6TH ST, 90020",
   "lat": 34.063674,
@@ -3736,6 +3742,12 @@
   "score": 100
  },
  "5553 W HOLLYWOOD BLVD": {
+  "address": "5553 W HOLLYWOOD BLVD, 90028",
+  "lat": 34.101797,
+  "lon": -118.310815,
+  "score": 100
+ },
+ "5553 W Hollywood Blvd": {
   "address": "5553 W HOLLYWOOD BLVD, 90028",
   "lat": 34.101797,
   "lon": -118.310815,
@@ -5305,6 +5317,7 @@
  },
  "Dockweiler Beach Sand Dunes along Vista del Mar": null,
  "Donald Bruce Kaufman Brentwood Branch Library": null,
+ "Donald C. Tillman Water Reclamation Plant": null,
  "Doran Street": null,
  "Dorothy J. & Benjamin B. Smith Park": null,
  "Downey Rec Center": null,

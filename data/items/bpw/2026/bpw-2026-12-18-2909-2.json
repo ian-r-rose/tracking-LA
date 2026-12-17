@@ -8,5 +8,17 @@
   "urls": [
     "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=25776",
     "https://dpwlacity.primegov.com/api/compilemeetingattachmenthistory/historyattachment/?historyId=bcfdc8de-4466-4a16-8597-ad6954c67f1f"
-  ]
+  ],
+  "summary": "The Board of Public Works is asked to authorize the Bureau of Sanitation to award Task Order Solicitation S-071 to EnfoTech & Consulting for maintenance, technical support and training on its pretreatment and watershed protection information systems. The total budget is $3,444,840, including a $574,140 contingency.",
+  "topics": [
+    "budget",
+    "other"
+  ],
+  "locations": [],
+  "details": {
+    "bureau": "Bureau of Sanitation",
+    "applicant": "EnfoTech & Consulting Inc.",
+    "action": "Award task order S-071 and approve budget",
+    "amount": "$3,444,840 (including $574,140 contingency)"
+  }
 }

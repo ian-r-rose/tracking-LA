@@ -8,5 +8,25 @@
   "urls": [
     "https://recreation.parks.lacity.gov/sites/default/files/pdf/commissioner/2026/dec17/rap-meeting-agenda-12-17-2026-2.pdf",
     "https://recreation.parks.lacity.gov/sites/default/files/pdf/commissioner/2026/dec17/20261215-cao-performance-metrics-and-operations-update-bridge-home-shelter-3248-riverside-drive.pdf"
-  ]
+  ],
+  "summary": "The Recreation and Parks Board will consider a City Administrative Officer update on the Bridge Home shelter at 3248 Riverside Drive in Council District 4, a 100-bed site on Recreation and Parks land. The update covers client intake, exits, housing placements and occupancy through December 10, 2026, plus cleanliness, security, trash pickup and the Ambassador Program.",
+  "topics": [
+    "other"
+  ],
+  "locations": [
+    {
+      "text": "3248 Riverside Drive, Los Angeles, CA",
+      "lat": 34.114069,
+      "lon": -118.269415,
+      "neighborhood": "Los Feliz"
+    }
+  ],
+  "details": {
+    "council_district": 4,
+    "bureau": "Office of the City Administrative Officer",
+    "action": "Consider performance metrics and operations update for Bridge Home shelter"
+  },
+  "flag": {
+    "reason": "Shelter on Recreation and Parks land in Los Feliz, a watched neighborhood."
+  }
 }

@@ -8,5 +8,23 @@
   "urls": [
     "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=25776",
     "https://dpwlacity.primegov.com/api/compilemeetingattachmenthistory/historyattachment/?historyId=bb73ce58-c550-4bfe-b1b4-a29419a50b28"
-  ]
+  ],
+  "summary": "The Board is asked to award Axiom Group, the lowest responsive, responsible bidder, an $11.45 million contract to build the Pico Boulevard Safety and Mobility Project. Before that, it would find Transmittal No. 2 unmerited.",
+  "topics": [
+    "transportation"
+  ],
+  "locations": [
+    {
+      "text": "Pico Blvd, Los Angeles, CA"
+    }
+  ],
+  "details": {
+    "bureau": "BOE + BCA",
+    "applicant": "Axiom Group",
+    "action": "Award contract for Pico Boulevard Safety and Mobility Project",
+    "amount": "$11,453,385.25"
+  },
+  "flag": {
+    "reason": "Street safety and mobility construction contract on Pico Blvd."
+  }
 }

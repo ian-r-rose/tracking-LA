@@ -8,5 +8,14 @@
   "urls": [
     "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=25776",
     "https://dpwlacity.primegov.com/api/compilemeetingattachmenthistory/historyattachment/?historyId=bcf7fe19-06a1-447d-9169-658629cfe58e"
-  ]
+  ],
+  "summary": "The Mayor has authorized the Board of Public Works to sign, for the Bureau of Sanitation, a five-year agreement with 28 other agencies to share costs of watershed monitoring and management. The agreement covers the Dominguez Channel, Upper Los Angeles River, Ballona Creek and Santa Monica Bay watersheds, retroactive to July 1, 2026 through June 30, 2031.",
+  "topics": [
+    "environment"
+  ],
+  "locations": [],
+  "details": {
+    "bureau": "Bureau of Sanitation",
+    "action": "Execute five-year watershed cost-sharing agreement"
+  }
 }

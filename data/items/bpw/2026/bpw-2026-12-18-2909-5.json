@@ -8,5 +8,14 @@
   "urls": [
     "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=25776",
     "https://dpwlacity.primegov.com/api/compilemeetingattachmenthistory/historyattachment/?historyId=24bea7c5-35c1-4267-8215-eeb22255190d"
-  ]
+  ],
+  "summary": "A Bureau of Sanitation report on sustainability is on the Board of Public Works agenda. The item text gives no further detail on what the report covers or whether any action is sought.",
+  "topics": [
+    "environment"
+  ],
+  "locations": [],
+  "details": {
+    "bureau": "Bureau of Sanitation",
+    "action": "Report on sustainability"
+  }
 }

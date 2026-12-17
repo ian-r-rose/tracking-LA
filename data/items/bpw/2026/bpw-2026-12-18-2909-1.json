@@ -8,5 +8,20 @@
   "urls": [
     "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=25776",
     "https://dpwlacity.primegov.com/api/compilemeetingattachmenthistory/historyattachment/?historyId=696e84da-0618-469b-8cdb-95571e6ed1ff"
-  ]
+  ],
+  "summary": "The Board of Public Works is asked to approve a second amendment to the design-build contract for the advanced water purification facility at the Donald C. Tillman Water Reclamation Plant. The amendment would extend the contract term from February 8, 2028 to June 30, 2029.",
+  "topics": [
+    "environment"
+  ],
+  "locations": [
+    {
+      "text": "Donald C. Tillman Water Reclamation Plant, Los Angeles, CA"
+    }
+  ],
+  "details": {
+    "council_district": 6,
+    "bureau": "Bureau of Sanitation",
+    "applicant": "Progressive Design-Build with Jacobs Project Management Company",
+    "action": "Extend contract term to June 30, 2029"
+  }
 }

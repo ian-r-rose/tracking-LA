@@ -8,5 +8,29 @@
   "urls": [
     "https://planning.lacity.gov/pdiscaseinfo/caseNumber/DIR-2026-6601-SPPC",
     "https://planning.lacity.gov/pdiscaseinfo/caseNumber/ENV-2026-6602-EAF"
-  ]
+  ],
+  "summary": "The application asks to change the use of 5553 W Hollywood Blvd in Hollywood to a pilates studio and add a sign. It was filed December 16, 2026 and has not been decided yet.",
+  "topics": [
+    "land_use"
+  ],
+  "locations": [
+    {
+      "text": "5553 W Hollywood Blvd, Los Angeles, CA",
+      "lat": 34.101797,
+      "lon": -118.310815,
+      "neighborhood": "Hollywood"
+    }
+  ],
+  "details": {
+    "case_numbers": [
+      "DIR-2026-6601-SPPC",
+      "ENV-2026-6602-EAF"
+    ],
+    "council_district": 13,
+    "plan_area": "Hollywood",
+    "action": "Change of use to pilates studio with sign"
+  },
+  "flag": {
+    "reason": "Change of use filed in Hollywood, a watched neighborhood."
+  }
 }
