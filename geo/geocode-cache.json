@@ -1261,6 +1261,12 @@
   "lon": -118.19823,
   "score": 100
  },
+ "1501 N MARLAY DR": {
+  "address": "1501 N MARLAY DR, 90069",
+  "lat": 34.100067,
+  "lon": -118.370271,
+  "score": 100
+ },
  "1502 East Lomita Boulevard": {
   "address": "1502 E LOMITA BLVD, 90744",
   "lat": 33.799985,
@@ -1361,6 +1367,12 @@
   "address": "1600 E LOMITA BLVD, 90744",
   "lat": 33.800043,
   "lon": -118.244675,
+  "score": 100
+ },
+ "16006 W TEMECULA ST": {
+  "address": "16006 W TEMECULA ST, 90272",
+  "lat": 34.04517,
+  "lon": -118.535797,
   "score": 100
  },
  "1601 East 41st Street": {
@@ -1759,6 +1771,12 @@
   "lon": -118.328244,
   "score": 100
  },
+ "1853 N GARFIELD PL 1-6": {
+  "address": "1853 N GARFIELD PL, 90028",
+  "lat": 34.104503,
+  "lon": -118.310794,
+  "score": 92.94
+ },
  "18611 W EDDY ST": {
   "address": "18611 W EDDY ST, 91324",
   "lat": 34.230035,
@@ -2145,6 +2163,12 @@
   "address": "2254 S WELLESLEY AVE, 90064",
   "lat": 34.030259,
   "lon": -118.454006,
+  "score": 100
+ },
+ "22625 W ERWIN ST": {
+  "address": "22625 W ERWIN ST, 91367",
+  "lat": 34.182887,
+  "lon": -118.619574,
   "score": 100
  },
  "22822 W Ventura Blvd": {
@@ -3254,10 +3278,22 @@
   "lon": -118.449176,
   "score": 100
  },
+ "4302 N VAN NUYS BLVD": {
+  "address": "4302 N VAN NUYS BLVD, 91403",
+  "lat": 34.149177,
+  "lon": -118.449061,
+  "score": 100
+ },
  "431 East 89th Street": {
   "address": "431 E 89TH ST, 90003",
   "lat": 33.955656,
   "lon": -118.26706,
+  "score": 100
+ },
+ "431 S CROCKER ST": {
+  "address": "431 S CROCKER ST, 90013",
+  "lat": 34.044507,
+  "lon": -118.241953,
   "score": 100
  },
  "4322 South Honduras Street": {
