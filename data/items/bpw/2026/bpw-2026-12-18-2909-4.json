@@ -17,5 +17,12 @@
   "details": {
     "bureau": "Bureau of Sanitation",
     "action": "Execute five-year watershed cost-sharing agreement"
+  },
+  "outcome": {
+    "status": "approved",
+    "text": "APPROVED, FORTHWITH",
+    "source": "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=25844",
+    "vote": "4-0",
+    "recorded": "2026-12-19"
   }
 }

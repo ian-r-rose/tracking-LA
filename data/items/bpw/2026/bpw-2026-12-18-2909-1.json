@@ -23,5 +23,12 @@
     "bureau": "Bureau of Sanitation",
     "applicant": "Progressive Design-Build with Jacobs Project Management Company",
     "action": "Extend contract term to June 30, 2029"
+  },
+  "outcome": {
+    "status": "approved",
+    "text": "REPORT ADOPTED - SUBJECT TO CONDITIONS, REFERRED TO MAYOR AND CITY COUNCIL, FORTHWITH",
+    "source": "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=25844",
+    "vote": "4-0",
+    "recorded": "2026-12-19"
   }
 }

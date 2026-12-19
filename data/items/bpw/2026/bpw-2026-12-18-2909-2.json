@@ -20,5 +20,11 @@
     "applicant": "EnfoTech & Consulting Inc.",
     "action": "Award task order S-071 and approve budget",
     "amount": "$3,444,840 (including $574,140 contingency)"
+  },
+  "outcome": {
+    "status": "withdrawn",
+    "text": "WITHDRAWN",
+    "source": "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=25844",
+    "recorded": "2026-12-19"
   }
 }

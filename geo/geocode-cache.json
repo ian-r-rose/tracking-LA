@@ -2696,6 +2696,12 @@
   "lon": -118.217731,
   "score": 99.06
  },
+ "321 S 6TH AVE": {
+  "address": "321 S 6TH AVE, 90291",
+  "lat": 33.998458,
+  "lon": -118.471464,
+  "score": 100
+ },
  "3224 East 4th Street": {
   "address": "3224 E 4TH ST, 90063",
   "lat": 34.035105,
@@ -3200,6 +3206,7 @@
   "lon": -118.194731,
   "score": 92.78
  },
+ "415 N HOOVER ST": null,
  "418 1/2 East 51st Street": {
   "address": "418 1/2 E 51ST ST, 90011",
   "lat": 33.996497,
