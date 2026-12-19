@@ -10,5 +10,11 @@
    "since": "2026-12-06",
    "first": "harbor: Server error '503 Service Unavailable' for url 'https://portoflosangeles.org/commission/agenda-archive-and-videos' For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503"
   }
+ },
+ "outcomes": {
+  "planning.lacity.gov": {
+   "since": "2026-12-19",
+   "first": "https://planning.lacity.gov/pdiscaseinfo/caseNumber/AA-2025-121-VPM-SL-HCA-1A: Server error '500 Internal Server Error' for url 'https://planning.lacity.gov/pdiscaseinfo/caseNumber/AA-2025-121-VPM-SL-HCA-1A' For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500"
+  }
  }
 }
