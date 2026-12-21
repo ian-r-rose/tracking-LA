@@ -8,5 +8,16 @@
   "urls": [
     "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=25813",
     "https://dpwlacity.primegov.com/api/compilemeetingattachmenthistory/historyattachment/?historyId=5014b7d1-d04a-4592-aa4c-bab8b745855f"
-  ]
+  ],
+  "summary": "The Board of Public Works is naming its vice president, Jenny Chavez, as a hearing officer for appeals of residential sewer service charge adjustments, effective December 18, 2026.",
+  "topics": [
+    "other"
+  ],
+  "locations": [],
+  "details": {
+    "case_numbers": [
+      "BPW-2026-0683"
+    ],
+    "action": "appointment of hearing officer"
+  }
 }

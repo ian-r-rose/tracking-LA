@@ -8,5 +8,36 @@
   "urls": [
     "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=25813",
     "https://dpwlacity.primegov.com/api/compilemeetingattachmenthistory/historyattachment/?historyId=0e76a642-5d2f-46c6-8f62-5b67da616cda"
-  ]
+  ],
+  "summary": "The Board would award J.R. Pipeline Co., Inc. an $11,911,190 contract to rehabilitate sewers in the Central Business District, from 12th and Flower to Pico and Santee.",
+  "topics": [
+    "other"
+  ],
+  "locations": [
+    {
+      "text": "12th St & Flower St, Los Angeles, CA",
+      "lat": 34.041528,
+      "lon": -118.265454,
+      "neighborhood": "Downtown"
+    },
+    {
+      "text": "Pico Blvd & Santee St, Los Angeles, CA",
+      "lat": 34.035147,
+      "lon": -118.258277,
+      "neighborhood": "Downtown"
+    }
+  ],
+  "details": {
+    "case_numbers": [
+      "BPW-2026-0676"
+    ],
+    "council_district": 14,
+    "applicant": "J.R. Pipeline Co., Inc.",
+    "action": "contract award",
+    "amount": "$11,911,190",
+    "bureau": "Bureau of Engineering"
+  },
+  "flag": {
+    "reason": "Sewer work through the Downtown Central Business District, a watched neighborhood."
+  }
 }

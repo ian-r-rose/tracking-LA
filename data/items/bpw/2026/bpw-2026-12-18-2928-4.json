@@ -8,5 +8,24 @@
   "urls": [
     "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=25813",
     "https://dpwlacity.primegov.com/api/compilemeetingattachmenthistory/historyattachment/?historyId=0c8b8096-4c97-4c49-b8a4-14ce21fe9229"
-  ]
+  ],
+  "summary": "The City Engineer would assign a task order to Frederick Fisher & Partners, Architects, for design and construction administration of the Pacific Palisades Library replacement, with a budget of $2,202,290 including contingency.",
+  "topics": [
+    "other"
+  ],
+  "locations": [
+    {
+      "text": "Pacific Palisades Library"
+    }
+  ],
+  "details": {
+    "case_numbers": [
+      "BPW-2026-0675"
+    ],
+    "council_district": 11,
+    "applicant": "Frederick Fisher & Partners, Architects",
+    "action": "task order award",
+    "amount": "$2,202,290",
+    "bureau": "Bureau of Engineering"
+  }
 }

@@ -8,5 +8,17 @@
   "urls": [
     "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=25813",
     "https://dpwlacity.primegov.com/api/compilemeetingattachmenthistory/historyattachment/?historyId=0194a1c3-18fb-4373-b08e-2073d593de2c"
-  ]
+  ],
+  "summary": "The Board would rescind a July approval that used the wrong transmittal and instead extend 21 on-call environmental consulting contracts held by 15 firms from five years to eight years.",
+  "topics": [
+    "environment"
+  ],
+  "locations": [],
+  "details": {
+    "case_numbers": [
+      "BPW-2026-0680"
+    ],
+    "action": "contract amendment (term extension)",
+    "bureau": "Bureau of Engineering"
+  }
 }

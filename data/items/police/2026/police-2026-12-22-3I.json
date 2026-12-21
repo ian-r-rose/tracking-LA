@@ -7,5 +7,22 @@
   "text": "[3. CONSENT AGENDA ITEMS]\nDEPARTMENT’S REPORT dated December 7, 2026, relative to a donation valued at $2,300.19 for\n  Central Area roll call room televisions, as set forth.  [BPC #26-400]\n\n  Recommendation(s) for Board action:\n\n  APPROVE the Department’s Report.",
   "urls": [
     "https://ens.lacity.org/lapd/agendas/lapdagendas261202117_12222026.pdf"
-  ]
+  ],
+  "summary": "Approve a report on a $2,300.19 donation of televisions for the Central Area roll call room.",
+  "topics": [
+    "budget",
+    "public_safety"
+  ],
+  "locations": [
+    {
+      "text": "Central Area"
+    }
+  ],
+  "details": {
+    "case_numbers": [
+      "BPC #26-400"
+    ],
+    "amount": "$2,300.19",
+    "action": "donation report"
+  }
 }

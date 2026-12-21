@@ -8,5 +8,30 @@
   "urls": [
     "https://planning.lacity.gov/pdiscaseinfo/caseNumber/DIR-2026-6629-SPPC-HCA",
     "https://planning.lacity.gov/pdiscaseinfo/caseNumber/ENV-2026-6630-EAF"
-  ]
+  ],
+  "summary": "A new application would build nine units at 1853 N Garfield Pl in Hollywood: three duplex buildings, a single-family house with an attached ADU, and a detached ADU, with one parking space.",
+  "topics": [
+    "housing",
+    "land_use"
+  ],
+  "locations": [
+    {
+      "text": "1853 N Garfield Pl, Los Angeles, CA",
+      "lat": 34.104503,
+      "lon": -118.310794,
+      "neighborhood": "Hollywood"
+    }
+  ],
+  "details": {
+    "case_numbers": [
+      "DIR-2026-6629-SPPC-HCA",
+      "ENV-2026-6630-EAF"
+    ],
+    "council_district": 13,
+    "plan_area": "Hollywood",
+    "action": "new application"
+  },
+  "flag": {
+    "reason": "Nine new homes in Hollywood, one of the watched neighborhoods."
+  }
 }

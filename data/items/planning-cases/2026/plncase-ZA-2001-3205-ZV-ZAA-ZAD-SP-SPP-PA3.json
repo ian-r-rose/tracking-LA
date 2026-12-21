@@ -8,5 +8,29 @@
   "urls": [
     "https://planning.lacity.gov/pdiscaseinfo/caseNumber/ZA-2001-3205-ZV-ZAA-ZAD-SP-SPP-PA3",
     "https://planning.lacity.gov/pdiscaseinfo/caseNumber/ENV-2026-6650-EAF"
-  ]
+  ],
+  "summary": "A new filing for 415 N Hoover St in Wilshire lists several zoning approvals and comes with an environmental review, but the filing does not describe the project.",
+  "topics": [
+    "land_use"
+  ],
+  "locations": [
+    {
+      "text": "415 N Hoover St, Los Angeles, CA",
+      "lat": 34.078279,
+      "lon": -118.284484,
+      "neighborhood": "East Hollywood"
+    }
+  ],
+  "details": {
+    "case_numbers": [
+      "ZA-2001-3205-ZV-ZAA-ZAD-SP-SPP-PA3",
+      "ENV-2026-6650-EAF"
+    ],
+    "council_district": 13,
+    "plan_area": "Wilshire",
+    "action": "new application"
+  },
+  "flag": {
+    "reason": "At 415 N Hoover St, which falls in East Hollywood, a watched neighborhood."
+  }
 }

@@ -25,7 +25,7 @@
     "action": "ticket price increase"
   },
   "flag": {
-    "reason": "Griffith Park concession pricing."
+    "reason": "Ticket prices for the Griffith Park train ride, in a watched neighborhood."
   },
   "outcome": {
     "status": "approved",

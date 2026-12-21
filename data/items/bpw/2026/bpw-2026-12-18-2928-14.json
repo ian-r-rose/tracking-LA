@@ -8,5 +8,19 @@
   "urls": [
     "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=25813",
     "https://dpwlacity.primegov.com/api/compilemeetingattachmenthistory/historyattachment/?historyId=5ad1327e-e838-4c69-8c42-fcc233060cc1"
-  ]
+  ],
+  "summary": "The Board would approve Amendment No. 5 to the second memorandum of understanding with Discovery Cube Los Angeles, which helps the Bureau of Sanitation develop, promote and run environmental events and programs.",
+  "topics": [
+    "environment"
+  ],
+  "locations": [],
+  "details": {
+    "case_numbers": [
+      "BPW-2026-0687"
+    ],
+    "council_district": 7,
+    "action": "contract amendment",
+    "applicant": "Discovery Cube Los Angeles",
+    "bureau": "Bureau of Sanitation"
+  }
 }

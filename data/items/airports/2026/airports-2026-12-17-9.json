@@ -8,5 +8,19 @@
   "urls": [
     "https://lawa.granicus.com/AgendaViewer.php?view_id=4&clip_id=1327",
     "https://lawa.granicus.com/MetaViewer.php?view_id=4&clip_id=1327&meta_id=81909"
-  ]
+  ],
+  "summary": "LAWA is adding $7.9 million to its Hensel Phelps contract for the Terminal 4 baggage handling system at Los Angeles International Airport, raising the total to $216.8 million and extending the term by a year. The item also moves funds from other airport projects to cover the work.",
+  "topics": [
+    "budget"
+  ],
+  "locations": [
+    {
+      "text": "Terminal 4, Los Angeles International Airport"
+    }
+  ],
+  "details": {
+    "applicant": "Hensel Phelps Construction Co.",
+    "action": "fourth amendment to contract",
+    "amount": "$7,918,500"
+  }
 }

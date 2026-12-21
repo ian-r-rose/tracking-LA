@@ -868,6 +868,12 @@
   "lon": -118.415967,
   "score": 100
  },
+ "12th St & Flower St": {
+  "address": "W 12TH ST & S FLOWER ST, 90015",
+  "lat": 34.041528,
+  "lon": -118.265454,
+  "score": 98.18
+ },
  "130 S OLIVE ST": {
   "address": "130 S OLIVE ST, 90012",
   "lat": 34.054595,
@@ -1262,6 +1268,12 @@
   "score": 100
  },
  "1501 N MARLAY DR": {
+  "address": "1501 N MARLAY DR, 90069",
+  "lat": 34.100067,
+  "lon": -118.370271,
+  "score": 100
+ },
+ "1501 N Marlay Dr": {
   "address": "1501 N MARLAY DR, 90069",
   "lat": 34.100067,
   "lon": -118.370271,
@@ -1776,6 +1788,12 @@
   "lat": 34.104503,
   "lon": -118.310794,
   "score": 92.94
+ },
+ "1853 N Garfield Pl": {
+  "address": "1853 N GARFIELD PL, 90028",
+  "lat": 34.104503,
+  "lon": -118.310794,
+  "score": 100
  },
  "18611 W EDDY ST": {
   "address": "18611 W EDDY ST, 91324",
@@ -3207,6 +3225,12 @@
   "score": 92.78
  },
  "415 N HOOVER ST": null,
+ "415 N Hoover St": {
+  "address": "415 N HOOVER ST, 90004",
+  "lat": 34.078279,
+  "lon": -118.284484,
+  "score": 100
+ },
  "418 1/2 East 51st Street": {
   "address": "418 1/2 E 51ST ST, 90011",
   "lat": 33.996497,
@@ -3298,6 +3322,12 @@
   "score": 100
  },
  "431 S CROCKER ST": {
+  "address": "431 S CROCKER ST, 90013",
+  "lat": 34.044507,
+  "lon": -118.241953,
+  "score": 100
+ },
+ "431 S Crocker St": {
   "address": "431 S CROCKER ST, 90013",
   "lat": 34.044507,
   "lon": -118.241953,
@@ -5205,6 +5235,7 @@
  "Badger Avenue Bridge, Port of Los Angeles": null,
  "Balboa Sports Complex": null,
  "Balboa Sports Complex, Sepulveda Basin Recreation Area": null,
+ "Ballona Creek": null,
  "Ballona Wetlands": null,
  "Bartlett Hill Manor": null,
  "Berth 260/261, Fish Harbor, Terminal Island": null,
@@ -5298,6 +5329,8 @@
   "lon": -118.46439,
   "score": 98.18
  },
+ "Central Area": null,
+ "Century Boulevard, Los Angeles International Airport": null,
  "Cesar E. Chavez Avenue & Fickett Street": {
   "address": "E CESAR E CHAVEZ AVE & N FICKETT ST, 90033",
   "lat": 34.045938,
@@ -5715,6 +5748,7 @@
  "Pacific Blvd & I-110": null,
  "Pacific Community Police Station": null,
  "Pacific Palisades": null,
+ "Pacific Palisades Library": null,
  "Pacoima Lifestyle Center": null,
  "Pacoima Metrolink Station and Mobility Hub": null,
  "Palisades Recreation Park": null,
@@ -5729,6 +5763,12 @@
   "score": 98.14
  },
  "Pico Blvd": null,
+ "Pico Blvd & Santee St": {
+  "address": "E PICO BLVD & S SANTEE ST, 90015",
+  "lat": 34.035147,
+  "lon": -118.258277,
+  "score": 98.18
+ },
  "Pico Rivera Regional Rail Station": null,
  "Pico/Genessee Community Pocket Park": null,
  "Pio Pico Library": null,
@@ -5782,6 +5822,7 @@
   "score": 95.91
  },
  "Sepulveda Boulevard Tunnel near Mulholland Drive": null,
+ "Sepulveda Channel": null,
  "Sepulveda House": null,
  "Sepulveda Orange Line Station": null,
  "Sherman Oaks Branch Library": null,
@@ -5867,6 +5908,7 @@
  "Taxco Theater": null,
  "Taylor Yard Paseo del Rio": null,
  "Terminal 4, Los Angeles International Airport": null,
+ "Terminal 5, Los Angeles International Airport": null,
  "Terminal 6, Los Angeles International Airport": null,
  "Terminal 7, Los Angeles International Airport": null,
  "Terra Bella Street & Woodman Avenue": {
@@ -5974,6 +6016,7 @@
   "lon": -118.341707,
   "score": 99.09
  },
+ "West Los Angeles Area": null,
  "West Los Angeles Community Police Station": null,
  "West Valley Community Police Station": null,
  "Westchester Park": null,

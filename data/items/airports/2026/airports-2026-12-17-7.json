@@ -9,5 +9,22 @@
     "https://lawa.granicus.com/AgendaViewer.php?view_id=4&clip_id=1327",
     "https://lawa.granicus.com/MetaViewer.php?view_id=4&clip_id=1327&meta_id=81905",
     "https://lawa.granicus.com/MetaViewer.php?view_id=4&clip_id=1327&meta_id=81937"
-  ]
+  ],
+  "summary": "LAWA is appropriating $60.8 million to build Stage 1 of the Century Boulevard Improvements Project at Los Angeles International Airport, ahead of the 2028 Olympics.",
+  "topics": [
+    "budget",
+    "transportation"
+  ],
+  "locations": [
+    {
+      "text": "Century Boulevard, Los Angeles International Airport"
+    }
+  ],
+  "details": {
+    "action": "appropriation of funds",
+    "amount": "$60,765,280"
+  },
+  "flag": {
+    "reason": "Street improvements at LAX ahead of the 2028 Olympics; transportation is central."
+  }
 }

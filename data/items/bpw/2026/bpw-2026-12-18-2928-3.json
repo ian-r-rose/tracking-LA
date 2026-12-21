@@ -8,5 +8,17 @@
   "urls": [
     "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=25813",
     "https://dpwlacity.primegov.com/api/compilemeetingattachmenthistory/historyattachment/?historyId=2b5b7c18-9e88-4683-a123-3503096e255c"
-  ]
+  ],
+  "summary": "The Board would push the bid deadline for three city projects to January 27, 2027, and direct the City Engineer to notify prospective bidders by addendum.",
+  "topics": [
+    "other"
+  ],
+  "locations": [],
+  "details": {
+    "case_numbers": [
+      "BPW-2026-0681"
+    ],
+    "action": "bid date extension",
+    "bureau": "Bureau of Engineering"
+  }
 }

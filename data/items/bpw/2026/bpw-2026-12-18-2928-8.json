@@ -8,5 +8,19 @@
   "urls": [
     "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=25813",
     "https://dpwlacity.primegov.com/api/compilemeetingattachmenthistory/historyattachment/?historyId=7f550d08-39a7-4a3d-ab20-d78bd1fabe2f"
-  ]
+  ],
+  "summary": "After finding Baltazar Construction non-responsive, the Board would award Axiom Group a $2,597,154.62 contract for sidewalk repairs under Sidewalk Repair Program Package No. 85.",
+  "topics": [
+    "transportation"
+  ],
+  "locations": [],
+  "details": {
+    "case_numbers": [
+      "BPW-2026-0679"
+    ],
+    "applicant": "Axiom Group",
+    "action": "contract award",
+    "amount": "$2,597,154.62",
+    "bureau": "Bureau of Engineering"
+  }
 }

@@ -8,5 +8,25 @@
   "urls": [
     "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=25813",
     "https://dpwlacity.primegov.com/api/compilemeetingattachmenthistory/historyattachment/?historyId=9f516853-e4bb-4448-980d-31e41b171255"
-  ]
+  ],
+  "summary": "The Board of Public Works is executing a contract with Onterris Air Quality Services for fence-line air quality monitoring at the Hyperion Water Reclamation Plant, for up to seven years and no more than $2.7 million.",
+  "topics": [
+    "environment",
+    "budget"
+  ],
+  "locations": [
+    {
+      "text": "Hyperion Water Reclamation Plant"
+    }
+  ],
+  "details": {
+    "case_numbers": [
+      "BPW-2026-0685"
+    ],
+    "council_district": 11,
+    "applicant": "Onterris Air Quality Services, LLC",
+    "bureau": "Bureau of Sanitation",
+    "action": "personal services contract",
+    "amount": "$2,700,000"
+  }
 }

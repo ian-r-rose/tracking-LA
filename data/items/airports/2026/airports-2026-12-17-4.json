@@ -8,5 +8,13 @@
   "urls": [
     "https://lawa.granicus.com/AgendaViewer.php?view_id=4&clip_id=1327",
     "https://lawa.granicus.com/MetaViewer.php?view_id=4&clip_id=1327&meta_id=81898"
-  ]
+  ],
+  "summary": "LAWA is adopting a 2026 update to its sustainability action plan, titled \"Charting the Course to Zero,\" to replace the 2019 plan.",
+  "topics": [
+    "environment"
+  ],
+  "locations": [],
+  "details": {
+    "action": "adoption of sustainability action plan update"
+  }
 }

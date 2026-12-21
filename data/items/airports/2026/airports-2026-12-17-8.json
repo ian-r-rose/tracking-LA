@@ -9,5 +9,20 @@
     "https://lawa.granicus.com/AgendaViewer.php?view_id=4&clip_id=1327",
     "https://lawa.granicus.com/MetaViewer.php?view_id=4&clip_id=1327&meta_id=81907",
     "https://lawa.granicus.com/MetaViewer.php?view_id=4&clip_id=1327&meta_id=81939"
-  ]
+  ],
+  "summary": "LAWA is extending its roadway improvements contract with Skanska-Flatiron through November 2031 and converting it to a lump-sum price, lowering the maximum payable from $1.471 billion to $1.453 billion. It also moves $18.4 million of the old price-cap funds into LAWA's contingency.",
+  "topics": [
+    "budget",
+    "transportation"
+  ],
+  "locations": [
+    {
+      "text": "Los Angeles International Airport"
+    }
+  ],
+  "details": {
+    "applicant": "Skanska-Flatiron, a Joint Venture",
+    "action": "restated and amended design-build contract",
+    "amount": "$1,452,803,941"
+  }
 }

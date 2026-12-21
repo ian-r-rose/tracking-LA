@@ -8,5 +8,19 @@
   "urls": [
     "https://lawa.granicus.com/AgendaViewer.php?view_id=4&clip_id=1327",
     "https://lawa.granicus.com/MetaViewer.php?view_id=4&clip_id=1327&meta_id=81911"
-  ]
+  ],
+  "summary": "LAWA is adding $8.1 million in contract authority to its contract with SITA to keep operating the shared common-use check-in platform at Los Angeles International Airport, raising the total cap to about $44.2 million.",
+  "topics": [
+    "budget"
+  ],
+  "locations": [
+    {
+      "text": "Los Angeles International Airport"
+    }
+  ],
+  "details": {
+    "applicant": "SITA Information Networking Computing USA Inc.",
+    "action": "third amendment to contract",
+    "amount": "$8,098,000"
+  }
 }

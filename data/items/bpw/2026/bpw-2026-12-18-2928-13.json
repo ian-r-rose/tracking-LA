@@ -8,5 +8,18 @@
   "urls": [
     "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=25813",
     "https://dpwlacity.primegov.com/api/compilemeetingattachmenthistory/historyattachment/?historyId=9090d38f-6260-4ae2-8af0-1657283b94fc"
-  ]
+  ],
+  "summary": "The Board of Public Works is executing a sole-source contract with Nord Engineering U.S.A. Inc. on behalf of the Bureau of Sanitation. The item does not state the work or the cost.",
+  "topics": [
+    "other"
+  ],
+  "locations": [],
+  "details": {
+    "case_numbers": [
+      "BPW-2026-0686"
+    ],
+    "applicant": "Nord Engineering U.S.A. Inc.",
+    "bureau": "Bureau of Sanitation",
+    "action": "sole source contract"
+  }
 }

@@ -8,5 +8,21 @@
   "urls": [
     "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=25813",
     "https://dpwlacity.primegov.com/api/compilemeetingattachmenthistory/historyattachment/?historyId=fae3bd76-2cbe-4473-a559-17e97519daaa"
-  ]
+  ],
+  "summary": "The Board would extend the Olympic Gateway Project agreement with the Los Angeles Neighborhood Initiative from 48 to 60 months and raise its budget authority from $3,630,933 to $8,489,965.",
+  "topics": [
+    "budget",
+    "other"
+  ],
+  "locations": [],
+  "details": {
+    "case_numbers": [
+      "BPW-2026-0677"
+    ],
+    "council_district": 10,
+    "applicant": "Los Angeles Neighborhood Initiative",
+    "action": "contract amendment (term and budget increase)",
+    "amount": "$8,489,965",
+    "bureau": "Bureau of Engineering"
+  }
 }

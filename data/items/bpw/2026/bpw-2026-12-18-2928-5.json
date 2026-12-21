@@ -8,5 +8,19 @@
   "urls": [
     "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=25813",
     "https://dpwlacity.primegov.com/api/compilemeetingattachmenthistory/historyattachment/?historyId=3bbc6e0f-f82f-4db1-b860-d38114f8155c"
-  ]
+  ],
+  "summary": "The Board would award Tiger Construction LLC, the lowest responsive bidder, a $2,879,000 contract for sidewalk repairs under Sidewalk Repair Program Package No. 86 (LA 28).",
+  "topics": [
+    "transportation"
+  ],
+  "locations": [],
+  "details": {
+    "case_numbers": [
+      "BPW-2026-0674"
+    ],
+    "applicant": "Tiger Construction LLC",
+    "action": "contract award",
+    "amount": "$2,879,000",
+    "bureau": "Bureau of Engineering"
+  }
 }

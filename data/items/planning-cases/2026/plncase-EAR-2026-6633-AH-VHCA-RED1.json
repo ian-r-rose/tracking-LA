@@ -7,5 +7,29 @@
   "text": "[New City Planning case filing (application, not yet decided)]\nCase numbers: EAR-2026-6633-AH-VHCA-RED1\nAddress: 431 S CROCKER ST\nFiled: 2026-12-17\nCouncil district: 14\nCommunity plan area: Downtown\nDescription: ED1 for a 7 story addition to existing warehouse, 3 story portion of existing warehouse to remain and converted into offices and shared residential supportive spaces w/211 efficiency dwelling units.",
   "urls": [
     "https://planning.lacity.gov/pdiscaseinfo/caseNumber/EAR-2026-6633-AH-VHCA-RED1"
-  ]
+  ],
+  "summary": "A new application for 431 S Crocker St in Downtown would add seven stories to the existing warehouse and convert its three-story portion into offices and shared residential-support space, with 211 efficiency dwelling units.",
+  "topics": [
+    "housing",
+    "land_use"
+  ],
+  "locations": [
+    {
+      "text": "431 S Crocker St, Los Angeles, CA",
+      "lat": 34.044507,
+      "lon": -118.241953,
+      "neighborhood": "Downtown"
+    }
+  ],
+  "details": {
+    "case_numbers": [
+      "EAR-2026-6633-AH-VHCA-RED1"
+    ],
+    "council_district": 14,
+    "plan_area": "Downtown",
+    "action": "new application (ED1)"
+  },
+  "flag": {
+    "reason": "211 new efficiency units in Downtown, a watched neighborhood."
+  }
 }

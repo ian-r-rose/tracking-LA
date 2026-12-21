@@ -9,5 +9,16 @@
     "https://lawa.granicus.com/AgendaViewer.php?view_id=4&clip_id=1327",
     "https://lawa.granicus.com/MetaViewer.php?view_id=4&clip_id=1327&meta_id=81901",
     "https://lawa.granicus.com/MetaViewer.php?view_id=4&clip_id=1327&meta_id=81932"
-  ]
+  ],
+  "summary": "LAWA is hiring ten environmental consulting firms on three-year task-order contracts, with two one-year extension options, for as-needed environmental, sustainability, energy and planning work. Combined funding is capped at $50 million.",
+  "topics": [
+    "environment",
+    "budget"
+  ],
+  "locations": [],
+  "details": {
+    "applicant": "CDM Smith Inc.; Geosyntec Consultants Inc.; Polytechnique Environmental Inc.; AECOM Technical Services Inc.; Kleinfelder Inc.; Arup US Inc.; ICF SH&E Inc.; Ricondo and Associates Inc.; HNTB Corporation; HDR Engineering Inc.",
+    "action": "multiple-award task order contracts",
+    "amount": "$50,000,000"
+  }
 }

@@ -8,5 +8,17 @@
   "urls": [
     "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=25813",
     "https://dpwlacity.primegov.com/api/compilemeetingattachmenthistory/historyattachment/?historyId=fb03b54b-dd21-4ec8-ab6d-4c67d5934cc3"
-  ]
+  ],
+  "summary": "The Mayor has authorized the Board of Public Works to sign a third amendment with Five Keys Schools and Programs to keep the Mobile Pit Stop, Mobile Showers and Skid Row Cleaning programs running.",
+  "topics": [
+    "other"
+  ],
+  "locations": [],
+  "details": {
+    "case_numbers": [
+      "BPW-2026-0684"
+    ],
+    "applicant": "Five Keys Schools and Programs",
+    "action": "third amendment"
+  }
 }

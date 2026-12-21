@@ -7,5 +7,26 @@
   "text": "[New City Planning case filing (application, not yet decided)]\nCase numbers: ENV-2026-6634-HES\nAddress: 1501 N MARLAY DR\nFiled: 2026-12-17\nCouncil district: 4\nCommunity plan area: Hollywood\nDescription: 3,592 SF New 2 Story Single-Family Residence with Sub-Basement, 1st floor W/Garage, 2nd floor, Roof Deck, Patio&Pool",
   "urls": [
     "https://planning.lacity.gov/pdiscaseinfo/caseNumber/ENV-2026-6634-HES"
-  ]
+  ],
+  "summary": "A new application proposes a 3,592-square-foot, two-story single-family house at 1501 N Marlay Dr in Hollywood, with a sub-basement, garage, roof deck, patio and pool.",
+  "topics": [
+    "housing",
+    "land_use"
+  ],
+  "locations": [
+    {
+      "text": "1501 N Marlay Dr, Los Angeles, CA",
+      "lat": 34.100067,
+      "lon": -118.370271,
+      "neighborhood": "Hollywood Hills West"
+    }
+  ],
+  "details": {
+    "case_numbers": [
+      "ENV-2026-6634-HES"
+    ],
+    "council_district": 4,
+    "plan_area": "Hollywood",
+    "action": "new application"
+  }
 }

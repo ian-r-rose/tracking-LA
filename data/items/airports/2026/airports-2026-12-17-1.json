@@ -8,5 +8,13 @@
   "urls": [
     "https://lawa.granicus.com/AgendaViewer.php?view_id=4&clip_id=1327",
     "https://lawa.granicus.com/MetaViewer.php?view_id=4&clip_id=1327&meta_id=81892"
-  ]
+  ],
+  "summary": "The Los Angeles World Airports board is approving a pool of eleven investment banking firms the airport can draw on for financing work. It is on the consent calendar.",
+  "topics": [
+    "other"
+  ],
+  "locations": [],
+  "details": {
+    "action": "appointment of investment banking pool"
+  }
 }

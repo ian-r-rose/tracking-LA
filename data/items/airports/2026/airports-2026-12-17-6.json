@@ -8,5 +8,21 @@
   "urls": [
     "https://lawa.granicus.com/AgendaViewer.php?view_id=4&clip_id=1327",
     "https://lawa.granicus.com/MetaViewer.php?view_id=4&clip_id=1327&meta_id=81903"
-  ]
+  ],
+  "summary": "LAWA is appropriating $800 million to fund the guaranteed maximum price and major building systems for the Terminal 5 renovation and reconstruction at Los Angeles International Airport, plus $88 million for related infrastructure work.",
+  "topics": [
+    "budget"
+  ],
+  "locations": [
+    {
+      "text": "Terminal 5, Los Angeles International Airport"
+    }
+  ],
+  "details": {
+    "action": "appropriation of funds",
+    "amount": "$800,000,000 and $88,000,000"
+  },
+  "flag": {
+    "reason": "A very large appropriation for the Terminal 5 rebuild at LAX."
+  }
 }

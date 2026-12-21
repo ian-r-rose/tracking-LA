@@ -8,5 +8,27 @@
   "urls": [
     "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=25813",
     "https://dpwlacity.primegov.com/api/compilemeetingattachmenthistory/historyattachment/?historyId=6f61d7b1-8a66-4394-bcbb-1a5da05dbea7"
-  ]
+  ],
+  "summary": "The Bureau of Sanitation and the Office of Accounting are requesting approval of a $57,727.36 payment to Southern California Edison to power equipment and ozonate water at two Ballona Creek facilities. The facilities treat dry-weather runoff to meet bacteria limits.",
+  "topics": [
+    "environment",
+    "budget"
+  ],
+  "locations": [
+    {
+      "text": "Ballona Creek"
+    },
+    {
+      "text": "Sepulveda Channel"
+    }
+  ],
+  "details": {
+    "case_numbers": [
+      "BPW-2026-0673"
+    ],
+    "council_district": 11,
+    "bureau": "Bureau of Sanitation",
+    "action": "authority for expenditure",
+    "amount": "$57,727.36"
+  }
 }

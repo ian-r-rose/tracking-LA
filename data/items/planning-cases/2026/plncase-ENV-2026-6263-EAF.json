@@ -7,5 +7,28 @@
   "text": "[New City Planning case filing (application, not yet decided)]\nCase numbers: ENV-2026-6263-EAF\nAddress: 4044 N EAGLE ROCK BLVD\nFiled: 2026-12-01\nCouncil district: 1\nCommunity plan area: Northeast Los Angeles\nDescription: A CUB o allow the sale and dispensing of a full line of alcoholic beverages, for off-site consumption in conjunction with a new Supermarket.",
   "urls": [
     "https://planning.lacity.gov/pdiscaseinfo/caseNumber/ENV-2026-6263-EAF"
-  ]
+  ],
+  "summary": "A new application requests a conditional use permit to sell a full line of alcohol for off-site consumption at a new supermarket at 4044 N Eagle Rock Blvd in Northeast Los Angeles.",
+  "topics": [
+    "land_use"
+  ],
+  "locations": [
+    {
+      "text": "4044 N Eagle Rock Blvd, Los Angeles, CA",
+      "lat": 34.120356,
+      "lon": -118.228011,
+      "neighborhood": "Glassell Park"
+    }
+  ],
+  "details": {
+    "case_numbers": [
+      "ENV-2026-6263-EAF"
+    ],
+    "council_district": 1,
+    "plan_area": "Northeast Los Angeles",
+    "action": "new application (CUB)"
+  },
+  "flag": {
+    "reason": "Full-line alcohol sales at a new supermarket in Glassell Park, a watched neighborhood."
+  }
 }
