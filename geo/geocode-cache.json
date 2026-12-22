@@ -1351,6 +1351,12 @@
   "lon": -118.470124,
   "score": 100
  },
+ "1550 S FAIRFAX AVE": {
+  "address": "1550 S FAIRFAX AVE, 90019",
+  "lat": 34.048589,
+  "lon": -118.367236,
+  "score": 100
+ },
  "1556 N CAHUENGA BLVD": {
   "address": "1556 N CAHUENGA BLVD, 90028",
   "lat": 34.099005,
@@ -1739,6 +1745,12 @@
   "address": "1818 S CLYDE AVE, 90019",
   "lat": 34.042653,
   "lon": -118.36345,
+  "score": 100
+ },
+ "1818 S MIDVALE AVE": {
+  "address": "1818 S MIDVALE AVE, 90025",
+  "lat": 34.048996,
+  "lon": -118.437455,
   "score": 100
  },
  "1821 South Soto Street": {
@@ -3356,6 +3368,12 @@
   "lat": 34.003377,
   "lon": -118.269559,
   "score": 100
+ },
+ "444 N HOOVER ST 1-30": {
+  "address": "444 N HOOVER ST, 90004",
+  "lat": 34.079237,
+  "lon": -118.28438,
+  "score": 88
  },
  "444 S San Vicente Blvd": {
   "address": "444 S SAN VICENTE BLVD, 90048",
