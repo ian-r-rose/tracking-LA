@@ -9,6 +9,10 @@
   "harbor": {
    "since": "2026-12-06",
    "first": "harbor: Server error '503 Service Unavailable' for url 'https://portoflosangeles.org/commission/agenda-archive-and-videos' For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503"
+  },
+  "permits.streets.lacity.gov": {
+   "since": "2026-12-23",
+   "first": "https://permits.streets.lacity.gov/treepostings/public/pending_postings.cfm#2026-12-23: The read operation timed out"
   }
  }
 }

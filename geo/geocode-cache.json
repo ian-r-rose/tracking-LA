@@ -351,6 +351,12 @@
  },
  "11100 W CHALON ROAD": null,
  "11100 W Chalon Road": null,
+ "1111 S FIGUEROA ST": {
+  "address": "1111 S FIGUEROA ST, 90015",
+  "lat": 34.043522,
+  "lon": -118.265449,
+  "score": 100
+ },
  "1112 N Chautauqua Blvd": {
   "address": "1112 N CHAUTAUQUA BLVD, 90272",
   "lat": 34.050064,
@@ -1231,6 +1237,12 @@
   "lon": -118.453248,
   "score": 99.06
  },
+ "14755 W VENTURA BLVD": {
+  "address": "14755 W VENTURA BLVD, 91403",
+  "lat": 34.151908,
+  "lon": -118.454253,
+  "score": 100
+ },
  "1481 North Blue Jay Way": {
   "address": "1481 N BLUE JAY WAY, 90069",
   "lat": 34.09904,
@@ -1929,6 +1941,12 @@
   "lon": -118.242465,
   "score": 99.06
  },
+ "200 S GRAND AVE": {
+  "address": "200 S GRAND AVE, 90012",
+  "lat": 34.054445,
+  "lon": -118.249821,
+  "score": 100
+ },
  "200 South Orange Drive": {
   "address": "200 S ORANGE DR, 90036",
   "lat": 34.071,
@@ -2235,6 +2253,12 @@
   "address": "2315 S OAKWOOD AVE, 90291",
   "lat": 33.991399,
   "lon": -118.456375,
+  "score": 100
+ },
+ "2320 N APOLLO DR": {
+  "address": "2320 N APOLLO DR, 90046",
+  "lat": 34.113099,
+  "lon": -118.364268,
   "score": 100
  },
  "23200 West Mulholland Drive": {
@@ -3206,6 +3230,12 @@
   "lon": -118.348442,
   "score": 100
  },
+ "4103 W OLYMPIC BLVD": {
+  "address": "4103 W OLYMPIC BLVD, 90019",
+  "lat": 34.054366,
+  "lon": -118.321921,
+  "score": 100
+ },
  "4105 South Muirfield Road": {
   "address": "4105 S MUIRFIELD ROAD, 90008",
   "lat": 34.01103,
@@ -3463,6 +3493,12 @@
   "address": "4645 N LEDGE AVE, 91602",
   "lat": 34.154846,
   "lon": -118.357192,
+  "score": 100
+ },
+ "4653 W BEVERLY BLVD": {
+  "address": "4653 W BEVERLY BLVD, 90004",
+  "lat": 34.076316,
+  "lon": -118.310666,
   "score": 100
  },
  "4751 N Via Colina": {
@@ -3946,6 +3982,12 @@
   "lon": -118.362136,
   "score": 99.06
  },
+ "5805 S CAMPUS CENTER DR": {
+  "address": "5805 S CAMPUS CENTER DR, 90094",
+  "lat": 33.979532,
+  "lon": -118.407859,
+  "score": 100
+ },
  "5834 North Saint Clair Avenue": {
   "address": "5834 N ST CLAIR AVE, 91607",
   "lat": 34.176414,
@@ -4139,6 +4181,12 @@
   "lon": -118.284403,
   "score": 100
  },
+ "612 N JUANITA AVE": {
+  "address": "612 N JUANITA AVE, 90004",
+  "lat": 34.082042,
+  "lon": -118.290467,
+  "score": 100
+ },
  "613 E ROSE AVE": {
   "address": "613 E ROSE AVE, 90291",
   "lat": 33.999388,
@@ -4161,6 +4209,12 @@
   "address": "6155 W RODGERTON DR, 90068",
   "lat": 34.125276,
   "lon": -118.320546,
+  "score": 100
+ },
+ "616 N JUANITA AVE": {
+  "address": "616 N JUANITA AVE, 90004",
+  "lat": 34.082112,
+  "lon": -118.290467,
   "score": 100
  },
  "620 South Lincoln Boulevard": {
@@ -4210,6 +4264,12 @@
   "address": "6304 S VISTA DEL MAR, 90293",
   "lat": 33.962604,
   "lon": -118.450793,
+  "score": 100
+ },
+ "6311 N HAZELTINE AVE": {
+  "address": "6311 N HAZELTINE AVE, 91401",
+  "lat": 34.185044,
+  "lon": -118.440048,
   "score": 100
  },
  "635 N LACHMAN LANE": {
