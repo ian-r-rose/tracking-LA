@@ -30,5 +30,11 @@
   },
   "flag": {
     "reason": "Home addition in Mount Washington, a watched neighborhood."
+  },
+  "outcome": {
+    "status": "withdrawn",
+    "text": "DIR action: WITHDRAWN (Dec 23, 2026)",
+    "source": "https://planning.lacity.gov/pdiscaseinfo/caseNumber/DIR-2026-5163-SPPC",
+    "recorded": "2026-12-24"
   }
 }

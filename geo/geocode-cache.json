@@ -2411,6 +2411,12 @@
   "lon": -118.446572,
   "score": 100
  },
+ "246 N PACIFIC AVE": {
+  "address": "246 N PACIFIC AVE, 90731",
+  "lat": 33.744634,
+  "lon": -118.287827,
+  "score": 100
+ },
  "2461 North Beverly Glen Boulevard": {
   "address": "2461 N BEVERLY GLEN BLVD, 90077",
   "lat": 34.113733,
@@ -4625,6 +4631,12 @@
   "lat": 34.071944,
   "lon": -118.259945,
   "score": 99.06
+ },
+ "752 N RADCLIFFE AVE": {
+  "address": "752 N RADCLIFFE AVE, 90272",
+  "lat": 34.044511,
+  "lon": -118.53019,
+  "score": 100
  },
  "7528 Bellaire Avenue": {
   "address": "7528 N BELLAIRE AVE, 91605",
