@@ -8,5 +8,29 @@
   "urls": [
     "https://planning.lacity.gov/pdiscaseinfo/caseNumber/ZA-2026-6714-CUB",
     "https://planning.lacity.gov/pdiscaseinfo/caseNumber/ENV-2026-6715-EAF"
-  ]
+  ],
+  "summary": "An application for a conditional use permit to serve beer and wine for on-site drinking at a restaurant at 4653 W Beverly Blvd. The application has been filed and is not yet decided.",
+  "topics": [
+    "land_use"
+  ],
+  "locations": [
+    {
+      "text": "4653 W Beverly Blvd, Los Angeles, CA",
+      "lat": 34.076316,
+      "lon": -118.310666,
+      "neighborhood": "Larchmont"
+    }
+  ],
+  "details": {
+    "case_numbers": [
+      "ZA-2026-6714-CUB",
+      "ENV-2026-6715-EAF"
+    ],
+    "council_district": 13,
+    "plan_area": "Wilshire",
+    "action": "Conditional use permit for beer and wine sales for on-site consumption with a restaurant"
+  },
+  "flag": {
+    "reason": "Routine restaurant beer and wine permit in Larchmont, a watched neighborhood."
+  }
 }

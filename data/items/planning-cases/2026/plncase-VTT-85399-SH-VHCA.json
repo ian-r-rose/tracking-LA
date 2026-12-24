@@ -8,5 +8,30 @@
   "urls": [
     "https://planning.lacity.gov/pdiscaseinfo/caseNumber/VTT-85399-SH-VHCA",
     "https://planning.lacity.gov/pdiscaseinfo/caseNumber/DIR-2026-6719-SPPC-VHCA"
-  ]
+  ],
+  "summary": "An application to split the lot at 616 N Juanita Ave into nine lots, each with one dwelling, plus an attached ADU on one lot. The application has been filed and is not yet decided.",
+  "topics": [
+    "land_use",
+    "housing"
+  ],
+  "locations": [
+    {
+      "text": "616 N Juanita Ave, Los Angeles, CA",
+      "lat": 34.082112,
+      "lon": -118.290467,
+      "neighborhood": "East Hollywood"
+    }
+  ],
+  "details": {
+    "case_numbers": [
+      "VTT-85399-SH-VHCA",
+      "DIR-2026-6719-SPPC-VHCA"
+    ],
+    "council_district": 13,
+    "plan_area": "Wilshire",
+    "action": "Subdivide R3-1 lot into nine lots with one dwelling each, plus an attached ADU"
+  },
+  "flag": {
+    "reason": "Nine new homes on one lot in East Hollywood, a watched neighborhood, next door to a related filing."
+  }
 }

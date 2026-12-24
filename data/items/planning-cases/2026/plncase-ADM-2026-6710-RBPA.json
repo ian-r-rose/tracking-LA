@@ -7,5 +7,28 @@
   "text": "[New City Planning case filing (application, not yet decided)]\nCase numbers: ADM-2026-6710-RBPA\nAddress: 4103 W OLYMPIC BLVD\nFiled: 2026-12-22\nCouncil district: 5\nCommunity plan area: Wilshire\nDescription: ADMINISTRATIVE CLEARANCE UNDER THE RESTAURANT BEVERAGE PROGRAM (RBP) TO ALLOW THE SALE AND DISPENSING OF ALCOHOLIC BEVERAGES FOR ON-SITE CONSUMPTION IN CONJUNCTION WITH A RESTAURANT",
   "urls": [
     "https://planning.lacity.gov/pdiscaseinfo/caseNumber/ADM-2026-6710-RBPA"
-  ]
+  ],
+  "summary": "An application for administrative clearance under the Restaurant Beverage Program to serve alcohol for on-site drinking at a restaurant at 4103 W Olympic Blvd. The application has been filed and is not yet decided.",
+  "topics": [
+    "land_use"
+  ],
+  "locations": [
+    {
+      "text": "4103 W Olympic Blvd, Los Angeles, CA",
+      "lat": 34.054366,
+      "lon": -118.321921,
+      "neighborhood": "Koreatown"
+    }
+  ],
+  "details": {
+    "case_numbers": [
+      "ADM-2026-6710-RBPA"
+    ],
+    "council_district": 5,
+    "plan_area": "Wilshire",
+    "action": "Administrative clearance under the Restaurant Beverage Program for on-site alcohol sales"
+  },
+  "flag": {
+    "reason": "Routine restaurant alcohol clearance in Koreatown, a watched neighborhood."
+  }
 }

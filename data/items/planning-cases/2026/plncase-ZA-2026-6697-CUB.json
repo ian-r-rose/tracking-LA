@@ -8,5 +8,29 @@
   "urls": [
     "https://planning.lacity.gov/pdiscaseinfo/caseNumber/ZA-2026-6697-CUB",
     "https://planning.lacity.gov/pdiscaseinfo/caseNumber/ENV-2026-6698-EAF"
-  ]
+  ],
+  "summary": "An application for a conditional use permit to sell and serve a full line of alcohol for on-site drinking at 200 S Grand Ave, in connection with The Colburn School's performing arts venue. The application has been filed and is not yet decided.",
+  "topics": [
+    "land_use"
+  ],
+  "locations": [
+    {
+      "text": "200 S Grand Ave, Los Angeles, CA",
+      "lat": 34.054445,
+      "lon": -118.249821,
+      "neighborhood": "Downtown"
+    }
+  ],
+  "details": {
+    "case_numbers": [
+      "ZA-2026-6697-CUB",
+      "ENV-2026-6698-EAF"
+    ],
+    "council_district": 14,
+    "plan_area": "Downtown",
+    "action": "Conditional use permit for full-line alcohol sales for on-site consumption"
+  },
+  "flag": {
+    "reason": "Full alcohol permit for a performing arts venue in Downtown, a watched neighborhood."
+  }
 }

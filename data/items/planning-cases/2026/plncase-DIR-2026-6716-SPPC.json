@@ -7,5 +7,28 @@
   "text": "[New City Planning case filing (application, not yet decided)]\nCase numbers: DIR-2026-6716-SPPC\nAddress: 1111 S FIGUEROA ST\nFiled: 2026-12-22\nCouncil district: 9\nCommunity plan area: Downtown\nDescription: Installation of 2 new approximately 274 sq ft LED signs on the north facade of the Crypto.com Arena located within the Convention Center and Arena (CCA) Sign District zoned CCA-SN-O.",
   "urls": [
     "https://planning.lacity.gov/pdiscaseinfo/caseNumber/DIR-2026-6716-SPPC"
-  ]
+  ],
+  "summary": "An application to install two new LED signs, about 274 sq ft each, on the north side of Crypto.com Arena at 1111 S Figueroa St. The application has been filed and is not yet decided.",
+  "topics": [
+    "land_use"
+  ],
+  "locations": [
+    {
+      "text": "1111 S Figueroa St, Los Angeles, CA",
+      "lat": 34.043522,
+      "lon": -118.265449,
+      "neighborhood": "Downtown"
+    }
+  ],
+  "details": {
+    "case_numbers": [
+      "DIR-2026-6716-SPPC"
+    ],
+    "council_district": 9,
+    "plan_area": "Downtown",
+    "action": "Install 2 LED signs, about 274 sq ft each"
+  },
+  "flag": {
+    "reason": "New LED signs on Crypto.com Arena in Downtown, a watched neighborhood."
+  }
 }
