@@ -363,6 +363,12 @@
   "lon": -118.265449,
   "score": 100
  },
+ "11110 W WICKS ST": {
+  "address": "11110 W WICKS ST, 91352",
+  "lat": 34.249179,
+  "lon": -118.37287,
+  "score": 100
+ },
  "1112 N Chautauqua Blvd": {
   "address": "1112 N CHAUTAUQUA BLVD, 90272",
   "lat": 34.050064,
@@ -2409,6 +2415,12 @@
   "address": "2413 N SILVER LAKE BLVD, 90039",
   "lat": 34.100917,
   "lon": -118.258071,
+  "score": 100
+ },
+ "24334 W CRESTLAWN ST": {
+  "address": "24334 W CRESTLAWN ST, 91367",
+  "lat": 34.169996,
+  "lon": -118.655658,
   "score": 100
  },
  "2441 Meadowvale Avenue": {
@@ -4601,6 +4613,12 @@
   "lat": 33.975447,
   "lon": -118.291389,
   "score": 97.59
+ },
+ "711 N SPRING ST": {
+  "address": "711 N NORTH SPRING ST, 90012",
+  "lat": 34.060117,
+  "lon": -118.237828,
+  "score": 99.06
  },
  "711 South Hope Street": {
   "address": "711 S HOPE ST, 90017",

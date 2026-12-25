@@ -28,5 +28,11 @@
     "council_district": 4,
     "plan_area": "Hollywood",
     "action": "new application"
+  },
+  "outcome": {
+    "status": "withdrawn",
+    "text": "ENV action: Terminated (Dec 24, 2026)",
+    "source": "https://planning.lacity.gov/pdiscaseinfo/caseNumber/ENV-2026-6634-HES",
+    "recorded": "2026-12-25"
   }
 }
