@@ -83,6 +83,8 @@ def test_report_not_up_yet_is_pending(monkeypatch, capsys):
 
 def test_meetings_are_fetched_again_until_their_report_comes_through(tmp_path):
     def respond(request):
+        if request.url.host == "lazoo.org":
+            return httpx.Response(200, json=[])
         return httpx.Response(200, text='<a href="zooagendas/zoozooagendas1504200017_09152026.pdf">Zoo Commission Agenda - September 2026</a>'
                                         '<a href="zooagendas/zoozooagendas1504200801_10202026.pdf">Zoo Commission Agenda - October 2026</a>')
 
@@ -95,3 +97,55 @@ def test_meetings_are_fetched_again_until_their_report_comes_through(tmp_path):
         (date(2026, 9, 15), "https://ens.lacity.org/zoo/zooagendas/zoozooagendas1504200017_09152026.pdf", None),
         (date(2026, 10, 20), AGENDA_URL, True),
     ]
+
+
+UPLOADS = "https://lazoo.org/wp-content/uploads/2026/"
+MEDIA_FILES = [
+    # September's report is misdated (the meeting was the 15th, listed on ENS).
+    {"date": "2026-09-09T10:00:00", "source_url": UPLOADS + "09/3-Zoo-Commission-Animal-Transaction-Report-9.18.2026.pdf"},
+    {"date": "2026-11-12T10:00:00", "source_url": UPLOADS + "11/3-Zoo-Commission-Animal-Report-11.17.2026.pdf"},
+    {"date": "2026-11-13T10:00:00", "source_url": UPLOADS + "11/4-Zoo-Commission-Zoo-Data-11.17.2026.pdf"},
+    {"date": "2026-12-08T10:00:00", "source_url": UPLOADS + "12/2-Zoo-Commission-MINUTES-11.17.2026.pdf"},
+    {"date": "2026-12-08T10:00:00", "source_url": UPLOADS + "12/3-Zoo-Commission-Animal-Transaction-Report-12.15.2026.pdf"},
+    {"date": "2026-12-10T10:00:00", "source_url": UPLOADS + "12/3-Zoo-Commission-Animal-Transaction-Report-12.15.2026-1.pdf"},
+    {"date": "2027-01-12T10:00:00", "source_url": UPLOADS + "01/1-Zoo-Commission-Agenda-1.19.2027.pdf"},
+]
+
+
+def test_meetings_only_on_lazoo_org_are_found_in_its_uploads(tmp_path):
+    def respond(request):
+        if request.url.host == "lazoo.org":
+            return httpx.Response(200, json=MEDIA_FILES)
+        return httpx.Response(200, text='<a href="zooagendas/zoozooagendas1504200017_09152026.pdf">Zoo Commission Agenda - September 2026</a>')
+
+    with httpx.Client(transport=httpx.MockTransport(respond)) as client:
+        meetings = zoo.list_meetings(date(2026, 9, 1), date(2027, 2, 28), client, tmp_path)
+    assert [(m["date"], m["agenda_url"].rsplit("/", 1)[-1], (m.get("report_url") or "").rsplit("/", 1)[-1]) for m in meetings] == [
+        (date(2026, 9, 15), "zoozooagendas1504200017_09152026.pdf", ""),  # from ENS; 9.18 is the same meeting
+        (date(2026, 11, 17), "3-Zoo-Commission-Animal-Report-11.17.2026.pdf", "3-Zoo-Commission-Animal-Report-11.17.2026.pdf"),
+        (date(2026, 12, 15), "3-Zoo-Commission-Animal-Transaction-Report-12.15.2026-1.pdf", "3-Zoo-Commission-Animal-Transaction-Report-12.15.2026-1.pdf"),
+        (date(2027, 1, 19), "1-Zoo-Commission-Agenda-1.19.2027.pdf", ""),
+    ]
+    assert all(m.get("refetch") for m in meetings)  # none has its report recorded yet
+
+
+def test_a_meeting_with_only_a_report_gets_the_report_as_its_item(monkeypatch, capsys):
+    url = UPLOADS + "11/3-Zoo-Commission-Animal-Report-11.17.2026.pdf"
+    meeting = {"body": "zoo", "date": date(2026, 11, 17), "agenda_url": url, "report_url": url, "from_media": True}
+    monkeypatch.setattr(zoo, "pdf_text", lambda content: content.decode())
+    items = zoo.meeting_items(meeting, b"ARRIVALS  Two Masai giraffes")
+    assert [(i["id"], i["urls"]) for i in items] == [("zoo-2026-11-17-animal-updates", [url])]
+    assert "Masai giraffes" in items[0]["text"]
+    assert "fallback: zoo 2026-11-17: no agenda PDF" in capsys.readouterr().out
+
+
+def test_a_refused_media_listing_still_lists_ens_agendas(tmp_path, capsys):
+    def respond(request):
+        if request.url.host == "lazoo.org":
+            return httpx.Response(403)
+        return httpx.Response(200, text='<a href="zooagendas/zoozooagendas1504200801_10202026.pdf">Zoo Commission Agenda - October 2026</a>')
+
+    with httpx.Client(transport=httpx.MockTransport(respond)) as client:
+        meetings = zoo.list_meetings(date(2026, 9, 1), date(2026, 10, 31), client, tmp_path)
+    assert [m["date"] for m in meetings] == [date(2026, 10, 20)]
+    assert "pending: zoo: lazoo.org's media listing refused" in capsys.readouterr().out

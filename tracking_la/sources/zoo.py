@@ -9,6 +9,14 @@ vary month to month, and a corrected report is uploaded again with "-1" added).
 
 When the report isn't up yet or lazoo.org refuses, the agenda items are still fetched, and
 the report is tried again on later fetches until it comes through.
+
+Since November 2026 the Zoo has stopped sending agendas to ENS: the agenda is only on the
+Commission page, as HTML. So meetings are also found in the media listing, from the
+commission's uploads, whose file names carry the meeting's date ("3-Zoo-Commission-Animal-
+Report-11.17.2026.pdf"). Not always the right one (September's said 9.18 for the 15th), so
+a date within a week of a meeting already known is taken to be that meeting. Such a
+meeting's items are its agenda PDF's, when one was uploaded too, and the Animal Updates
+report; with no agenda PDF, only the report.
 """
 
 import re
@@ -25,7 +33,12 @@ LISTING = ens.Format(body="zoo", listing_url="https://ens.lacity.org/zoo/ens_zoo
 MEDIA = "https://lazoo.org/wp-json/wp/v2/media"
 # A meeting's report is uploaded about a week before it (sometimes revised the day before).
 REPORT_UPLOADED = (timedelta(days=21), timedelta(days=3))  # before, after the meeting
-REPORT_FILE = re.compile(r"Animal-Transaction", re.I)
+# "Animal-Transaction-Report" until October 2026, "Animal-Report" since.
+REPORT_FILE = re.compile(r"Zoo-Commission-Animal-(Transaction-)?Report", re.I)
+AGENDA_FILE = re.compile(r"Zoo-Commission-Agenda", re.I)
+# "-11.17.2026.pdf", "-10.20.2026-1.pdf" (a corrected upload)
+FILE_DATE = re.compile(r"-(\d{1,2})\.(\d{1,2})\.(\d{4})(?:-\d+)?\.pdf$", re.I)
+SAME_MEETING = timedelta(days=7)
 CONTEXT = "[Los Angeles Zoo, 5333 Zoo Drive, in Griffith Park]"
 
 # The agenda PDF has a sidebar (address, commissioners) left of the agenda; the agenda
@@ -37,10 +50,60 @@ STANDING = re.compile(r"^(CALL TO ORDER|APPROVAL OF MINUTES|PUBLIC COMMENT|ADJOU
 
 def list_meetings(start: date, end: date, client: httpx.Client, root: Path = DATA) -> list[dict]:
     meetings = ens.list_meetings(LISTING, start, end, client)
+    try:
+        uploads = commission_uploads(start - REPORT_UPLOADED[0], end + REPORT_UPLOADED[1], client)
+    except httpx.HTTPError as e:
+        print(f"  pending: zoo: lazoo.org's media listing refused the fetch ({e}); only ens.lacity.org agendas listed")
+        uploads = []
+    known = [m["date"] for m in meetings] + recorded_meetings(root)
+    meetings += [m for m in media_meetings(uploads, known) if start <= m["date"] <= end]
     for m in meetings:
         if not item_path(animal_updates_item(m, "", ""), root).exists():
             m["refetch"] = True  # until its Animal Updates report comes through
     return meetings
+
+
+def recorded_meetings(root: Path = DATA) -> list[date]:
+    return sorted({date.fromisoformat(p.name[4:14]) for p in (root / "items" / "zoo").glob("*/zoo-*.json")})
+
+
+def commission_uploads(after: date, before: date, client: httpx.Client) -> list[dict]:
+    resp = client.get(MEDIA, params={
+        "search": "zoo commission",
+        "after": after.isoformat() + "T00:00:00",
+        "before": (before + timedelta(days=1)).isoformat() + "T00:00:00",
+        "per_page": 100,
+        "_fields": "date,source_url",
+    })
+    resp.raise_for_status()
+    return resp.json()
+
+
+def media_meetings(uploads: list[dict], known: list[date]) -> list[dict]:
+    """Meetings that only the commission's uploads show: those with an agenda or an Animal
+    Updates report dated more than a week from any known meeting. Each takes the newest
+    upload of each."""
+    found: dict[date, dict[str, tuple[str, str]]] = {}
+    for upload in uploads:
+        url = upload["source_url"]
+        kind = "agenda" if AGENDA_FILE.search(url) else "report" if REPORT_FILE.search(url) else None
+        if not kind or not (m := FILE_DATE.search(url)):
+            continue
+        when = date(int(m.group(3)), int(m.group(1)), int(m.group(2)))
+        if any(abs(when - k) <= SAME_MEETING for k in known):
+            continue
+        files = found.setdefault(when, {})
+        files[kind] = max(files.get(kind, ("", "")), (upload["date"], url))
+    return [
+        {
+            "body": "zoo",
+            "date": when,
+            "agenda_url": (files.get("agenda") or files["report"])[1],
+            "report_url": files["report"][1] if "report" in files else None,
+            "from_media": True,
+        }
+        for when, files in sorted(found.items())
+    ]
 
 
 def agenda_items(meeting: dict, agenda_text: str) -> list[dict]:
@@ -87,7 +150,7 @@ def animal_updates_item(meeting: dict, url: str, text: str) -> dict:
         "item_number": "animal-updates",
         "title": "Animal Updates",
         "text": f"{CONTEXT}\n{text}",
-        "urls": [meeting["agenda_url"], url],
+        "urls": list(dict.fromkeys([meeting["agenda_url"], url])),
     }
 
 
@@ -103,18 +166,31 @@ def animal_updates_url(media: list[dict], when: date) -> str | None:
 
 
 def report_uploads(when: date, client: httpx.Client) -> list[dict]:
-    resp = client.get(MEDIA, params={
-        "search": "transaction",
-        "after": (when - REPORT_UPLOADED[0]).isoformat() + "T00:00:00",
-        "before": (when + REPORT_UPLOADED[1] + timedelta(days=1)).isoformat() + "T00:00:00",
-        "per_page": 100,
-        "_fields": "date,source_url",
-    })
-    resp.raise_for_status()
-    return resp.json()
+    return commission_uploads(when - REPORT_UPLOADED[0], when + REPORT_UPLOADED[1], client)
+
+
+def media_meeting_items(meeting: dict, content: bytes) -> list[dict]:
+    report_url = meeting["report_url"]
+    if meeting["agenda_url"] == report_url:
+        print(f"  fallback: zoo {meeting['date']}: no agenda PDF on lazoo.org or ens.lacity.org; only the Animal Updates report")
+        return [animal_updates_item(meeting, report_url, normalize_space(pdf_text(content)))]
+    items = agenda_items(meeting, pdf_text(content))
+    if not report_url:
+        print(f"  pending: zoo Animal Updates for {meeting['date']} isn't on lazoo.org yet, tried again next fetch")
+        return items
+    try:
+        with http_client(timeout=60) as client:
+            resp = client.get(report_url)
+            resp.raise_for_status()
+        items.append(animal_updates_item(meeting, report_url, normalize_space(pdf_text(resp.content))))
+    except httpx.HTTPError as e:
+        print(f"  pending: zoo Animal Updates for {meeting['date']}, tried again next fetch ({e})")
+    return items
 
 
 def meeting_items(meeting: dict, agenda_pdf: bytes) -> list[dict]:
+    if meeting.get("from_media"):
+        return media_meeting_items(meeting, agenda_pdf)
     text = pdf_text(agenda_pdf)
     items = agenda_items(meeting, text)
     if not re.search(r"Animal Updates", text, re.I):
