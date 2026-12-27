@@ -86,3 +86,10 @@ def test_ethics_and_fire_police_pensions():
     assert ethics[0][2] == "Action Items"
     lafpp = ens.split_agenda(ens.FIRE_AND_POLICE_PENSIONS, agenda("lafpp-2026-10-01"))
     assert [n for n, _, _ in lafpp] == ["C1", "D1", "D2", "D3"]  # closed session and standing items dropped
+
+
+def test_animal_services_items_indented_further_since_november():
+    text = (FIXTURES / "animal-2026-12-08.txt").read_text()
+    items = ens.split_agenda(ens.ANIMAL_SERVICES, text)
+    assert [number for number, _, _ in items] == ["3A", "3B"]
+    assert items[0][1].startswith("Request Authority to Utilize $15,000 from the Animal Welfare Trust Fund")
