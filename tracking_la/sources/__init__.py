@@ -30,11 +30,15 @@ class Source:
     follow_url: Callable | None = None
     follow_outcome: Callable | None = None
     follow_days: int = 30
-    # For tracking-la canary: the longest the source normally goes without a meeting,
-    # recesses and holidays included. Past that, its listing has probably moved or stopped
-    # being updated (as the Clerk's PrimeGov portal did when Council moved to the LMS).
+    # The longest the source normally goes without a meeting, recesses and holidays
+    # included. Past that, its listing has probably moved or stopped being updated (as the
+    # Clerk's PrimeGov portal did when Council moved to the LMS, and ENS's Zoo listing when
+    # the Zoo stopped sending agendas there). fetch checks it daily, and the canary weekly.
+    # Set from each body's longest gap in 2026, with room for a holiday.
     quiet_days: int = 120  # the default allows for bodies that meet every other month
 
+
+ENS_QUIET = {"transportation": 60, "dwp": 35, "bbsc": 75, "police": 30, "fire": 35, "animal": 75, "ethics": 75, "lafpp": 45}
 
 SOURCES = [
     Source(
@@ -53,6 +57,7 @@ SOURCES = [
         "rec and parks", rap.list_meetings, rap.meeting_items,
         outcome_url=lambda m: m.get("minutes_url"),
         meeting_outcomes=lambda m, pdf: rap.minutes_outcomes(m, pdf_text(pdf)),
+        quiet_days=35,
     ),
     Source("tree postings", trees.list_meetings, trees.meeting_items),
     Source(
@@ -60,6 +65,7 @@ SOURCES = [
         canary_items=lambda m, feed: planning_cases.project_items(feed),
         follow_url=lambda item: item["urls"][0] if item["body"] == "planning-cases" else None,
         follow_outcome=lambda html, url, item: planning_cases.case_outcome(html, url), follow_days=30,
+        quiet_days=14,  # new filings nearly every weekday
     ),
     Source(
         "city council", council.list_meetings, council.meeting_items,
@@ -70,20 +76,22 @@ SOURCES = [
         follow_days=90,
         quiet_days=35,  # Council's recesses run about three weeks
     ),
-    Source("cultural affairs", cultural.list_meetings, cultural.meeting_items),
-    Source("el pueblo", elpueblo.list_meetings, elpueblo.meeting_items),
-    Source("zoo", zoo.list_meetings, zoo.meeting_items),
-    Source("harbor", harbor.list_meetings, harbor.meeting_items),
-    Source("airports", airports.list_meetings, airports.meeting_items),
-    Source("library", library.list_meetings, library.meeting_items),
-    Source("lacers", lacers.list_meetings, lacers.meeting_items),
+    Source("cultural affairs", cultural.list_meetings, cultural.meeting_items, quiet_days=90),
+    Source("el pueblo", elpueblo.list_meetings, elpueblo.meeting_items, quiet_days=45),
+    # Monthly, though it skipped May 2026 (a 56-day gap): a skipped month is one false alarm.
+    Source("zoo", zoo.list_meetings, zoo.meeting_items, quiet_days=45),
+    Source("harbor", harbor.list_meetings, harbor.meeting_items, quiet_days=45),
+    Source("airports", airports.list_meetings, airports.meeting_items, quiet_days=45),
+    Source("library", library.list_meetings, library.meeting_items, quiet_days=45),
+    Source("lacers", lacers.list_meetings, lacers.meeting_items, quiet_days=45),
     Source(
         "metro", metro.list_meetings, metro.meeting_items,
         outcome_url=lambda m: m["agenda_url"],
         meeting_outcomes=metro.meeting_outcomes,
+        quiet_days=60,
     ),
     *(
-        Source(fmt.body, partial(ens.list_meetings, fmt), partial(ens.meeting_items, fmt))
+        Source(fmt.body, partial(ens.list_meetings, fmt), partial(ens.meeting_items, fmt), quiet_days=ENS_QUIET[fmt.body])
         for fmt in ens.FORMATS
     ),
 ]

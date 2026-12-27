@@ -45,3 +45,15 @@ def test_report(tmp_path):
     health.update("council-files", ["lms.lacity.gov: its firewall challenged the fetch"], DAY1, path)
     report = health.report(path)
     assert "| `council-files` | lms.lacity.gov | 2026-11-24 | its firewall challenged the fetch |" in report
+
+
+def test_empty_agendas_are_listed_until_they_yield_items_or_age_out(tmp_path):
+    path = tmp_path / "health.json"
+    a, b = "https://ens.lacity.org/animal/a.pdf", "https://ens.lacity.org/ladot/b.pdf"
+    health.note_empty([a, b], [], DAY1, path)
+    health.update("fetch", [], DAY1, path)  # a command's own record leaves them alone
+    assert "- https://ens.lacity.org/animal/a.pdf (since 2026-11-24)" in health.report(path)
+    health.note_empty([], [a], DAY2, path)  # fixed: a now yields items
+    assert list(health.load(path)[health.EMPTY]) == [b]
+    health.note_empty([], [], DAY1 + health.EMPTY_DAYS + health.EMPTY_DAYS, path)
+    assert health.load(path) == {} and health.report(path) == ""

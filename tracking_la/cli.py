@@ -42,12 +42,31 @@ def describe(e: Exception) -> str:
     return " ".join(text.split())
 
 
+def gone_quiet(source: Source, meetings: list[dict], latest: dict, today: date) -> str | None:
+    """A failure if the source has listed no meeting for longer than it normally goes
+    without one: a listing that moved or stopped being updated looks like a quiet one,
+    since an empty listing isn't an error. `latest` (data/last-meeting.json) keeps each
+    source's newest meeting listed, since a fetch lists only the last few weeks."""
+    if listed := max((m["date"] for m in meetings), default=None):
+        if listed.isoformat() > latest.get(source.name, ""):
+            latest[source.name] = listed.isoformat()
+    if not (last := latest.get(source.name)):
+        return None
+    if (quiet := (today - date.fromisoformat(last)).days) > source.quiet_days:
+        return (f"{source.name}: no meeting listed since {last}, {quiet} days ago (it normally has one at least every "
+                f"{source.quiet_days} days); its listing may have moved or stopped being updated")
+    return None
+
+
 def fetch(since_days: int, refetch: bool = False, only: str | None = None) -> None:
     today = date.today()
     start, end = today - timedelta(days=since_days), today + LOOKAHEAD
     seen: dict = json.loads(AGENDAS.read_text()) if AGENDAS.exists() else {}
+    latest_path = DATA / "last-meeting.json"
+    latest: dict = json.loads(latest_path.read_text()) if latest_path.exists() else {}
+    latest_before = dict(latest)
     counts = Counter()
-    failed, empty = [], []
+    failed, empty, with_items = [], [], []
     with http_client(timeout=60) as client:
         todo = []
         for source in SOURCES:
@@ -58,6 +77,8 @@ def fetch(since_days: int, refetch: bool = False, only: str | None = None) -> No
             except Exception as e:
                 failed.append(f"{source.name}: {describe(e)}")
                 continue
+            if quiet := gone_quiet(source, meetings, latest, today):
+                failed.append(quiet)
             # Upcoming agendas can still be revised, so always re-fetch those, and those a
             # source asks for again (one of their documents didn't come through).
             new = [m for m in meetings if refetch or m["date"] >= today or m.get("refetch") or m["agenda_url"] not in seen]
@@ -86,15 +107,20 @@ def fetch(since_days: int, refetch: bool = False, only: str | None = None) -> No
                         continue
                     if not items and not source.canary_items:  # a filtering source can come up empty
                         empty.append(meeting["agenda_url"])
+                    elif items:
+                        with_items.append(meeting["agenda_url"])
                     for item in items:
                         counts[upsert_item(item)] += 1
                     seen[meeting["agenda_url"]] = meeting["date"].isoformat()
                     counts["fetched"] += 1
         finally:
             AGENDAS.write_text(json.dumps(seen, indent=1, sort_keys=True) + "\n")
+            if latest != latest_before:
+                latest_path.write_text(json.dumps(latest, indent=1, sort_keys=True) + "\n")
     print(", ".join(f"{k}: {v}" for k, v in counts.items() if v) or "nothing found")
     for url in empty:
         print(f"  empty: {url} produced no items (a format change, or nothing but standing items)")
+    health.note_empty(empty, with_items, path=DATA / "health.json")
     # A run of one source, or of everything again, doesn't say how the others are doing.
     report_failures("fetch" if not (only or refetch) else None, failed)
 

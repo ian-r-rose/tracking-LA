@@ -83,3 +83,14 @@ def test_a_cleared_failure_leaves_health(run, tmp_path, monkeypatch):
     monkeypatch.setattr(cli, "SOURCES", [GOOD])
     cli.fetch(30)
     assert json.loads((tmp_path / "health.json").read_text()) == {}
+
+
+def test_a_source_gone_quiet_is_a_failure(run, tmp_path):
+    from datetime import timedelta
+    old = (DAY - timedelta(days=50)).isoformat()
+    (tmp_path / "last-meeting.json").write_text(json.dumps({"quiet": old, "good": old}))
+    quiet = Source("quiet", lambda s, e, c: [], crash, quiet_days=45)  # an empty listing isn't an error by itself
+    _, out = run(quiet, GOOD)
+    assert f"failed: quiet: no meeting listed since {old}, 50 days ago (it normally has one at least every 45 days)" in out
+    # a source that listed a meeting has its newest one recorded
+    assert json.loads((tmp_path / "last-meeting.json").read_text()) == {"quiet": old, "good": DAY.isoformat()}

@@ -14,13 +14,20 @@ clears, so it doesn't make a commit of its own on every run.
 """
 
 import json
-from datetime import date
+from datetime import date, timedelta
 from pathlib import Path
 from urllib.parse import urlsplit
 
 from tracking_la.store import DATA
 
 HEALTH = DATA / "health.json"
+
+# Agendas that produced no items, by URL with the day first seen (`fetch` reports them as
+# `empty:`). Not failures, since an agenda can hold nothing but standing items, but a
+# changed format looks the same (Animal Services' in December 2026), so the issue lists
+# them for a person to look at. Each stays listed for EMPTY_DAYS unless it yields items.
+EMPTY = "empty agendas"
+EMPTY_DAYS = timedelta(days=30)
 
 
 def key(failure: str) -> str:
@@ -62,22 +69,51 @@ def update(command: str, failed: list[str], today: date | None = None, path: Pat
     return lines, new
 
 
+def note_empty(empty: list[str], with_items: list[str], today: date | None = None, path: Path | None = None) -> None:
+    path = path or HEALTH
+    today = today or date.today()
+    health = load(path)
+    noted = {
+        url: since for url, since in health.get(EMPTY, {}).items()
+        if url not in with_items and today - date.fromisoformat(since) <= EMPTY_DAYS
+    }
+    for url in empty:
+        noted.setdefault(url, today.isoformat())
+    if noted:
+        health[EMPTY] = dict(sorted(noted.items()))
+    else:
+        health.pop(EMPTY, None)
+    if health != load(path):
+        path.write_text(json.dumps(dict(sorted(health.items())), indent=1) + "\n")
+
+
 def report(path: Path | None = None) -> str:
     """Markdown for the Source health issue; empty when nothing is failing."""
     health = load(path)
+    empty = health.pop(EMPTY, {})
     rows = [
         f"| `{command}` | {k} | {v['since']} | {v['first'][len(k) + 2:] if v['first'].startswith(k + ': ') else v['first']} |"
         for command, failures in health.items() for k, v in failures.items()
     ]
-    if not rows:
-        return ""
-    return "\n".join([
-        "Sources the Fetch workflow can't read. Each run reports them, but only a new failure fails the run;"
-        " this issue closes when all of them clear.",
-        "",
-        "| Command | Source | Failing since | First error |",
-        "|---|---|---|---|",
-        *(r.replace("\n", " ") for r in rows),
-        "",
-        "The latest run's lines are in the newest `Fetch` commit message.",
-    ])
+    lines = []
+    if rows:
+        lines += [
+            "Sources the Fetch workflow can't read. Each run reports them, but only a new failure fails the run;"
+            " this issue closes when all of them clear.",
+            "",
+            "| Command | Source | Failing since | First error |",
+            "|---|---|---|---|",
+            *(r.replace("\n", " ") for r in rows),
+            "",
+        ]
+    if empty:
+        lines += [
+            "Agendas that produced no items. That's right for an agenda of standing items only, but a changed"
+            " format looks the same: open each, and fix the parser if it has real items.",
+            "",
+            *(f"- {url} (since {since})" for url, since in empty.items()),
+            "",
+        ]
+    if lines:
+        lines.append("The latest run's lines are in the newest `Fetch` commit message.")
+    return "\n".join(lines)
