@@ -7,5 +7,23 @@
   "text": "[Los Angeles Zoo, 5333 Zoo Drive, in Griffith Park]\nFOR INFORMATION ONLY\n\n  CITY OF LOS ANGELES\n  LOS ANGELES ZOO\n\nDATE:  December 15, 2026\n\nTO:  BOARD OF ZOO COMMISSIONERS\n\nFROM:  DENISE M. VERRET, Zoo Director\n\nSUBJECT:  LOS ANGELES ZOO ANIMAL UPDATES REPORT\n\nThe following is a list of animal transfers that have been completed. Funds from sales\nwill be deposited into the City’s Animal Purchases and Sales account. All receiving\ninstitutions are accredited by the Association of Zoos and Aquariums (AZA) unless\notherwise noted. Animal transfers support the Zoo’s commitment to sustainable\npopulation management through participation in AZA Species Survival Plan (SSP)\nProgram recommendations, animal welfare and conservation efforts. Transfers reflect\nloans, purchases, sales and donations and include animals that are owned by the Los\nAngeles Zoo, but reside in the care of other AZA-accredited or approved institutions.\n\nOUTGOING\n\nDonation to Las Vegas Science & Natural History Museum in Nevada of 1.0 African\npancake tortoise. This transfer provided the Las Vegas Science & Natural History\nMuseum with a captive-bred specimen for exhibit.\n\nDonation to Las Vegas Science & Natural History Museum in Nevada of 1.0 Baja blue\nrock lizard. This transfer provided the Las Vegas Science & Natural History Museum with\na captive-bred specimen for exhibit.\n\nLoan transfer to Santa Barbara Zoological Gardens in California of 1.0 California condor.\nThis transfer was a USFWS recommended transfer.\n\nDonation to Sedgwick County Zoo in Wichita, Kansas of 0.1 Eastern black-and-white\ncolobus. This transfer was an SSP breeding recommendation.\n\nDonation to Santa Ana Zoo in California of 0.0.1 Green tree python. This transfer provided\nthe Santa Ana Zoo with a captive bred specimen for exhibit.\n\nLoan transfer to Santa Ana Zoo in California of 0.0.48 Mountain yellow-legged frog group\nThis transfer was a USGS recommended transfer.\n\nLoan transfer to Santa Ana Zoo in California of 0.0.50 Mountain yellow-legged frog group\nThis transfer was a USGS recommended transfer.\n\nPage 2 – Animal Updates Report\n\nDonation to Las Vegas Science & Natural History Museum in Nevada of 0.1 Northern\nbanded knob-tailed gecko. This transfer provided the Las Vegas Science & Natural\nHistory Museum with a captive-bred specimen for exhibit.\n\nDonation (ownership only) to Queens Zoo (WCS) in New York of 0.1 Southern pudu. This\ntransfer eliminated an unnecessary loan.\n\nLoan transfer to Cincinnati Zoo & Botanical Garden in Ohio of 0.1 Rhinoceros hornbill.\nThis transfer was an SSP breeding recommendation.\n\nDonation (ownership only) to Fossil Rim Wildlife Center in Glen Rose, Texas of 1.0\nWattled crane. This transfer eliminated an unnecessary loan.\n\nINCOMING\n\nDonation from Wildlife Conservation Society, Bronx Zoo in New York of 0.0.15 Reticulated\nglass frog. This transfer provided the Los Angeles Zoo with a captive bred specimen for\nexhibit.\n\nDonation from Woodland Park Zoo in Seattle, Washington of 1.0 Spectacled owl. This\ntransfer provided the Los Angeles Zoo with a new species for the ambassador program.\n\nDonation from Wildlife Conservation Society, Bronx Zoo in New York of 0.0.5 Spotted\ntoad. This transfer provided the Los Angeles Zoo with a new species for exhibit.\n\nDonation from Shark Reef Mandalay Bay in Las Vegas, Nevada of 1.0 White-blotched\nriver stingray. This transfer was an SSP recommendation.\n\nBirths (11/1/26-11/30/26)\nNone\n\nDeaths (11/1/26-11/30/26)\n0.1  Black-headed weaver\n0.1  Red River hog\n1.0  Durango rock rattlesnake\n0.0.1 Goyder River rainbowfish\n0.1  Mexican bighorn sheep\n1.0  Nigerian dwarf goat\n0.1  Prehensile-tailed skink\n1.0  Turkmenian markhor (ownership only)\n0.0.1 Vampire crab\n\nDD /mm",
   "urls": [
     "https://lazoo.org/wp-content/uploads/2026/12/3-Zoo-Commission-Animal-Transaction-Report-12.15.2026.pdf"
-  ]
+  ],
+  "summary": "Information-only Animal Updates report to the Zoo Commission listing completed animal transfers in and out of the Los Angeles Zoo, plus November deaths and no births.",
+  "topics": [
+    "zoo_animals"
+  ],
+  "locations": [
+    {
+      "text": "Los Angeles Zoo",
+      "lat": 34.148581,
+      "lon": -118.287138,
+      "neighborhood": "Griffith Park"
+    }
+  ],
+  "details": {
+    "action": "For information only"
+  },
+  "flag": {
+    "reason": "Animals arriving at and leaving the LA Zoo in Griffith Park, a watched neighborhood."
+  }
 }

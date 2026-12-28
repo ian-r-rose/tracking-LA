@@ -7,5 +7,28 @@
   "text": "[New City Planning case filing (application, not yet decided)]\nCase numbers: ENV-2026-6485-EAF\nAddress: 2580 N CAHUENGA BLVD\nFiled: 2026-12-10\nCouncil district: 4\nCommunity plan area: Hollywood\nDescription: Class 2 Conditional Use Application for a Wireless Facility on an existing rooftop.",
   "urls": [
     "https://planning.lacity.gov/pdiscaseinfo/caseNumber/ENV-2026-6485-EAF"
-  ]
+  ],
+  "summary": "Conditional use application to install a wireless facility on the existing rooftop at 2580 N Cahuenga Blvd in Hollywood. Filed, not yet decided.",
+  "topics": [
+    "land_use"
+  ],
+  "locations": [
+    {
+      "text": "2580 N Cahuenga Blvd, Los Angeles, CA",
+      "lat": 34.115116,
+      "lon": -118.33714,
+      "neighborhood": "Hollywood Hills"
+    }
+  ],
+  "details": {
+    "case_numbers": [
+      "ENV-2026-6485-EAF"
+    ],
+    "council_district": 4,
+    "plan_area": "Hollywood",
+    "action": "Class 2 conditional use for wireless facility"
+  },
+  "flag": {
+    "reason": "Wireless facility in Hollywood Hills, a watched neighborhood."
+  }
 }

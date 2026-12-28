@@ -7,5 +7,28 @@
   "text": "[New City Planning case filing (application, not yet decided)]\nCase numbers: ZA-2026-6756-ZV\nAddress: 711 N SPRING ST\nFiled: 2026-12-24\nCouncil district: 1\nCommunity plan area: Downtown\nDescription: Zone Variance to allow animal products processing in the [DM2-G1-5][CX1-FA][CPIO] zone.",
   "urls": [
     "https://planning.lacity.gov/pdiscaseinfo/caseNumber/ZA-2026-6756-ZV"
-  ]
+  ],
+  "summary": "Zone variance application to allow animal products processing at 711 N Spring St downtown. Filed, not yet decided.",
+  "topics": [
+    "land_use"
+  ],
+  "locations": [
+    {
+      "text": "711 N Spring St, Los Angeles, CA",
+      "lat": 34.060117,
+      "lon": -118.237828,
+      "neighborhood": "Chinatown"
+    }
+  ],
+  "details": {
+    "case_numbers": [
+      "ZA-2026-6756-ZV"
+    ],
+    "council_district": 1,
+    "plan_area": "Downtown",
+    "action": "Zone variance"
+  },
+  "flag": {
+    "reason": "Zone variance in Chinatown, a watched neighborhood."
+  }
 }

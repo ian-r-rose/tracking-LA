@@ -34,5 +34,8 @@
     "text": "ENV action: Terminated (Dec 24, 2026)",
     "source": "https://planning.lacity.gov/pdiscaseinfo/caseNumber/ENV-2026-6634-HES",
     "recorded": "2026-12-25"
+  },
+  "flag": {
+    "reason": "House in Hollywood, a watched neighborhood, withdrawn."
   }
 }

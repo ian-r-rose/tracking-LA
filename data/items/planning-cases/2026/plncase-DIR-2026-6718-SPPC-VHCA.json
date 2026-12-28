@@ -8,5 +8,30 @@
   "urls": [
     "https://planning.lacity.gov/pdiscaseinfo/caseNumber/DIR-2026-6718-SPPC-VHCA",
     "https://planning.lacity.gov/pdiscaseinfo/caseNumber/VTT-85398-SH-VHCA"
-  ]
+  ],
+  "summary": "Application to subdivide the R3-1 lot at 612 N Juanita Ave into eight lots, each with one dwelling, plus an ADU and JADU on one lot. Filed, not yet decided.",
+  "topics": [
+    "land_use",
+    "housing"
+  ],
+  "locations": [
+    {
+      "text": "612 N Juanita Ave, Los Angeles, CA",
+      "lat": 34.082042,
+      "lon": -118.290467,
+      "neighborhood": "East Hollywood"
+    }
+  ],
+  "details": {
+    "case_numbers": [
+      "DIR-2026-6718-SPPC-VHCA",
+      "VTT-85398-SH-VHCA"
+    ],
+    "council_district": 13,
+    "plan_area": "Wilshire",
+    "action": "Subdivision into eight lots"
+  },
+  "flag": {
+    "reason": "Adds up to eight homes in East Hollywood, a watched neighborhood."
+  }
 }
