@@ -567,6 +567,12 @@
   "lon": -118.464738,
   "score": 100
  },
+ "117 E KETCH MALL": {
+  "address": "117 E KETCH MALL, 90292",
+  "lat": 33.974405,
+  "lon": -118.459876,
+  "score": 100
+ },
  "117 W Bruno St": {
   "address": "117 W BRUNO ST, 90012",
   "lat": 34.062136,
@@ -1331,6 +1337,12 @@
   "address": "1512 W PICO BLVD, 90015",
   "lat": 34.04388,
   "lon": -118.275388,
+  "score": 100
+ },
+ "1515 S ABBOT KINNEY BLVD": {
+  "address": "1515 S ABBOT KINNEY BLVD, 90291",
+  "lat": 33.990383,
+  "lon": -118.464675,
   "score": 100
  },
  "15150 W SUNSET BLVD": {
@@ -2713,6 +2725,12 @@
   "lat": 34.036532,
   "lon": -118.202469,
   "score": 89.57
+ },
+ "305 E ROSE AVE": {
+  "address": "305 E ROSE AVE, 90291",
+  "lat": 33.996686,
+  "lon": -118.476828,
+  "score": 100
  },
  "305 East Rose Avenue": {
   "address": "305 E ROSE AVE, 90291",
@@ -4997,6 +5015,12 @@
   "address": "8400 S VERMONT AVE, 90044",
   "lat": 33.962378,
   "lon": -118.291402,
+  "score": 100
+ },
+ "8412 W 3RD ST": {
+  "address": "8412 W 3RD ST, 90048",
+  "lat": 34.073002,
+  "lon": -118.373623,
   "score": 100
  },
  "8413 W Blackburn Ave": {
