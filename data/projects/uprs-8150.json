@@ -1,0 +1,31 @@
+{
+  "id": "uprs-8150",
+  "title": "Costello Pool-reinitiation",
+  "work_orders": [],
+  "council_districts": [
+    14
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 8150,
+    "title": "Costello Pool-reinitiation",
+    "project_number": "G1249",
+    "program": "Municipal and Recreational Facilities",
+    "phase": "Pre-Design",
+    "cost": "$10,000,000.00",
+    "funding": "",
+    "council_districts": [
+      14
+    ],
+    "construction_start": "2028-09-29",
+    "construction_end": "2030-03-29",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=8150",
+    "listed": true,
+    "contractor": null,
+    "address": "3900 Chevy Chase Dr, Los Angeles, CA",
+    "neighborhood_councils": [],
+    "scope": "This project reinitiates the project scope previously started in G644, and K233. This Prop K project includes the demolition and replacement of the existing pool, a new or rehabilitated 3,800 sq. ft. bathhouse, and landscaping and hardscape as needed.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

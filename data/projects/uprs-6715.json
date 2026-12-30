@@ -1,0 +1,46 @@
+{
+  "id": "uprs-6715",
+  "title": "CBD Sewer Rehab Unit 11B - Alameda to 6th",
+  "work_orders": [
+    "SZC13941"
+  ],
+  "council_districts": [
+    14
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 6715,
+    "title": "CBD Sewer Rehab Unit 11B - Alameda to 6th",
+    "project_number": "C1012",
+    "program": "Sewers",
+    "phase": "Bid & Award",
+    "cost": "$14,890,154.00",
+    "funding": "Sewer Construction and Maintenance Fund",
+    "council_districts": [
+      14
+    ],
+    "construction_start": "2027-05-04",
+    "construction_end": "2029-04-30",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=6715",
+    "listed": true,
+    "work_order": "SZC13941",
+    "work_order_status": "Active",
+    "contractor": null,
+    "address": null,
+    "neighborhood_councils": [
+      "Arts District Little Tokyo"
+    ],
+    "scope": "This project will rehabilitate approximately 5,035 linear feet of 36-inch and 38-inch existing circular sewers in the Central Business District with CIPP or UV-CIPP lining. The alignment of this reach from northern to southern end: From south along Santa Fe Avenue, west along 7th St, south along Wilson St, west along Bay St, then ending at Alameda St.",
+    "page_read": "2026-12-30"
+  },
+  "events": [
+    {
+      "id": "bpw-2026-03-16-2672-3",
+      "date": "2026-03-16",
+      "stage": "bids rejected",
+      "text": "BID REJECTION – CENTRAL BUSINESS DISTRICT SEWER REHABILITATION UNIT 11B - ALAMEDA TO 6TH: REJECT all bids for the project and that the City Engineer return to the Board to re-advertise the project at a later date.",
+      "source": "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=23317",
+      "seen": "2026-12-30"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "uprs-7575",
+  "title": "Metro Active Transport Hollywood Walk of Fame Street and Transit Improvements",
+  "work_orders": [
+    "E1909013"
+  ],
+  "council_districts": [
+    13
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 7575,
+    "title": "Metro Active Transport Hollywood Walk of Fame Street and Transit Improvements",
+    "project_number": "G2035",
+    "program": "Bridges, Sidewalks and Streets",
+    "phase": "Design",
+    "cost": "$3,200,000.00",
+    "funding": "Metropolitan Transportaion Authority, Capital and Technology Improvement Expenditure Pro",
+    "council_districts": [
+      13
+    ],
+    "construction_start": "2027-08-02",
+    "construction_end": "2028-03-31",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=7575",
+    "listed": true,
+    "work_order": "E1909013",
+    "work_order_status": "Active",
+    "contractor": null,
+    "address": "Hollywood Blvd from N Orange Dr to Schrader",
+    "neighborhood_councils": [
+      "Central Hollywood NC",
+      "Hollywood Hills West NC",
+      "Hollywood United NC"
+    ],
+    "scope": "The project includes SEGMENT 1 - Orange Drive to Schrader Blvd (focused on Hollywood & Highland Station) & SEGMENT 2 - Schrader Blvd to N Gower Street (focused on Hollywood & Vine Station). The project will include various transportation improvements needed to accommodate transit riders. The scope of work consists of Street Reconstruction, new striping to create enlarged pedestrian zones, protected bike lanes, shared bus/bike lanes, and bus only lanes.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

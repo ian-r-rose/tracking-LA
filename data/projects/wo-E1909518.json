@@ -1,0 +1,38 @@
+{
+  "id": "wo-E1909518",
+  "title": "Sidewalk Repair Program - Package No. 80: Access Request Sites",
+  "work_orders": [
+    "E1909518"
+  ],
+  "council_districts": [
+    2,
+    3,
+    5,
+    6,
+    7,
+    10,
+    11,
+    13
+  ],
+  "first_seen": "2026-12-30",
+  "events": [
+    {
+      "id": "bpw-2026-02-06-2645-1",
+      "date": "2026-02-06",
+      "stage": "advertised",
+      "text": "Specifications adopted; bids invited for Sidewalk Repair Program - Package No. 80: Access Request Sites, estimate $2,495,363; bids due Wednesday, March 11, 2026",
+      "source": "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=22985",
+      "amount": "$2,495,363",
+      "seen": "2026-12-30"
+    },
+    {
+      "id": "bpw-2026-03-11-2657-1",
+      "date": "2026-03-11",
+      "stage": "bids received",
+      "text": "Bids received for Sidewalk Repair Program - Package No. 80: Access Request Sites, estimate $2,495,363",
+      "source": "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=23280",
+      "amount": "$2,495,363",
+      "seen": "2026-12-30"
+    }
+  ]
+}

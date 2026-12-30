@@ -1,0 +1,46 @@
+{
+  "id": "uprs-6769",
+  "title": "Hollenbeck Park Lake Rehabilitation",
+  "work_orders": [
+    "S333HPLR"
+  ],
+  "council_districts": [
+    14
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 6769,
+    "title": "Hollenbeck Park Lake Rehabilitation",
+    "project_number": "WPD000007",
+    "program": "Water Quality and Storm Water",
+    "phase": "Pre-Design",
+    "cost": "$29,645,096.00",
+    "funding": "General Fund, Anticipated funds, Other, Proposition O, Measure W",
+    "council_districts": [
+      14
+    ],
+    "construction_start": "2029-08-02",
+    "construction_end": "2032-01-31",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=6769",
+    "listed": true,
+    "work_order": "S333HPLR",
+    "work_order_status": "Active",
+    "contractor": null,
+    "address": "415 S St Louis St, Los Angeles, CA 90033",
+    "neighborhood_councils": [
+      "Boyle Heights NC"
+    ],
+    "scope": "This project proposes multi-benefit components consisting of stormwater diversions, capture and treatment structures, and green street network components, the project will enhance the community. Proposed green street elements within the watershed will improve air quality and provide aesthetically appealing green spaces for residents to enjoy year-round. The addition of about 50 trees in the park and the surrounding area will provide shade, reduce heat island effect, and cool the area for pedestrians and people engaged in active recreation. Any stormwater capture structures such as drywells or subsurface storage units will be mostly unseen from the surface (aside from a few covered access holes). These structures will reduce flooding, especially during significant storm events. Constructed wetlands and recirculation will provide water quality and community benefits. Overall, these improvements will be a newer, fresher, and greener revitalization to this neighborhood, all without displacing any residents or businesses.",
+    "page_read": "2026-12-30"
+  },
+  "events": [
+    {
+      "id": "bpw-2026-09-14-2828-2",
+      "date": "2026-09-14",
+      "stage": "consultant task order",
+      "text": "TASK ORDER SOLICITATION (TOS) NO. ED21-055 – HOLLENBECK PARK LAKE REHABILITATION AND SEWER REPLACEMENT PROJECT: AUTHORIZE the City Engineer to issue the task to Environmental Science Associates from the Pre-Qualified On-Call Environmental Documentation Consultant Services List to provide an Environmental Impact Report for the Hollenbeck Park Lake Rehabilitation and Sewer Replacement Project, as stated in TOS No. ED21-055, with a budget authority of $1,376,000, including contingency.",
+      "source": "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=24818",
+      "seen": "2026-12-30"
+    }
+  ]
+}

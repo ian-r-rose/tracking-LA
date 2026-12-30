@@ -1,0 +1,35 @@
+{
+  "id": "uprs-8497",
+  "title": "ESDR - 15739 Ventura Blvd-SD",
+  "work_orders": [
+    "SZS12086"
+  ],
+  "council_districts": [
+    4
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 8497,
+    "title": "ESDR - 15739 Ventura Blvd-SD",
+    "project_number": "J1118",
+    "program": "Water Quality and Storm Water",
+    "phase": "Construction",
+    "cost": "$25,000.00",
+    "funding": "Stormwater Pollution Abatement Fund",
+    "council_districts": [
+      4
+    ],
+    "construction_start": "2025-06-10",
+    "construction_end": "2026-06-09",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=8497",
+    "listed": true,
+    "work_order": "SZS12086",
+    "work_order_status": "Active",
+    "contractor": "Williams Pipeline Contractors, Inc.",
+    "address": "15739 Ventura Blvd.",
+    "neighborhood_councils": [],
+    "scope": "This Emergency Storm Drain Repair (ESDR) project will perform an initial investigation to assess the void and make repairs or replacement as necessary. This is needed to prevent any possible personal injury.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

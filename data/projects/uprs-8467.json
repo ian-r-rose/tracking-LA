@@ -1,0 +1,35 @@
+{
+  "id": "uprs-8467",
+  "title": "ESDR - 5067 Sunset Blvd",
+  "work_orders": [
+    "SZS12037"
+  ],
+  "council_districts": [
+    13
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 8467,
+    "title": "ESDR - 5067 Sunset Blvd",
+    "project_number": "J1068",
+    "program": "Water Quality and Storm Water",
+    "phase": "Construction",
+    "cost": "$25,000.00",
+    "funding": "Stormwater Pollution Abatement Fund",
+    "council_districts": [
+      13
+    ],
+    "construction_start": "2024-10-22",
+    "construction_end": "2026-01-22",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=8467",
+    "listed": true,
+    "work_order": "SZS12037",
+    "work_order_status": "Active",
+    "contractor": null,
+    "address": "5067 Sunset Blvd",
+    "neighborhood_councils": [],
+    "scope": "This Emergency Storm Drain Repair (ESDR) project will perform an initial investigation to assess the cover and opening of the catch basin and make repairs or replacement as necessary. This is needed to prevent any possible personal injury.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

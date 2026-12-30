@@ -1,0 +1,37 @@
+{
+  "id": "uprs-6318",
+  "title": "7th Street Streetscape, Segments 1 and 2",
+  "work_orders": [
+    "E1908262"
+  ],
+  "council_districts": [
+    14
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 6318,
+    "title": "7th Street Streetscape, Segments 1 and 2",
+    "project_number": "M915",
+    "program": "Bridges, Sidewalks and Streets",
+    "phase": "Construction",
+    "cost": "$11,498,431.00",
+    "funding": "Assessment, Other, Capital and Technology Improvement Expenditure Pro, Affordable Housing and Sustainable Communities",
+    "council_districts": [
+      14
+    ],
+    "construction_start": "2021-06-26",
+    "construction_end": "2027-09-30",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=6318",
+    "listed": true,
+    "work_order": "E1908262",
+    "work_order_status": "Active",
+    "contractor": "Los Angeles Engineering",
+    "address": "7th Street, Figueroa St to San Pedro St",
+    "neighborhood_councils": [
+      "Downtown Los Angeles NC"
+    ],
+    "scope": "The Proposed Project would transform 7th Street between Figueroa Street and Alameda Street into a multi-modal corridor that prioritizes the pedestrian, bicycle, and transit enhancements. The Project would either upgrade existing or construct new eastbound and westbound bicycle lanes with a protected cycle track positioned adjacent to the curb with protection from raised medians and transit platforms. The first phase of construction is from Figueroa Street to San Pedro Street. It includes new curb ramps at every intersection, transit islands, bus pads, corner islands, new catch basin adjacent to raised cycle track, striping and signal upgrades. The rest of the design is pending future fundings.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

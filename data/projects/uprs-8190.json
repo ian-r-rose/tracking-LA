@@ -1,0 +1,37 @@
+{
+  "id": "uprs-8190",
+  "title": "CD13 THV: 5301 Sierra Vista",
+  "work_orders": [
+    "E1909230"
+  ],
+  "council_districts": [
+    13
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 8190,
+    "title": "CD13 THV: 5301 Sierra Vista",
+    "project_number": "H70",
+    "program": "Municipal and Recreational Facilities",
+    "phase": "Construction",
+    "cost": "$4,100,000.00",
+    "funding": "Prop HHH",
+    "council_districts": [
+      13
+    ],
+    "construction_start": "2026-01-22",
+    "construction_end": "2027-01-21",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=8190",
+    "listed": true,
+    "work_order": "E1909230",
+    "work_order_status": "Active",
+    "contractor": "Ford E.C., Inc.",
+    "address": "5301 Sierra Vista Av, Los Angeles",
+    "neighborhood_councils": [
+      "Hollywood Studio District NC"
+    ],
+    "scope": "Feasibility Study for temporary homeless shelter.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

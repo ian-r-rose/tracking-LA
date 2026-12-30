@@ -1,0 +1,37 @@
+{
+  "id": "uprs-4675",
+  "title": "Studio City Recreation Center - Gymnasium",
+  "work_orders": [
+    "E170267D"
+  ],
+  "council_districts": [
+    4
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 4675,
+    "title": "Studio City Recreation Center - Gymnasium",
+    "project_number": "K260",
+    "program": "Municipal and Recreational Facilities",
+    "phase": "Construction",
+    "cost": "$26,000,000.00",
+    "funding": "Proposition K, Municipal Improvement Corp of Los Angeles, Quimby, U.S. Housing and Urban Development",
+    "council_districts": [
+      4
+    ],
+    "construction_start": "2024-07-20",
+    "construction_end": "2027-01-16",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=4675",
+    "listed": true,
+    "work_order": "E170267D",
+    "work_order_status": "Active",
+    "contractor": "Ford E.C., Inc.",
+    "address": "12621 Rye Street, Studio City, CA 91604",
+    "neighborhood_councils": [
+      "Studio City NC"
+    ],
+    "scope": "The scope of work as described in the Proposition K Bond measure is “construct modern gym, community center, landscape and irrigation”. The detailed project scope calls for a construction of a modern gymnasium with a full-size basketball court, multipurpose rooms, recreation center office, kitchen, restrooms, and support facilities.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

@@ -1,0 +1,47 @@
+{
+  "id": "wo-E1909558",
+  "title": "Vision Zero Phase 2H, Backlog Reduction Phase 3 & Reap 2.0 Traffic Signal Improvements",
+  "work_orders": [
+    "E1909558"
+  ],
+  "council_districts": [
+    1,
+    2,
+    4,
+    5,
+    6,
+    8,
+    9,
+    12,
+    13
+  ],
+  "first_seen": "2026-12-30",
+  "events": [
+    {
+      "id": "bpw-2026-11-13-2899-1",
+      "date": "2026-11-13",
+      "stage": "advertised",
+      "text": "Specifications adopted; bids invited for Vision Zero Phase 2H, Backlog Reduction Phase 3 & Reap 2.0 Traffic Signal Improvements, estimate $17,759,497; bids due Wednesday, December 16, 2026",
+      "source": "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=25371",
+      "amount": "$17,759,497",
+      "seen": "2026-12-30"
+    },
+    {
+      "id": "bpw-2026-11-25-2888-14",
+      "date": "2026-11-25",
+      "stage": "other",
+      "text": "PROJECT LABOR AGREEMENT – VISION ZERO PHASE 2H, BACKLOG REDUCTION PHASE 3 & REAP 2.0 TRAFFIC SIGNAL IMPROVEMENTS PROJECT",
+      "source": "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=25468",
+      "seen": "2026-12-30"
+    },
+    {
+      "id": "bpw-2026-12-16-2908-1",
+      "date": "2026-12-16",
+      "stage": "bids received",
+      "text": "Bids received for Vision Zero Phase 2H, Backlog Reduction Phase 3 & Reap 2.0 Traffic Signal Improvements, estimate $17,888,859",
+      "source": "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=25746",
+      "amount": "$17,888,859",
+      "seen": "2026-12-30"
+    }
+  ]
+}

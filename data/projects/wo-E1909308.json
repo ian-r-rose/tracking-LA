@@ -1,0 +1,23 @@
+{
+  "id": "wo-E1909308",
+  "title": "REVISED BUDGET AND ISSUE CHANGE ORDER NO. 7 – BRIDGE REPAIR MAINTENANCE GROUP 1 PROJECT",
+  "work_orders": [
+    "E1909308"
+  ],
+  "council_districts": [
+    2,
+    4,
+    7
+  ],
+  "first_seen": "2026-12-30",
+  "events": [
+    {
+      "id": "bpw-2026-03-23-2674-1",
+      "date": "2026-03-23",
+      "stage": "change order",
+      "text": "REVISED BUDGET AND ISSUE CHANGE ORDER NO. 7 – BRIDGE REPAIR MAINTENANCE GROUP 1 PROJECT: AUTHORIZE $71,827 in additional contingency and approve a revised construction budget of $641,627 for the Bridge Repair Maintenance Group 1 Project",
+      "source": "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=23390",
+      "seen": "2026-12-30"
+    }
+  ]
+}

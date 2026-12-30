@@ -1,0 +1,40 @@
+{
+  "id": "uprs-7659",
+  "title": "CBD Sewer Rehab Unit 10 - Olympic Blvd to Washington Blvd",
+  "work_orders": [
+    "SZC14285"
+  ],
+  "council_districts": [
+    9,
+    14
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 7659,
+    "title": "CBD Sewer Rehab Unit 10 - Olympic Blvd to Washington Blvd",
+    "project_number": "C1053",
+    "program": "Sewers",
+    "phase": "Design",
+    "cost": "$25,805,000.00",
+    "funding": "Sewer Construction and Maintenance Fund",
+    "council_districts": [
+      9,
+      14
+    ],
+    "construction_start": "2027-10-06",
+    "construction_end": "2031-03-04",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=7659",
+    "listed": true,
+    "work_order": "SZC14285",
+    "work_order_status": "Active",
+    "contractor": null,
+    "address": "Santee St, from Olympic Blvd to Washington Blvd",
+    "neighborhood_councils": [
+      "Downtown Los Angeles NC",
+      "Sout Central NC"
+    ],
+    "scope": "This project aims to rehabilitate: • 2,113 linear feet of 42-inch and 2,070 linear feet of 57-inch semi-elliptical brick sewer through slip-lining method. Four (4) existing maintenance hole structures and one (1) junction structure will be rehabilitated at the intersection of Santee Street and Pico Boulevard to restore the structural integrity.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

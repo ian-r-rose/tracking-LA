@@ -1,0 +1,40 @@
+{
+  "id": "uprs-8947",
+  "title": "LARER Reach 1 Phase A LARER (Pollywog Park)",
+  "work_orders": [
+    "E1908238"
+  ],
+  "council_districts": [
+    4
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 8947,
+    "title": "LARER Reach 1 Phase A LARER (Pollywog Park)",
+    "project_number": "LAR11",
+    "program": "Water Quality and Storm Water",
+    "phase": "Design",
+    "cost": "$20,000,000.00",
+    "funding": "",
+    "council_districts": [
+      4
+    ],
+    "construction_start": "2029-07-02",
+    "construction_end": "2030-12-30",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=8947",
+    "listed": true,
+    "work_order": "E1908238",
+    "work_order_status": "Active",
+    "contractor": null,
+    "address": "Griffith Park",
+    "neighborhood_councils": [
+      "Atwater Village NC",
+      "Hollywood Hills West NC",
+      "Hollywood United NC",
+      "Los Feliz NC"
+    ],
+    "scope": "A portion of the LA River Ecosystem Restoration Project led by the USACE and supported by BOE. The project would add habitat and improve recreation features to the \"Pollywog Park\" area that is between the 134 freeway and the Disney animation studio. It is on RAP managed land.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

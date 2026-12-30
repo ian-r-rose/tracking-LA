@@ -1,0 +1,37 @@
+{
+  "id": "uprs-8096",
+  "title": "Soto Street Primary Sewer Rehabilitation",
+  "work_orders": [
+    "SZC14388"
+  ],
+  "council_districts": [
+    14
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 8096,
+    "title": "Soto Street Primary Sewer Rehabilitation",
+    "project_number": "C1078",
+    "program": "Sewers",
+    "phase": "Pre-Design",
+    "cost": "$23,116,115.00",
+    "funding": "Sewer Construction and Maintenance Fund",
+    "council_districts": [
+      14
+    ],
+    "construction_start": "2029-05-02",
+    "construction_end": "2031-04-30",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=8096",
+    "listed": true,
+    "work_order": "SZC14388",
+    "work_order_status": "Active",
+    "contractor": null,
+    "address": null,
+    "neighborhood_councils": [
+      "Boyle Heights NC"
+    ],
+    "scope": "The project will rehabilitate approximately 5,616 linear feet of existing circular sewers in the Boyle Heights Primary Sewer Basin. The alignment of this sewer from the northern end to the southern end is as follows: MH 515-14-089 east of the intersection of Whittier Blvd and Mott St to MH 538-10-013 north of the intersection of Soto St and the Los Angeles River. Project Inventory Characteristics: The project scope shall include, but not limited to: cleaning the host pipe, removing fallen bricks and other debris, preparing the sewer for CIPP liner installation, rehabilitating existing maintenance holes and junction structures, reactivating existing sewer nodes and existing house connection sewers, and upsizing 30 maintenance hole frame and covers. Additionally, sewer bypassing, traffic control, and odor control will be implemented during construction.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

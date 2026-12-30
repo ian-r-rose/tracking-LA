@@ -1,0 +1,37 @@
+{
+  "id": "uprs-7948",
+  "title": "Radford Avenue Bridge Over The Los Angeles River Repairs",
+  "work_orders": [
+    "E1909017"
+  ],
+  "council_districts": [
+    4
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 7948,
+    "title": "Radford Avenue Bridge Over The Los Angeles River Repairs",
+    "project_number": "XX14",
+    "program": "Bridges, Sidewalks and Streets",
+    "phase": "Design",
+    "cost": "$1,900,000.00",
+    "funding": "Gas Tax Fund",
+    "council_districts": [
+      4
+    ],
+    "construction_start": "2028-04-02",
+    "construction_end": "2028-11-30",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=7948",
+    "listed": true,
+    "work_order": "E1909017",
+    "work_order_status": "Active",
+    "contractor": null,
+    "address": "Radford Avenue and Valleyheart Drive",
+    "neighborhood_councils": [
+      "1-No NC Established"
+    ],
+    "scope": "This project proposes to construct curb ramps, sidewalk, curb, gutter, concrete barrier, railing, and repair the asphalt concrete pavement to the Radford Ave Bridge which spans over the Los Angeles River. Possible root pruning or tree removal is warranted. Scope of work is detailed below: 1. Construct 3 access ramps 2. Reconstruct both concrete sidewalks on the east and west side of the bridge/connecting roadway within the project limits 3. Remove and replace concrete curb and gutter at bridge/connecting roadway within the project limits 4. Replace the bridge barrier to Caltrans standard concrete barrier with tubular hand railing 6. Reconstruct the bridge approach slabs 7. Replace the asphalt concrete pavement. 8. Replace the damaged wooden railing at the end of the Bridge's northwest corner",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

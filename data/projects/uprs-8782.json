@@ -1,0 +1,33 @@
+{
+  "id": "uprs-8782",
+  "title": "Mt. Lee Drive (1000-ft from Mulholland Hwy) Bulkhead",
+  "work_orders": [],
+  "council_districts": [
+    4
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 8782,
+    "title": "Mt. Lee Drive (1000-ft from Mulholland Hwy) Bulkhead",
+    "project_number": "M1264",
+    "program": "Bridges, Sidewalks and Streets",
+    "phase": "Pre-Design",
+    "cost": "$473,000.00",
+    "funding": "Road Rehabilitation and Maintenance Fund",
+    "council_districts": [
+      4
+    ],
+    "construction_start": "2027-12-02",
+    "construction_end": "2028-06-01",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=8782",
+    "listed": true,
+    "contractor": null,
+    "address": "Mt Lee Drive",
+    "neighborhood_councils": [
+      "Atwater Village NC"
+    ],
+    "scope": "This project installs a new steel pile and pre-cast concrete lagging bulkhead approximately 32-ft long, 7.5-ft high to restore lateral support to the roadway.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

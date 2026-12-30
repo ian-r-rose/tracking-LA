@@ -1,0 +1,55 @@
+{
+  "id": "uprs-6147",
+  "title": "HSIP-Cycle 7: 23 RRFB and 1 HAWK Citywide Formerly (28 RRFB Citywide)",
+  "work_orders": [
+    "E1908266"
+  ],
+  "council_districts": [
+    1,
+    2,
+    4,
+    6,
+    8,
+    9,
+    11,
+    13,
+    14,
+    15
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 6147,
+    "title": "HSIP-Cycle 7: 23 RRFB and 1 HAWK Citywide Formerly (28 RRFB Citywide)",
+    "project_number": "M891",
+    "program": "Bridges, Sidewalks and Streets",
+    "phase": "Construction",
+    "cost": "$6,500,385.00",
+    "funding": "Highway Safety Improvement Program, Capital and Technology Improvement Expenditure Pro",
+    "council_districts": [
+      1,
+      2,
+      4,
+      6,
+      8,
+      9,
+      11,
+      13,
+      14,
+      15
+    ],
+    "construction_start": "2022-04-30",
+    "construction_end": "2027-03-31",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=6147",
+    "listed": true,
+    "work_order": "E1908266",
+    "work_order_status": "Active",
+    "contractor": "Crosstown Electrical & Data, Inc.",
+    "address": "varioius citywide",
+    "neighborhood_councils": [
+      "Varies"
+    ],
+    "scope": "Construction at multiple locations with RRFB's, access ramp upgrades, median island improvements, and sign & striping modifications at 24 locations. CD 1: (Bonnie Brae St. and James M. Wood Blvd.), (Kenmore Ave. and Pico Blvd.), CD 2: (Clybourn Ave. and Riverside Dr.), CD 4: (Franklin Ave. and Kenmore Ave.) CD 5: (Mississippi Ave. and Westwood Blvd.) CD 6: (Stagg St. and Woodman Ave.) CD 8: (97th ST. and Avalon Blvd.), (106th St. and Avalon Blvd.), (10th Ave. and Florence Ave.), (71st ST. and Hoover St.) CD 9: (90th ST. and Avalon Blvd.), (38th St. and Broadway PL.) (50th ST. and Compton Ave.), (53rd ST. and Figueroa ST.), (27th ST. and Grand Ave.), (28th ST. and Grand Ave.), (46th ST. and Hooper Ave.), (52nd ST. and Compton Ave.), CD 8 & 9: (62nd ST. and Normandie Ave.)CD 11: (Grand View Ave., Meade PL. and Venice Blvd.) CD 13: (Fountain Ave. and Lyman PL.) CD 14: 1(4th ST. and Broadway,) (Fresno St. and Whittier Blvd.) CD 15: (105th ST. and Wilmington Ave.)",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

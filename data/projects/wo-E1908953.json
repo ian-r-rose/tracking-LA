@@ -1,0 +1,21 @@
+{
+  "id": "wo-E1908953",
+  "title": "LOS ANGELES RIVER BICYCLE PATH REPAIRS AT FERRARO ATHLETIC FIELDS",
+  "work_orders": [
+    "E1908953"
+  ],
+  "council_districts": [
+    4
+  ],
+  "first_seen": "2026-12-30",
+  "events": [
+    {
+      "id": "bpw-2026-01-21-2623-12",
+      "date": "2026-01-21",
+      "stage": "completed",
+      "text": "CONTRACT ACCEPTANCE – LOS ANGELES RIVER BICYCLE PATH REPAIRS AT FERRARO ATHLETIC FIELDS: ACCEPT this contract.",
+      "source": "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=22826",
+      "seen": "2026-12-30"
+    }
+  ]
+}

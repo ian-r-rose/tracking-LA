@@ -1,0 +1,35 @@
+{
+  "id": "uprs-6465",
+  "title": "Library Turf Reduction Program - Los Feliz Branch",
+  "work_orders": [
+    "E1908273"
+  ],
+  "council_districts": [
+    4
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 6465,
+    "title": "Library Turf Reduction Program - Los Feliz Branch",
+    "project_number": "G1048",
+    "program": "Municipal and Recreational Facilities",
+    "phase": "Construction",
+    "cost": "$30,674.00",
+    "funding": "Other",
+    "council_districts": [
+      4
+    ],
+    "construction_start": "2021-07-02",
+    "construction_end": "2027-07-31",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=6465",
+    "listed": true,
+    "work_order": "E1908273",
+    "work_order_status": "Active",
+    "contractor": "Department of General Services",
+    "address": "1874 Hillhurst Avenue Los Angeles, CA 90027",
+    "neighborhood_councils": [],
+    "scope": "This is one of the landscape improvements projects under the citywide Turf Reduction Program at various library facilities. The intent is to replace and install new draught-tolerant plant materials to achieve long-term sustainability, water conservation and lowered maintenance costs.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

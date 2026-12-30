@@ -1,0 +1,37 @@
+{
+  "id": "uprs-7957",
+  "title": "ESDR - 5211 Jefferson Blvd - SD",
+  "work_orders": [
+    "SZS11921"
+  ],
+  "council_districts": [
+    10
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 7957,
+    "title": "ESDR - 5211 Jefferson Blvd - SD",
+    "project_number": "J947",
+    "program": "Water Quality and Storm Water",
+    "phase": "Construction",
+    "cost": "$25,000.00",
+    "funding": "Stormwater Pollution Abatement Fund",
+    "council_districts": [
+      10
+    ],
+    "construction_start": "2023-06-01",
+    "construction_end": "2024-05-31",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=7957",
+    "listed": true,
+    "work_order": "SZS11921",
+    "work_order_status": "Active",
+    "contractor": "Ferreira Construction, Co., Inc",
+    "address": "5211 Jefferson Blvd",
+    "neighborhood_councils": [
+      "West Adams NC"
+    ],
+    "scope": "this Emergency Storm Drain Repair (ESDR) project will perform an initial investigation to assess the condition of the damaged 12-inch diameter storm drain make repairs or replacement as necessary. This is needed to prevent any possible personal injury.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

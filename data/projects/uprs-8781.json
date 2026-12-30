@@ -1,0 +1,35 @@
+{
+  "id": "uprs-8781",
+  "title": "Roxbury Road (8210) Bulkhead",
+  "work_orders": [
+    "E1909597"
+  ],
+  "council_districts": [
+    4
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 8781,
+    "title": "Roxbury Road (8210) Bulkhead",
+    "project_number": "M1263",
+    "program": "Bridges, Sidewalks and Streets",
+    "phase": "Pre-Design",
+    "cost": "$362,000.00",
+    "funding": "Road Rehabilitation and Maintenance Fund",
+    "council_districts": [
+      4
+    ],
+    "construction_start": "2027-11-02",
+    "construction_end": "2028-05-01",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=8781",
+    "listed": true,
+    "work_order": "E1909597",
+    "work_order_status": "Active",
+    "contractor": null,
+    "address": "8210 Roxbury Road",
+    "neighborhood_councils": [],
+    "scope": "This project installs a new buried bulkhead with a gradebeam approximately 16-ft long, 4.5-ft high to restore lateral support to the roadway.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

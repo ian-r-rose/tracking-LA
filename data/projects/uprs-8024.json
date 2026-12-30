@@ -1,0 +1,37 @@
+{
+  "id": "uprs-8024",
+  "title": "ESDR - Jefferson & Redondo Blvd - RCP",
+  "work_orders": [
+    "SZS11922"
+  ],
+  "council_districts": [
+    10
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 8024,
+    "title": "ESDR - Jefferson & Redondo Blvd - RCP",
+    "project_number": "J948",
+    "program": "Water Quality and Storm Water",
+    "phase": "Construction",
+    "cost": "$107,000.00",
+    "funding": "Stormwater Pollution Abatement Fund",
+    "council_districts": [
+      10
+    ],
+    "construction_start": "2023-07-11",
+    "construction_end": "2024-05-31",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=8024",
+    "listed": true,
+    "work_order": "SZS11922",
+    "work_order_status": "Active",
+    "contractor": "Vasilj, Inc",
+    "address": "Jefferson & Redondo Blvd",
+    "neighborhood_councils": [
+      "West Adams NC"
+    ],
+    "scope": "this Emergency Storm Drain Repair (ESDR) project will perform repairs to the existing damaged 12-inch diameter reinforced concrete pipe (RCP) and restore a portion of the street that has settled near the intersection of Jefferson Blvd and Redondo Blvd. This is needed to prevent any possible personal injury.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

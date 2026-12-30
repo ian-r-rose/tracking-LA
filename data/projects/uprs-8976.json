@@ -1,0 +1,35 @@
+{
+  "id": "uprs-8976",
+  "title": "ESDR - 4916 W Edgewood Place-CB",
+  "work_orders": [
+    "SZS12170"
+  ],
+  "council_districts": [
+    10
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 8976,
+    "title": "ESDR - 4916 W Edgewood Place-CB",
+    "project_number": "J1202",
+    "program": "Water Quality and Storm Water",
+    "phase": "Construction",
+    "cost": "$25,000.00",
+    "funding": "Stormwater Pollution Abatement Fund",
+    "council_districts": [
+      10
+    ],
+    "construction_start": "2026-11-02",
+    "construction_end": "2027-11-02",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=8976",
+    "listed": true,
+    "work_order": "SZS12170",
+    "work_order_status": "Active",
+    "contractor": "Tomovich & Associates",
+    "address": "4916 W Edgewood Pl",
+    "neighborhood_councils": [],
+    "scope": "Access the existing catch basin and repair as necessary.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

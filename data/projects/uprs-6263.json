@@ -1,0 +1,37 @@
+{
+  "id": "uprs-6263",
+  "title": "NOS Rehab Unit 25 - Olive Ave & Lakeside Dr to Gaylord Dr",
+  "work_orders": [
+    "SZC14545"
+  ],
+  "council_districts": [
+    4
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 6263,
+    "title": "NOS Rehab Unit 25 - Olive Ave & Lakeside Dr to Gaylord Dr",
+    "project_number": "C964",
+    "program": "Sewers",
+    "phase": "Pre-Design",
+    "cost": "$27,455,010.00",
+    "funding": "Sewer Construction and Maintenance Fund",
+    "council_districts": [
+      4
+    ],
+    "construction_start": "2030-02-02",
+    "construction_end": "2032-07-30",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=6263",
+    "listed": true,
+    "work_order": "SZC14545",
+    "work_order_status": "Active",
+    "contractor": null,
+    "address": null,
+    "neighborhood_councils": [
+      "Los Feliz NC"
+    ],
+    "scope": "This project will rehabilitate portions of the existing North Outfall Sewer (NOS) between Olive Avenue/Lakeside Drive and Gaylord Drive. These portions of the existing NOS are approximately 3,863 LF comprising: 1,877 feet of 36-inch (Semi-Elliptical) and 1,986 feet of 42-inch (Semi-Elliptical) reinforced concrete tiled-lined sewer. Work includes the replacement or rehabilitation construction of maintenance holes; cleaning the pipes by removing fallen tiles, debris and other obstructions; preparation of the NOS interior for the liner installation; sewer bypasses; odor and traffic control; (and reinstatement of existing house connections).",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

@@ -1,0 +1,35 @@
+{
+  "id": "uprs-7910",
+  "title": "405 Figueroa St (PP 609)",
+  "work_orders": [
+    "SZS11839"
+  ],
+  "council_districts": [
+    14
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 7910,
+    "title": "405 Figueroa St (PP 609)",
+    "project_number": "J865",
+    "program": "Water Quality and Storm Water",
+    "phase": "Construction",
+    "cost": "$25,000.00",
+    "funding": "Stormwater Pollution Abatement Fund",
+    "council_districts": [
+      14
+    ],
+    "construction_start": "2021-06-10",
+    "construction_end": "2024-05-31",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=7910",
+    "listed": true,
+    "work_order": "SZS11839",
+    "work_order_status": "Active",
+    "contractor": "Ferreira Construction, Co., Inc",
+    "address": "405 Figueroa St",
+    "neighborhood_councils": [],
+    "scope": "This Emergency Storm Drain Repair (ESDR) project will assess and raise two Maintenance Hole (MH) frame & covers and one electrical box frame & cover associated with the Pumping Plant 609 that has been paved over during street resurfacing. The project is located near the intersection of Figueroa St & 4th St.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

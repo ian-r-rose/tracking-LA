@@ -1,0 +1,35 @@
+{
+  "id": "uprs-7929",
+  "title": "LA River Way - San Fernando Valley Completion Project (Whitsett to Lankershim)",
+  "work_orders": [
+    "E1909428"
+  ],
+  "council_districts": [
+    4
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 7929,
+    "title": "LA River Way - San Fernando Valley Completion Project (Whitsett to Lankershim)",
+    "project_number": "G1211",
+    "program": "Water Quality and Storm Water",
+    "phase": "Pre-Design",
+    "cost": "$42,001,898.00",
+    "funding": "Active Transportation Program",
+    "council_districts": [
+      4
+    ],
+    "construction_start": "2031-06-02",
+    "construction_end": "2034-06-01",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=7929",
+    "listed": true,
+    "work_order": "E1909428",
+    "work_order_status": "Active",
+    "contractor": null,
+    "address": "LA River from Whitsett to Lankershim",
+    "neighborhood_councils": [],
+    "scope": "Construction of approximately 3.2 miles of Class I bike path and pedestrian path along the LA River through Whitsett Avenue to Lankershim Boulevard in the East San Fernando Valley (CD4). The scope of the project also includes landscaping, lighting, fencing, at grade street crossings, two new bridges, and on-street bicycle connections to the LA River.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

@@ -3,6 +3,8 @@ they record only what the sources said (and what extraction made of it).
 
 data/digested.csv has a row per item (decision_recorded empty) and a row per decision
 on an item (its outcome's `recorded` date, so a later decision on the same item is new).
+A report back's row has its request id and the report's date; a capital project's event
+(tracking_la.projects) has "project:<event id>" and "event".
 """
 
 import csv

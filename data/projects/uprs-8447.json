@@ -1,0 +1,35 @@
+{
+  "id": "uprs-8447",
+  "title": "ESDR - 2201 E Washington Blvd",
+  "work_orders": [
+    "SZS12020"
+  ],
+  "council_districts": [
+    14
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 8447,
+    "title": "ESDR - 2201 E Washington Blvd",
+    "project_number": "J1050",
+    "program": "Water Quality and Storm Water",
+    "phase": "Construction",
+    "cost": "$37,000.00",
+    "funding": "Stormwater Pollution Abatement Fund",
+    "council_districts": [
+      14
+    ],
+    "construction_start": "2024-10-17",
+    "construction_end": "2026-01-16",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=8447",
+    "listed": true,
+    "work_order": "SZS12020",
+    "work_order_status": "Active",
+    "contractor": "Mike Bubalo Const.",
+    "address": "2201 E Washington Blvd",
+    "neighborhood_councils": [],
+    "scope": "This Emergency Storm Drain Repair (ESDR) project will perform an initial investigation to assess the cover and opening of the catch basin and make repairs or replacement as necessary. This is needed to prevent any possible personal injury.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

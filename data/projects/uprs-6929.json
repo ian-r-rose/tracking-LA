@@ -1,0 +1,50 @@
+{
+  "id": "uprs-6929",
+  "title": "Chandler Cycletrack Gap Closure",
+  "work_orders": [
+    "E1908850"
+  ],
+  "council_districts": [
+    2,
+    4
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 6929,
+    "title": "Chandler Cycletrack Gap Closure",
+    "project_number": "M1072",
+    "program": "Bridges, Sidewalks and Streets",
+    "phase": "Construction",
+    "cost": "$7,504,884.00",
+    "funding": "Local Transportation Fund, State Fund, Congestion Mitigation and Air Quality",
+    "council_districts": [
+      2,
+      4
+    ],
+    "construction_start": "2026-01-07",
+    "construction_end": "2027-08-31",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=6929",
+    "listed": true,
+    "work_order": "E1908850",
+    "work_order_status": "Active",
+    "contractor": "Environmental Construction, Inc.",
+    "address": "Chandler and Leghorn Ave",
+    "neighborhood_councils": [
+      "Mid-Town North Hollywood NC",
+      "Valley Village"
+    ],
+    "scope": "This project will construct a low-stress bikeway connection to close 3.1 mile gap between Orange Line and Chandler Bike paths. This project will remove existing small wedge islands, restrip street parking, and add transit islands.",
+    "page_read": "2026-12-30"
+  },
+  "events": [
+    {
+      "id": "bpw-2026-01-05-2617-6",
+      "date": "2026-01-05",
+      "stage": "awarded",
+      "text": "CONTRACT AWARD – ENVIRONMENTAL CONSTRUCTION, INC. (ENVIRONMENTAL): DECLARE Environmental, first low bidder, to be the lowest responsive, responsible bidder, and AWARD Environmental a contract for the Chandler Boulevard Cycletrack Gap Closure - (2nd Re-Bid), Federal ID No. CML-5006(904) for $6,822,621.69",
+      "source": "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=22708",
+      "amount": "$6,822,621.69",
+      "seen": "2026-12-30"
+    }
+  ]
+}

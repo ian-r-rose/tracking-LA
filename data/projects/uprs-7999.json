@@ -1,0 +1,38 @@
+{
+  "id": "uprs-7999",
+  "title": "WRD Rehab Unit 1A - San Vicente to Venice",
+  "work_orders": [
+    "SZC14381"
+  ],
+  "council_districts": [
+    10
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 7999,
+    "title": "WRD Rehab Unit 1A - San Vicente to Venice",
+    "project_number": "C1072",
+    "program": "Sewers",
+    "phase": "Design",
+    "cost": "$15,593,000.00",
+    "funding": "Sewer Construction and Maintenance Fund",
+    "council_districts": [
+      10
+    ],
+    "construction_start": "2027-11-07",
+    "construction_end": "2030-01-31",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=7999",
+    "listed": true,
+    "work_order": "SZC14381",
+    "work_order_status": "Active",
+    "contractor": null,
+    "address": "San Vicente to Venice Blvd",
+    "neighborhood_councils": [
+      "Mid City NC",
+      "Olympic Park NC"
+    ],
+    "scope": "The project will rehabilitate approx. 2,207 LF of existing 42-inch Diameter tile lined reinforced concrete sewer pipe in the Wilshire Primary Sewer Basin (PSB). The Project is located within Westlake Relief Drain (WRD) Unit 1A limits of the Wilshire PSB. The sewer alignment runs between San Vicente Blvd and Venice Blvd, starting at Maintenance hole (MH) 517-05-118 and ending at structure 518-08-242. The project scope includes: cleaning pipes by removing debris and other obstructions, conducting CCTV inspections, preparing the sewer interior for liner installation, rehabilitating existing MH covers, installing temporary access structures, reinstating other sewer connections to the sewer, rehabilitation of junction structure, and performing temporary trench resurfacing. Additionally, sewer bypass system, traffic control, and odor control will be implemented during construction.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

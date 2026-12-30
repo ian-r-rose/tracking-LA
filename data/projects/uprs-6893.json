@@ -1,0 +1,46 @@
+{
+  "id": "uprs-6893",
+  "title": "Olympic Gateway Project",
+  "work_orders": [
+    "E1908832"
+  ],
+  "council_districts": [
+    10
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 6893,
+    "title": "Olympic Gateway Project",
+    "project_number": "M1069",
+    "program": "Bridges, Sidewalks and Streets",
+    "phase": "Construction",
+    "cost": "$3,630,933.00",
+    "funding": "Community Redevelopment Agency, Quimby",
+    "council_districts": [
+      10
+    ],
+    "construction_start": "2026-03-02",
+    "construction_end": "2028-02-28",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=6893",
+    "listed": true,
+    "work_order": "E1908832",
+    "work_order_status": "Active",
+    "contractor": null,
+    "address": "W Olympic Blvd & S Normandie Ave",
+    "neighborhood_councils": [
+      "Wilshire Center-KoreaTown NC"
+    ],
+    "scope": "Proposed an award-winning design of a twisting cable connecting between two 50-feet pole structures at the intersection of Normandie Avenue and Olympic Boulevard. To accommodate the new footings, we will reconstruction portion of the street, curb & gutter, sidewalk and utilities relocation. ADA curb ramps are pending to be added in the scope of work.",
+    "page_read": "2026-12-30"
+  },
+  "events": [
+    {
+      "id": "bpw-2026-12-18-2928-7",
+      "date": "2026-12-18",
+      "stage": "budget or contract change",
+      "text": "AMENDMENT NO. 1 – SUPPLEMENTAL AGREEMENT NO. 1 TO AGREEMENT NO. C-142056 – OLYMPIC GATEWAY PROJECT: APPROVE and FORWARD this report with transmittals to the Mayor requesting the following:",
+      "source": "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=25813",
+      "seen": "2026-12-30"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "uprs-6562",
+  "title": "Degnan Blvd Street Improvement Project",
+  "work_orders": [
+    "E1908395"
+  ],
+  "council_districts": [
+    10
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 6562,
+    "title": "Degnan Blvd Street Improvement Project",
+    "project_number": "M1009",
+    "program": "Bridges, Sidewalks and Streets",
+    "phase": "Construction",
+    "cost": "$4,646,188.00",
+    "funding": "Community Redevelopment Agency, Other, Measure M Local Return Fund, Capital and Technology Improvement Expenditure Pro",
+    "council_districts": [
+      10
+    ],
+    "construction_start": "2020-11-30",
+    "construction_end": "2026-08-31",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=6562",
+    "listed": true,
+    "work_order": "E1908395",
+    "work_order_status": "Active",
+    "contractor": "Various GSD Vendors",
+    "address": "Degnan Bl & 43rd St",
+    "neighborhood_councils": [
+      "Empowerment Congress West Area NDC"
+    ],
+    "scope": "Civil Scope: This project will provide for street improvements and reconstruction of the east and west sidewalks along Degnan Blvd between 43rd St and 43rd Pl. Additional scope along North sidewalk/parkway of 43rd Pl between Leimert Blvd and Crenshaw Blvd. Architectural Scope: Additional proposed design elements to highlight the cultural and historical significance of the Leimert Park Village include metal plaques that will be inset into the sidewalks to replace existing deteriorated plaques, sidewalk repair, curb & gutter reconstruction and replacement of deteriorated and damaged concrete pavement.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

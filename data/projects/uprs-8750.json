@@ -1,0 +1,35 @@
+{
+  "id": "uprs-8750",
+  "title": "Costello Pool & Bathhouse Replacement 2026",
+  "work_orders": [
+    "E1909561"
+  ],
+  "council_districts": [
+    14
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 8750,
+    "title": "Costello Pool & Bathhouse Replacement 2026",
+    "project_number": "G1314",
+    "program": "Municipal and Recreational Facilities",
+    "phase": "Pre-Design",
+    "cost": "$15,000,000.00",
+    "funding": "Quimby, Recreation and Parks Fund 302",
+    "council_districts": [
+      14
+    ],
+    "construction_start": "2028-01-04",
+    "construction_end": "2029-07-05",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=8750",
+    "listed": true,
+    "work_order": "E1909561",
+    "work_order_status": "Active",
+    "contractor": null,
+    "address": "3121 E. Olympic Blvd., Los Angeles, CA 90023",
+    "neighborhood_councils": [],
+    "scope": "Design and Construction of a swimming pool and bathhouse including demolition of existing pool and bathhouse, installation of heat pump for the pool, splash pad, and site and parking improvements.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

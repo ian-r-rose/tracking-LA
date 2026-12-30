@@ -1,0 +1,35 @@
+{
+  "id": "uprs-8461",
+  "title": "ESDR - 3rd and Berendo-SD",
+  "work_orders": [
+    "SZS12031"
+  ],
+  "council_districts": [
+    10
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 8461,
+    "title": "ESDR - 3rd and Berendo-SD",
+    "project_number": "J1062",
+    "program": "Water Quality and Storm Water",
+    "phase": "Construction",
+    "cost": "$68,000.00",
+    "funding": "Stormwater Pollution Abatement Fund",
+    "council_districts": [
+      10
+    ],
+    "construction_start": "2024-10-04",
+    "construction_end": "2026-01-03",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=8461",
+    "listed": true,
+    "work_order": "SZS12031",
+    "work_order_status": "Active",
+    "contractor": "Steve Bubalo Const. Co.",
+    "address": "3600 3d Street",
+    "neighborhood_councils": [],
+    "scope": "This Emergency Storm Drain Repair (ESDR) project will perform an initial investigation to assess the storm drain and make repairs or replacement as necessary. This is needed to prevent any possible personal injury.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

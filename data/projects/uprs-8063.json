@@ -1,0 +1,35 @@
+{
+  "id": "uprs-8063",
+  "title": "AHSC Round 6 - Grandview Apartments STI & TRA Improvements",
+  "work_orders": [
+    "E1909413"
+  ],
+  "council_districts": [
+    1
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 8063,
+    "title": "AHSC Round 6 - Grandview Apartments STI & TRA Improvements",
+    "project_number": "M1202",
+    "program": "Bridges, Sidewalks and Streets",
+    "phase": "Pre-Design",
+    "cost": "$2,276,973.00",
+    "funding": "",
+    "council_districts": [
+      1
+    ],
+    "construction_start": "2028-06-29",
+    "construction_end": "2029-08-28",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=8063",
+    "listed": true,
+    "work_order": "E1909413",
+    "work_order_status": "Active",
+    "contractor": null,
+    "address": "714-760 S Grandview ST & various locations",
+    "neighborhood_councils": [],
+    "scope": "This project is part of the Affordable Housing and Sustainable Communities (AHSC) State grant, Round 6. The project will provide Sustainable Transportation Infrastructure (STI) and Transit Related Amenities (TRA) within a half mile radius of the affordable housing located at 714-760 S Grand View St., 90057. Improvements will include sidewalk repairs, curb extensions, curb ramps, crosswalks, Pedestrian Refuge Island, HAWK pedestrian warning beacons, rapid rectangular flashing beacon, speed feedback signs, street tree planting and lighting upgrades.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

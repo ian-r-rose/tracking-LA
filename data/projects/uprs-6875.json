@@ -1,0 +1,67 @@
+{
+  "id": "uprs-6875",
+  "title": "ATP Cycle 4: Alexandria Avenue ES Neighborhood Safety Improvements Project",
+  "work_orders": [
+    "E1908534"
+  ],
+  "council_districts": [
+    10,
+    13
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 6875,
+    "title": "ATP Cycle 4: Alexandria Avenue ES Neighborhood Safety Improvements Project",
+    "project_number": "M1068",
+    "program": "Bridges, Sidewalks and Streets",
+    "phase": "Bid & Award",
+    "cost": "$5,600,000.00",
+    "funding": "Proposition C, Active Transportation Program",
+    "council_districts": [
+      10,
+      13
+    ],
+    "construction_start": "2027-01-01",
+    "construction_end": "2028-10-31",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=6875",
+    "listed": true,
+    "work_order": "E1908534",
+    "work_order_status": "Active",
+    "contractor": null,
+    "address": "Various areas around Alexandria Elementary School",
+    "neighborhood_councils": [
+      "Wilshire Center-KoreaTown NC"
+    ],
+    "scope": "This project will implement complete street treatments which includes bicycle facilities, curb extensions, upgrade curb ramps to ADA standards, pedestrian refuge islands, landscaped median island, pedestrian lighting, continental crosswalks, signal and striping modifications, and tree planting/landscaping.",
+    "page_read": "2026-12-30"
+  },
+  "events": [
+    {
+      "id": "bpw-2026-04-17-2708-1",
+      "date": "2026-04-17",
+      "stage": "advertised",
+      "text": "Specifications adopted; bids invited for ATP Cycle 4: Alexandria Avenue ES Neighborhood Safety Improvements Project, estimate $5,954,840; bids due Wednesday, May 27, 2026",
+      "source": "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=23638",
+      "amount": "$5,954,840",
+      "seen": "2026-12-30"
+    },
+    {
+      "id": "bpw-2026-05-27-2725-2",
+      "date": "2026-05-27",
+      "stage": "bids received",
+      "text": "Bids received for ATP Cycle 4: Alexandria Avenue ES Neighborhood Safety Improvements Project, estimate $5,954,840",
+      "source": "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=24049",
+      "amount": "$5,954,840",
+      "seen": "2026-12-30"
+    },
+    {
+      "id": "bpw-2026-12-02-2902-3",
+      "date": "2026-12-02",
+      "stage": "awarded",
+      "text": "CONTRACT AWARD – TORO ENTERPRISES, INC. (TORO): DECLARE Toro, first low bidder, to be the lowest responsive, responsible bidder, and AWARD Toro a contract for the Active Transportation Program Cycle 4: Alexandria Avenue Elementary School Neighborhood Safety Improvements Project for $5,468,295",
+      "source": "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=25550",
+      "amount": "$5,468,295",
+      "seen": "2026-12-30"
+    }
+  ]
+}

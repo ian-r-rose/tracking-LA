@@ -1,0 +1,22 @@
+{
+  "id": "wo-SZC14484",
+  "title": "CONSTRUCTION BUDGET AND AWARD PROJECT – EMERGENCY SEWER REPAIR (ESR) MAIN STREET (300 SOUTH BLOCK) PROJECT",
+  "work_orders": [
+    "SZC14484"
+  ],
+  "council_districts": [
+    14
+  ],
+  "first_seen": "2026-12-30",
+  "events": [
+    {
+      "id": "bpw-2026-08-12-2806-17",
+      "date": "2026-08-12",
+      "stage": "awarded",
+      "text": "CONSTRUCTION BUDGET AND AWARD PROJECT – EMERGENCY SEWER REPAIR (ESR) MAIN STREET (300 SOUTH BLOCK) PROJECT: AUTHORIZE a construction budget of $2,772,051 including contingency, for the ESR Main Street (300 South Block) Project;",
+      "source": "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=24618",
+      "amount": "$2,772,051",
+      "seen": "2026-12-30"
+    }
+  ]
+}

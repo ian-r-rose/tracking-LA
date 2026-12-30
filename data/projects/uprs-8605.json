@@ -1,0 +1,35 @@
+{
+  "id": "uprs-8605",
+  "title": "Hollywood Walk of Fame Retractable Bollards",
+  "work_orders": [
+    "E1909490"
+  ],
+  "council_districts": [
+    13
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 8605,
+    "title": "Hollywood Walk of Fame Retractable Bollards",
+    "project_number": "M2406",
+    "program": "Bridges, Sidewalks and Streets",
+    "phase": "Construction",
+    "cost": "$1,582,764.00",
+    "funding": "",
+    "council_districts": [
+      13
+    ],
+    "construction_start": "2025-09-15",
+    "construction_end": "2026-12-30",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=8605",
+    "listed": true,
+    "work_order": "E1909490",
+    "work_order_status": "Active",
+    "contractor": null,
+    "address": "Hollywood and Orange (Various Locations)",
+    "neighborhood_councils": [],
+    "scope": "The Hollywood Walk of Fame Retractable Bollards Project will install retractable bollards at designated locations along Hollywood Boulevard to enhance pedestrian safety during public events held near Orange Drive and Highland Avenue. Additional locations under consideration include segments of Hollywood Boulevard between Cahuenga Boulevard and Vine Street. The project aims to improve crowd management, restrict unauthorized vehicle access during events, and provide a safer pedestrian environment within the project limits.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

@@ -1,0 +1,40 @@
+{
+  "id": "uprs-6717",
+  "title": "CBD Sewer Rehab Units 13 & 14 - Griffith to Grand",
+  "work_orders": [
+    "SZC13942"
+  ],
+  "council_districts": [
+    9,
+    14
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 6717,
+    "title": "CBD Sewer Rehab Units 13 & 14 - Griffith to Grand",
+    "project_number": "C1014",
+    "program": "Sewers",
+    "phase": "Construction",
+    "cost": "$44,518,157.00",
+    "funding": "Sewer Construction and Maintenance Fund",
+    "council_districts": [
+      9,
+      14
+    ],
+    "construction_start": "2024-09-04",
+    "construction_end": "2029-01-31",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=6717",
+    "listed": true,
+    "work_order": "SZC13942",
+    "work_order_status": "Active",
+    "contractor": "Spiniello Companies",
+    "address": null,
+    "neighborhood_councils": [
+      "Downtown Los Angeles NC",
+      "Sout Central NC"
+    ],
+    "scope": "This project will rehabilitate approximately 5,766 linear reach feet of existing 40-inch, 45-inch, 48-inch circular brick sewers, 30-inch brick concrete sewers, and 24-inch VCP sewers. The alignment of this reach from northern to the southern end: From the Griffith Avenue & 18th St intersection, to E. Washington Boulevard e/o Griffith Avenue, then ending on Washington Boulevard and Grand Ave. The scope of work also includes sewer rehabilitation on Maple Ave. between Washington Blvd. and 18th St.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

@@ -1,0 +1,35 @@
+{
+  "id": "uprs-8596",
+  "title": "Taylor Yard Bikeway/Pedestrian Bridge Off-Site Mitigation at Rio De Los Angeles State Park",
+  "work_orders": [
+    "E1909559"
+  ],
+  "council_districts": [
+    1
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 8596,
+    "title": "Taylor Yard Bikeway/Pedestrian Bridge Off-Site Mitigation at Rio De Los Angeles State Park",
+    "project_number": "X186",
+    "program": "Bridges, Sidewalks and Streets",
+    "phase": "Design",
+    "cost": "$369,222.00",
+    "funding": "",
+    "council_districts": [
+      1
+    ],
+    "construction_start": "2028-01-13",
+    "construction_end": "2028-04-12",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=8596",
+    "listed": true,
+    "work_order": "E1909559",
+    "work_order_status": "Active",
+    "contractor": null,
+    "address": "1900 W San Fernando Road",
+    "neighborhood_councils": [],
+    "scope": "The habitat restoration project will provide off-site mitigation as partial compensation for habitat impacts associated with the Taylor Yard Bridge project, located approximately 0.25 miles south of the mitigation site. The mitigation area consists of two separate polygons within the 3-acre Rio De Los Angeles State Park graded swale: a north polygon of 0.47 acres and a south polygon of 0.12 acres.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

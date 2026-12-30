@@ -1,0 +1,35 @@
+{
+  "id": "uprs-8354",
+  "title": "NOS Rehab Unit 35-Transportation Project",
+  "work_orders": [
+    "E1909436"
+  ],
+  "council_districts": [
+    4
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 8354,
+    "title": "NOS Rehab Unit 35-Transportation Project",
+    "project_number": "C1080",
+    "program": "Sewers",
+    "phase": "Construction",
+    "cost": "$367,791.00",
+    "funding": "",
+    "council_districts": [
+      4
+    ],
+    "construction_start": "2023-07-29",
+    "construction_end": "2027-09-30",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=8354",
+    "listed": true,
+    "work_order": "E1909436",
+    "work_order_status": "Active",
+    "contractor": null,
+    "address": null,
+    "neighborhood_councils": [],
+    "scope": "This project involves the non-SCM component of the NOS Rehab Unit 35 (W.O.SZC13461) project to track the costs separately to avoid including these costs in billings for SCM-related items to the Contract Agencies. Per Council District 04 request-the scope shall include restoration of crosswalk, striping, curb ramp reconstruction, and rapid flashing beacon installation along Magnolia Blvd, from Sepulveda Blvd to Van Nuys Blvd. The construction cost shall be funded through CTIEP SB1 funding 59V/50AZCS.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

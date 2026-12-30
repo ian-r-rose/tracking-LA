@@ -1,0 +1,37 @@
+{
+  "id": "uprs-6510",
+  "title": "LAGWRP AWPDF & Riverway",
+  "work_orders": [
+    "SZL11238"
+  ],
+  "council_districts": [
+    13
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 6510,
+    "title": "LAGWRP AWPDF & Riverway",
+    "project_number": "4210",
+    "program": "Water Reclamation Plants",
+    "phase": "Design",
+    "cost": "$36,446,000.00",
+    "funding": "Sewer Construction and Maintenance Fund",
+    "council_districts": [
+      13
+    ],
+    "construction_start": "2030-11-11",
+    "construction_end": "2033-05-18",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=6510",
+    "listed": true,
+    "work_order": "SZL11238",
+    "work_order_status": "Active",
+    "contractor": null,
+    "address": "4600 Colorado Blvd, Los Angeles, CA 90039",
+    "neighborhood_councils": [
+      "Atwater Village NC"
+    ],
+    "scope": "LAGWRP Advanced Water Purification Demonstration Facility Project include: 1. Advanced Water Purification Facility (AWPF); O3-BAC-MF-RO-UV AOP a. AWPF design capacity: 125 GPM. 2. Water Features 3. Landscaping and Lighting",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

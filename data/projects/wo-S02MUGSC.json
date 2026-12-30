@@ -1,0 +1,22 @@
+{
+  "id": "wo-S02MUGSC",
+  "title": "AWARD AND EXECUTE SOLE SOURCE CONTRACT – NORD ENGINEERING U.S.A., INC. (NORD)",
+  "work_orders": [
+    "S02MUGSC"
+  ],
+  "council_districts": [
+    7,
+    14
+  ],
+  "first_seen": "2026-12-30",
+  "events": [
+    {
+      "id": "bpw-2026-12-07-2918-1",
+      "date": "2026-12-07",
+      "stage": "awarded",
+      "text": "AWARD AND EXECUTE SOLE SOURCE CONTRACT – NORD ENGINEERING U.S.A., INC. (NORD): AWARD AND EXECUTE SOLE SOURCE CONTRACT – NORD ENGINEERING U.S.A., INC. (NORD)",
+      "source": "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=25673",
+      "seen": "2026-12-30"
+    }
+  ]
+}

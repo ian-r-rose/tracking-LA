@@ -1,0 +1,45 @@
+{
+  "id": "uprs-6148",
+  "title": "HSIP-Cycle 7: 9 Left Turn Signal Modifications Formerly (17 Signal Modifications Citywide)",
+  "work_orders": [
+    "E1908304"
+  ],
+  "council_districts": [
+    2,
+    8,
+    9,
+    10,
+    11
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 6148,
+    "title": "HSIP-Cycle 7: 9 Left Turn Signal Modifications Formerly (17 Signal Modifications Citywide)",
+    "project_number": "M892",
+    "program": "Bridges, Sidewalks and Streets",
+    "phase": "Construction",
+    "cost": "$4,845,041.00",
+    "funding": "Highway Safety Improvement Program, Capital and Technology Improvement Expenditure Pro",
+    "council_districts": [
+      2,
+      8,
+      9,
+      10,
+      11
+    ],
+    "construction_start": "2022-04-29",
+    "construction_end": "2027-03-31",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=6148",
+    "listed": true,
+    "work_order": "E1908304",
+    "work_order_status": "Active",
+    "contractor": "Crosstown Electrical & Data, Inc.",
+    "address": "varioius citywide",
+    "neighborhood_councils": [
+      "Varies"
+    ],
+    "scope": "Install left turn phasing at multiple existing signalized intersections. Construction includes curb ramp upgrades. 9 locations. CD 2: (Coldwater Canyon Ave. and Victory Blvd.) CD 8: (Manchester Ave. and Normandie Ave.), (Manchester Ave. and Vermont Ave.), (Stocker St and Crenshaw Blvd.), (Figueroa St. and Imperial Highway), (Hoover St. and Manchester Ave.), CD 8 & 9: (Broadway and Manchester Ave.) CD 8 & 10: (Crenshaw Blvd. and Stocker St.) CD 11: (Centinela Ave. and Ocean Park Blvd.)",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

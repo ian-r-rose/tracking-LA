@@ -42,6 +42,12 @@ jobs:
         shell: bash  # with pipefail, so the exit status isn't tee's
         run: uv run tracking-la fetch --since 30 2>&1 | tee fetch.log
         continue-on-error: true
+      # Capital projects: BOE's UPRS reports, and the Board of Public Works items just
+      # fetched that name a project's Work Order.
+      - id: projects
+        shell: bash
+        run: uv run tracking-la projects 2>&1 | tee projects.log
+        continue-on-error: true
       - id: outcomes
         shell: bash
         run: uv run tracking-la outcomes --since 60 2>&1 | tee outcomes.log
@@ -52,9 +58,9 @@ jobs:
         continue-on-error: true
       # Each command reports its sources' failures itself; a crash of the whole command
       # reports nothing, so say so in the same form for the commit message and the routine.
-      - if: steps.fetch.outcome == 'failure' || steps.outcomes.outcome == 'failure' || steps.council-files.outcome == 'failure'
+      - if: steps.fetch.outcome == 'failure' || steps.projects.outcome == 'failure' || steps.outcomes.outcome == 'failure' || steps.council-files.outcome == 'failure'
         run: |
-          for log in fetch.log outcomes.log council-files.log; do
+          for log in fetch.log projects.log outcomes.log council-files.log; do
             if grep -q "^Traceback" "$log"; then
               echo "  failed: ${log%.log} crashed: $(tail -n 1 "$log")" >> "$log"
             fi
@@ -70,7 +76,7 @@ jobs:
             {
               echo "Fetch $(TZ=America/Los_Angeles date +%F)"
               echo
-              grep -h "failed:\|empty:\|fallback:\|waited:\|pending:\|challenged:" fetch.log outcomes.log council-files.log || true
+              grep -h "failed:\|empty:\|fallback:\|waited:\|pending:\|challenged:" fetch.log projects.log outcomes.log council-files.log || true
             } > msg.txt
             git commit -q -F msg.txt
             git push
@@ -95,7 +101,7 @@ jobs:
           elif [ -n "$number" ] && [ "$(gh issue view "$number" --json state --jq .state)" = OPEN ]; then
             gh issue close "$number" --comment "Every source read again on $(TZ=America/Los_Angeles date +%F)."
           fi
-      - if: steps.fetch.outcome == 'failure' || steps.outcomes.outcome == 'failure' || steps.council-files.outcome == 'failure'
+      - if: steps.fetch.outcome == 'failure' || steps.projects.outcome == 'failure' || steps.outcomes.outcome == 'failure' || steps.council-files.outcome == 'failure'
         run: |
-          grep -h "failed:" fetch.log outcomes.log council-files.log || true
+          grep -h "failed:" fetch.log projects.log outcomes.log council-files.log || true
           exit 1

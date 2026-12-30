@@ -1,0 +1,37 @@
+{
+  "id": "uprs-7911",
+  "title": "ESDR - 2020 N Beachwood Dr - F&C",
+  "work_orders": [
+    "SZS11906"
+  ],
+  "council_districts": [
+    4
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 7911,
+    "title": "ESDR - 2020 N Beachwood Dr - F&C",
+    "project_number": "J932",
+    "program": "Water Quality and Storm Water",
+    "phase": "Construction",
+    "cost": "$25,000.00",
+    "funding": "Stormwater Pollution Abatement Fund",
+    "council_districts": [
+      4
+    ],
+    "construction_start": "2023-03-10",
+    "construction_end": "2024-06-22",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=7911",
+    "listed": true,
+    "work_order": "SZS11906",
+    "work_order_status": "Active",
+    "contractor": "GRBCON Inc.",
+    "address": "2020 N Beachwood Drive",
+    "neighborhood_councils": [
+      "Hollywood United NC"
+    ],
+    "scope": "this Emergency Storm Drain Repair (ESDR) project will perform an initial investigation to assess the frame and cover of the existing unmarled maintenance hole and make repairs or replacement as necessary. This is needed to prevent any possible personal injury.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

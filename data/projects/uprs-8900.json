@@ -1,0 +1,35 @@
+{
+  "id": "uprs-8900",
+  "title": "ESDR - 2901 N La Castana Drive-CMP",
+  "work_orders": [
+    "SZS12121"
+  ],
+  "council_districts": [
+    4
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 8900,
+    "title": "ESDR - 2901 N La Castana Drive-CMP",
+    "project_number": "J1153",
+    "program": "Water Quality and Storm Water",
+    "phase": "Construction",
+    "cost": "$175,000.00",
+    "funding": "Stormwater Pollution Abatement Fund",
+    "council_districts": [
+      4
+    ],
+    "construction_start": "2025-12-30",
+    "construction_end": "2026-12-29",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=8900",
+    "listed": true,
+    "work_order": "SZS12121",
+    "work_order_status": "Active",
+    "contractor": "Williams Pipeline Contractors, Inc.",
+    "address": "2901 N LA CASTANA DR 90046",
+    "neighborhood_councils": [],
+    "scope": "The Contractor is directed to stabilize the site, remove and replace approximately 50 linear feet (LF) of existing 12-inch CMP and replace with new 12-inch SDR35, starting from the downstream maintenance hole (D/S MH) CLAMMS ID: 47003466161014 working upwards. Additionally, the Contractor is directed to structural line approximately 50 LF near the pool area to the upstream CB.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

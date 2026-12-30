@@ -1,0 +1,23 @@
+{
+  "id": "wo-E1909372",
+  "title": "Sidewalk Repair Program - Package No. 75: Library Facilities",
+  "work_orders": [
+    "E1909372"
+  ],
+  "council_districts": [
+    3,
+    10
+  ],
+  "first_seen": "2026-12-30",
+  "events": [
+    {
+      "id": "bpw-2026-02-25-2652-10",
+      "date": "2026-02-25",
+      "stage": "awarded",
+      "text": "CONTRACT AWARD – GERONIMO CONCRETE, INC. (GERONIMO): AUTHORIZE the President or two members of the Board to execute the contract after approval as-to-form has been obtained from the City Attorney.",
+      "source": "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=23137",
+      "amount": "$758,046.00",
+      "seen": "2026-12-30"
+    }
+  ]
+}

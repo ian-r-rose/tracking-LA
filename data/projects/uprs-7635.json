@@ -1,0 +1,37 @@
+{
+  "id": "uprs-7635",
+  "title": "MacArthur Park Signal Building Waterproofing",
+  "work_orders": [
+    "E1908958"
+  ],
+  "council_districts": [
+    1
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 7635,
+    "title": "MacArthur Park Signal Building Waterproofing",
+    "project_number": "K370",
+    "program": "Municipal and Recreational Facilities",
+    "phase": "Pre-Design",
+    "cost": "$2,000,000.00",
+    "funding": "Proposition K, Municipal Improvement Corp of Los Angeles, Proposition K GAP Funds",
+    "council_districts": [
+      1
+    ],
+    "construction_start": "2028-07-05",
+    "construction_end": "2030-01-02",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=7635",
+    "listed": true,
+    "work_order": "E1908958",
+    "work_order_status": "Active",
+    "contractor": null,
+    "address": "2230 W 6th St, Los Angeles, CA 90057",
+    "neighborhood_councils": [
+      "MacArthur Park NC"
+    ],
+    "scope": "Refurbish recreation building/signal building and bandshell",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

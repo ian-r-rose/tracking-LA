@@ -1,0 +1,35 @@
+{
+  "id": "uprs-8869",
+  "title": "ESDR - 4799 BRYN MAWR RD-CB",
+  "work_orders": [
+    "SZS12081"
+  ],
+  "council_districts": [
+    4
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 8869,
+    "title": "ESDR - 4799 BRYN MAWR RD-CB",
+    "project_number": "J1113",
+    "program": "Water Quality and Storm Water",
+    "phase": "Construction",
+    "cost": "$25,000.00",
+    "funding": "Stormwater Pollution Abatement Fund",
+    "council_districts": [
+      4
+    ],
+    "construction_start": "2026-08-13",
+    "construction_end": "2027-08-05",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=8869",
+    "listed": true,
+    "work_order": "SZS12081",
+    "work_order_status": "Active",
+    "contractor": "Williams Pipeline Contractors, Inc.",
+    "address": "4799 W BRYN MAWR ROAD 90027",
+    "neighborhood_councils": [],
+    "scope": "The grating basin (CLAMMS ID 46908461111035) located in the cul-de-sac sump area fronting 4799 Bryn Mawr Road, and possibly its 12-inch connector pipe, was reported to be filled with hardened cementitious material, obstructing drainage.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

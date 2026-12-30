@@ -1,0 +1,31 @@
+{
+  "id": "uprs-8832",
+  "title": "LAGWRP Ammonia Tank Containment",
+  "work_orders": [],
+  "council_districts": [
+    13
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 8832,
+    "title": "LAGWRP Ammonia Tank Containment",
+    "project_number": "4205",
+    "program": "Water Reclamation Plants",
+    "phase": "Pre-Design",
+    "cost": "$3,000,000.00",
+    "funding": "Sewer Construction and Maintenance Fund",
+    "council_districts": [
+      13
+    ],
+    "construction_start": "2027-11-02",
+    "construction_end": "2029-10-30",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=8832",
+    "listed": true,
+    "contractor": null,
+    "address": "4600 Colorado Blvd, Los Angeles, CA 90039",
+    "neighborhood_councils": [],
+    "scope": "- Construct a secondary containment system for the ammonia tank at DCTWRP. - Install fume mitigation systems equipped with mist suppression to prevent the escape of toxic ammonia vapors. - Seal and apply corrosion and chemical resistant coatings to the dike surface area, including interior walls and tank supports to prevent ammonium hydroxide from penetrating the environment.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

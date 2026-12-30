@@ -1,0 +1,57 @@
+{
+  "id": "uprs-8001",
+  "title": "WRD Rehab Unit 5 - Ferndale to Obama",
+  "work_orders": [
+    "SZC14383"
+  ],
+  "council_districts": [
+    10
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 8001,
+    "title": "WRD Rehab Unit 5 - Ferndale to Obama",
+    "project_number": "C1074",
+    "program": "Sewers",
+    "phase": "Construction",
+    "cost": "$15,492,038.00",
+    "funding": "Sewer Construction and Maintenance Fund",
+    "council_districts": [
+      10
+    ],
+    "construction_start": "2026-11-24",
+    "construction_end": "2028-10-31",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=8001",
+    "listed": true,
+    "work_order": "SZC14383",
+    "work_order_status": "Active",
+    "contractor": null,
+    "address": "Varies",
+    "neighborhood_councils": [
+      "Empowerment Congress West Area NDC",
+      "West Adams NC"
+    ],
+    "scope": "The project will rehabilitate approximately 3,317 Linear feet of various size pipes located in the Wilshire Primary Sewer Basin in South Los Angeles. The sewer alignment runs between Mansfield Ave and Ferndale St (U/S MH No. 518-15-153) to La Brea Ave and Obama Blvd (D/S MH No 535-03-005). The project consists of approximately 661 linear feet of 54 inch circular concrete pipe , 2284 linear feet of 54 inch circular reinforced concrete pipe, 249 linear feet of 30-inch circular cast iron pipe, and 124.2 linear feet of 36 inch circular vitrified clay pipe. Of these sewer reaches A 30 inch double barrel of cast iron pipe, approximate length is 123 feet in length for each barrel and a 36 inch circular VCP Air Line is located from U/S MH No. 535-03-200 to D/S MH no 535-03-179, across Jefferson Blvd. Project scope shall include cleaning pipes by removing debris, conducting CCTV inspections, preparing the sewer interior for line installation, replacing existing Maintenance holes covers, installing temporary access structures, reinstating other sewers connecting to the sewer, and performing temporary trench resurfacing.",
+    "page_read": "2026-12-30"
+  },
+  "events": [
+    {
+      "id": "bpw-2026-07-15-2781-2",
+      "date": "2026-07-15",
+      "stage": "bids received",
+      "text": "Bids received for Westlake Relief Drain Rehabilitation Unit 5 - Ferndale to Obama, estimate $13,504,588",
+      "source": "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=24403",
+      "amount": "$13,504,588",
+      "seen": "2026-12-30"
+    },
+    {
+      "id": "bpw-2026-11-20-2883-5",
+      "date": "2026-11-20",
+      "stage": "awarded",
+      "text": "CONTRACT AWARD – SPINIELLO INFRASTRUCTURE WEST, INC. (SPINIELLO): DECLARE Spiniello, first low bidder, to be the lowest responsive, responsible bidder, and AWARD Spiniello a contract for the Westlake Relief Drain Rehabilitation Unit 5 - Ferndale to Obama Project for $14,754,322",
+      "source": "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=25410",
+      "amount": "$14,754,322",
+      "seen": "2026-12-30"
+    }
+  ]
+}

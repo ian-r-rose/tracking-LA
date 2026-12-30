@@ -1,0 +1,35 @@
+{
+  "id": "uprs-8609",
+  "title": "LA Zoo Animal Health Center Decarbonization",
+  "work_orders": [
+    "E1909557"
+  ],
+  "council_districts": [
+    4
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 8609,
+    "title": "LA Zoo Animal Health Center Decarbonization",
+    "project_number": "BD9",
+    "program": "Municipal and Recreational Facilities",
+    "phase": "Pre-Design",
+    "cost": "$3,000,000.00",
+    "funding": "",
+    "council_districts": [
+      4
+    ],
+    "construction_start": "2027-12-27",
+    "construction_end": "2028-07-11",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=8609",
+    "listed": true,
+    "work_order": "E1909557",
+    "work_order_status": "Active",
+    "contractor": null,
+    "address": "5333 Zoo Dr. Los Angeles, CA 90027",
+    "neighborhood_councils": [],
+    "scope": "The LA Zoo Animal Health Center Decarbonization scope of work include electrification of gas-powered building equipment to all-electric equipment and associated tasks.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

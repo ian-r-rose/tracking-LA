@@ -1,0 +1,37 @@
+{
+  "id": "uprs-7591",
+  "title": "AHSC Round 5 - Rose Hill Courts STI & TRA Improvements",
+  "work_orders": [
+    "E1908912"
+  ],
+  "council_districts": [
+    14
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 7591,
+    "title": "AHSC Round 5 - Rose Hill Courts STI & TRA Improvements",
+    "project_number": "M1140",
+    "program": "Bridges, Sidewalks and Streets",
+    "phase": "Design",
+    "cost": "$6,523,248.00",
+    "funding": "Affordable Housing and Sustainable Communities",
+    "council_districts": [
+      14
+    ],
+    "construction_start": "2027-07-06",
+    "construction_end": "2028-12-31",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=7591",
+    "listed": true,
+    "work_order": "E1908912",
+    "work_order_status": "Active",
+    "contractor": null,
+    "address": "4466 Florizel St, Los Angeles",
+    "neighborhood_councils": [
+      "LA-32 NC"
+    ],
+    "scope": "The scope of work for the Sustainable Transportation Infrastructure (STI) and Transportation Related Infrastructure (TRA) includes the following: · Sidewalk and curb ramp replacements and upgrades · Addition of curb extensions and crosswalks · Addition of Class III bicycle lanes · Installation of traffic signals and lighting · Addition of bus shelters and bus stop lights",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

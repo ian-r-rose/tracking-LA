@@ -1,0 +1,37 @@
+{
+  "id": "uprs-7311",
+  "title": "ITA Server Room Upgrade - Phase 2",
+  "work_orders": [
+    "E1908895"
+  ],
+  "council_districts": [
+    14
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 7311,
+    "title": "ITA Server Room Upgrade - Phase 2",
+    "project_number": "G1172",
+    "program": "Municipal and Recreational Facilities",
+    "phase": "Design",
+    "cost": "$2,424,712.00",
+    "funding": "Municipal Improvement Corp of Los Angeles",
+    "council_districts": [
+      14
+    ],
+    "construction_start": "2027-03-29",
+    "construction_end": "2027-12-28",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=7311",
+    "listed": true,
+    "work_order": "E1908895",
+    "work_order_status": "Active",
+    "contractor": null,
+    "address": "200 N. Main St., LA, CA",
+    "neighborhood_councils": [
+      "Downtown Los Angeles NC"
+    ],
+    "scope": "CHE ITA Server Room Upgrade - Phase 2 is a continuation of the work started in CHE ITA Server Room Upgrade (Phase 1). The project will remodel the remaining portion of the server rooms with updated electrical and mechanical system that will be compatible with the work completed in the Phase 1 and better serve the revised demand of the client department in responding to the fast development of new technologies and increased need of IT services citywide.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

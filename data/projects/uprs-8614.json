@@ -1,0 +1,33 @@
+{
+  "id": "uprs-8614",
+  "title": "LAGWRP Operations Control Room Remodeling",
+  "work_orders": [],
+  "council_districts": [
+    14
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 8614,
+    "title": "LAGWRP Operations Control Room Remodeling",
+    "project_number": "8438",
+    "program": "Water Reclamation Plants",
+    "phase": "Pre-Design",
+    "cost": "$688,000.00",
+    "funding": "Sewer Construction and Maintenance Fund",
+    "council_districts": [
+      14
+    ],
+    "construction_start": "2028-04-02",
+    "construction_end": "2029-03-31",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=8614",
+    "listed": true,
+    "contractor": null,
+    "address": "4600 Colorado Boulevard, Los Angeles CA 90039",
+    "neighborhood_councils": [
+      "Atwater Village NC"
+    ],
+    "scope": "A comprehensive redesign of the LAG Operations Control Room is requested to enhance the working environment and maximize employee functionality.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

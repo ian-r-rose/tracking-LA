@@ -1,0 +1,33 @@
+{
+  "id": "uprs-8783",
+  "title": "Fellowship Park Way (2365) Road Repair",
+  "work_orders": [],
+  "council_districts": [
+    13
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 8783,
+    "title": "Fellowship Park Way (2365) Road Repair",
+    "project_number": "M1265",
+    "program": "Bridges, Sidewalks and Streets",
+    "phase": "Pre-Design",
+    "cost": "$915,000.00",
+    "funding": "Road Rehabilitation and Maintenance Fund",
+    "council_districts": [
+      13
+    ],
+    "construction_start": "2027-12-16",
+    "construction_end": "2028-07-15",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=8783",
+    "listed": true,
+    "contractor": null,
+    "address": "2365 Fellowship Park Way",
+    "neighborhood_councils": [
+      "Echo Park NC"
+    ],
+    "scope": "This project installs a new concrete retaining curb approximately 1650ft long, 10-ft wide, and removed and recompacts the settling roadway to a depth of 3-ft.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

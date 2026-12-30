@@ -1,0 +1,81 @@
+{
+  "id": "uprs-7296",
+  "title": "Asphalt Plant No. 1 - Phase 2",
+  "work_orders": [
+    "E1908771"
+  ],
+  "council_districts": [
+    14
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 7296,
+    "title": "Asphalt Plant No. 1 - Phase 2",
+    "project_number": "G1162",
+    "program": "Municipal and Recreational Facilities",
+    "phase": "Construction",
+    "cost": "$24,008,400.00",
+    "funding": "Municipal Improvement Corp of Los Angeles",
+    "council_districts": [
+      14
+    ],
+    "construction_start": "2026-10-30",
+    "construction_end": "2029-01-04",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=7296",
+    "listed": true,
+    "work_order": "E1908771",
+    "work_order_status": "Active",
+    "contractor": "Royal Construction Corp.",
+    "address": "2601 E 25th Street Los Angeles Ca 90058",
+    "neighborhood_councils": [
+      "Downtown Los Angeles NC"
+    ],
+    "scope": "Design and installation of enclosed canopy, staff office, RAP processing equipment such as impactor, screener, and utility connections to provide additional storage and transport space for the new Asphalt Plant No. 1, at a remote location at 25th Street and Harriet Street.",
+    "page_read": "2026-12-30"
+  },
+  "events": [
+    {
+      "id": "bpw-2026-02-18-2649-2",
+      "date": "2026-02-18",
+      "stage": "advertised",
+      "text": "Specifications adopted; bids invited for Asphalt Plant No. 1 - Phase 2, estimate $24,279,344; bids due Wednesday, April 22, 2026",
+      "source": "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=23080",
+      "amount": "$24,279,344",
+      "seen": "2026-12-30"
+    },
+    {
+      "id": "bpw-2026-04-20-2728-1",
+      "date": "2026-04-20",
+      "stage": "bid date changed",
+      "text": "BID EXTENSION – ASPHALT PLANT NO. 1 - PHASE 2: GRANT an extension of the bid date from April 22, 2026 to May 27, 2026",
+      "source": "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=23718",
+      "seen": "2026-12-30"
+    },
+    {
+      "id": "bpw-2026-04-22-2697-1",
+      "date": "2026-04-22",
+      "stage": "bids received",
+      "text": "Bids received for Asphalt Plant No. 1 - Phase 2, estimate $24,279,344",
+      "source": "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=23699",
+      "amount": "$24,279,344",
+      "seen": "2026-12-30"
+    },
+    {
+      "id": "bpw-2026-05-27-2725-1",
+      "date": "2026-05-27",
+      "stage": "bids received",
+      "text": "Bids received for Asphalt Plant No. 1 - Phase 2, estimate $24,279,344",
+      "source": "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=24049",
+      "amount": "$24,279,344",
+      "seen": "2026-12-30"
+    },
+    {
+      "id": "bpw-2026-10-28-2853-5",
+      "date": "2026-10-28",
+      "stage": "awarded",
+      "text": "CONTRACT AWARD – ROYAL CONSTRUCTION, INC. (ROYAL): DECLARE Royal, first low bidder, to be the lowest responsive, responsible bidder, and AWARD Royal a contract for the Asphalt Plant No. 1 – Phase 2 Project for the Total Bid Amount of $20,007,000.00, as discussed in this report",
+      "source": "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=25233",
+      "seen": "2026-12-30"
+    }
+  ]
+}

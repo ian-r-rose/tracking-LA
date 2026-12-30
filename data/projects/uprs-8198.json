@@ -1,0 +1,39 @@
+{
+  "id": "uprs-8198",
+  "title": "Rim of the Valley: Griffith Park Equine Crossings and Tunnel",
+  "work_orders": [
+    "E1909263"
+  ],
+  "council_districts": [
+    4
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 8198,
+    "title": "Rim of the Valley: Griffith Park Equine Crossings and Tunnel",
+    "project_number": "K376",
+    "program": "Municipal and Recreational Facilities",
+    "phase": "Design",
+    "cost": "$370,000.00",
+    "funding": "Proposition K, Proposition K GAP Funds",
+    "council_districts": [
+      4
+    ],
+    "construction_start": "2027-05-10",
+    "construction_end": "2028-09-23",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=8198",
+    "listed": true,
+    "work_order": "E1909263",
+    "work_order_status": "Active",
+    "contractor": null,
+    "address": "4730 Crystal Springs Dr, Los Angeles, CA 90027",
+    "neighborhood_councils": [
+      "Atwater Village NC",
+      "Hollywood United NC",
+      "Los Feliz NC"
+    ],
+    "scope": "This is Subproject #3 of the Rim of the Valley Trails Project. The scope of work entails the installation of six equine crossings throughout Griffith Park. The crosswalks are proposed at the intersection of Condor Trail and Griffith Park Dr, at the intersection of Griffith Park Dr and Skyline Trail, and at the intersection of Rattlesnake Trail and Griffith Park Dr. Crossings with raised crosswalks are proposed at the intersection of Crystal Springs Dr and Cadman Trail, at the intersection of Crystal Springs Dr and Fire Rd, and at a location 100’ south of the intersection of Fire Rd and Crystal Spring Dr. Culverts are to be installed along with the raised sidewalks to allow proper drainage. The scope also includes renovating the ramp at the eastern edge of Tunnel One and installing two equine crossing signals, at each end of tunnel.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

@@ -1,0 +1,37 @@
+{
+  "id": "uprs-8183",
+  "title": "Whittier Boulevard (2735) Bulkhead",
+  "work_orders": [
+    "E1909319"
+  ],
+  "council_districts": [
+    14
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 8183,
+    "title": "Whittier Boulevard (2735) Bulkhead",
+    "project_number": "M1226",
+    "program": "Bridges, Sidewalks and Streets",
+    "phase": "Construction",
+    "cost": "$253,320.00",
+    "funding": "Road Rehabilitation and Maintenance Fund",
+    "council_districts": [
+      14
+    ],
+    "construction_start": "2026-11-03",
+    "construction_end": "2027-07-15",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=8183",
+    "listed": true,
+    "work_order": "E1909319",
+    "work_order_status": "Active",
+    "contractor": "Clarke Contracting Corp.",
+    "address": "2735 Whittier Boulevard",
+    "neighborhood_councils": [
+      "Boyle Heights NC"
+    ],
+    "scope": "This project will install a new bulkhead with decorative finish to match existing retaining walls in the area (H=12-ft, L=16-ft).",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

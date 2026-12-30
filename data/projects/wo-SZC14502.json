@@ -1,0 +1,21 @@
+{
+  "id": "wo-SZC14502",
+  "title": "CONSTRUCTION BUDGET AND REVISED CONSTRUCTION AND CHANGE ORDERS – SUPER EXPEDITED WASTEWATER EMERGENCY REHABILITATION FOR SEWERS PROGRAM (SEWERS) - FLOWER STREET (1200A) PROJECT",
+  "work_orders": [
+    "SZC14502"
+  ],
+  "council_districts": [
+    14
+  ],
+  "first_seen": "2026-12-30",
+  "events": [
+    {
+      "id": "bpw-2026-08-17-2810-2",
+      "date": "2026-08-17",
+      "stage": "change order",
+      "text": "CONSTRUCTION BUDGET AND REVISED CONSTRUCTION AND CHANGE ORDERS – SUPER EXPEDITED WASTEWATER EMERGENCY REHABILITATION FOR SEWERS PROGRAM (SEWERS) - FLOWER STREET (1200A) PROJECT: AUTHORIZE a construction budget of $363,085, including contingency, for the SEWERS – Flower Street (1200A) Project",
+      "source": "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=24658",
+      "seen": "2026-12-30"
+    }
+  ]
+}

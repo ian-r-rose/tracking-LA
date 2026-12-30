@@ -1,0 +1,38 @@
+{
+  "id": "uprs-6262",
+  "title": "NOS Rehab Unit 23 - Keystone St & Forest Lawn",
+  "work_orders": [
+    "SZC14440"
+  ],
+  "council_districts": [
+    4
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 6262,
+    "title": "NOS Rehab Unit 23 - Keystone St & Forest Lawn",
+    "project_number": "C963",
+    "program": "Sewers",
+    "phase": "Pre-Design",
+    "cost": "$15,617,000.00",
+    "funding": "Sewer Construction and Maintenance Fund",
+    "council_districts": [
+      4
+    ],
+    "construction_start": "2030-06-04",
+    "construction_end": "2032-05-31",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=6262",
+    "listed": true,
+    "work_order": "SZC14440",
+    "work_order_status": "Active",
+    "contractor": null,
+    "address": "Sewer Easement from Keystone St & Forest Lawn Dr",
+    "neighborhood_councils": [
+      "Hollywood Hills West NC",
+      "Los Feliz NC"
+    ],
+    "scope": "This project will rehabilitate portions of the existing North Outfall Sewer (NOS) between Keystone/Riverside Ave and Forest Lawn/134 Fwy. These portions of the existing NOS are approximately 4,754 LF comprising: 403 LF of 24-inch (Circular) vitrified clay pipe, 228 LF of 30-inch (Circular) vitrified clay pipe, 835 LF of 36-inch (Ciruclar) vitrified clay pipe, 512 LF of 48-inch (Circular) reinforced concrete pipe, and 2,776 LF of 48-inch (Semi-Elliptical) reinforced concrete pipe. Work includes the replacement or rehabilitation maintenance holes; cleaning the pipes by removing fallen tiles, debris and other obstructions; preparation of the NOS interior for the liner installation; sewer bypasses; odor and traffic control; (and reinstatement of existing house connections).",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

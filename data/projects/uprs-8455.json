@@ -1,0 +1,35 @@
+{
+  "id": "uprs-8455",
+  "title": "ESDR - 3852 N Royal Woods Dr",
+  "work_orders": [
+    "SZS12025"
+  ],
+  "council_districts": [
+    4
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 8455,
+    "title": "ESDR - 3852 N Royal Woods Dr",
+    "project_number": "J1056",
+    "program": "Water Quality and Storm Water",
+    "phase": "Construction",
+    "cost": "$54,000.00",
+    "funding": "Stormwater Pollution Abatement Fund",
+    "council_districts": [
+      4
+    ],
+    "construction_start": "2024-11-15",
+    "construction_end": "2025-12-31",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=8455",
+    "listed": true,
+    "work_order": "SZS12025",
+    "work_order_status": "Active",
+    "contractor": "Mladen Buntich Construction Co., Inc.",
+    "address": "3852 N Royal Woods Drive",
+    "neighborhood_councils": [],
+    "scope": "This Emergency Storm Drain Repair (ESDR) project will perform an initial investigation to assess the cover and opening of the catch basin and make repairs or replacement as necessary. This is needed to prevent any possible personal injury.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

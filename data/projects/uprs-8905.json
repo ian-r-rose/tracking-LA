@@ -1,0 +1,35 @@
+{
+  "id": "uprs-8905",
+  "title": "ESDR - 1000 North Avenue 67-CH",
+  "work_orders": [
+    "SZS12117"
+  ],
+  "council_districts": [
+    14
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 8905,
+    "title": "ESDR - 1000 North Avenue 67-CH",
+    "project_number": "J1149",
+    "program": "Water Quality and Storm Water",
+    "phase": "Bid & Award",
+    "cost": "$25,000.00",
+    "funding": "Stormwater Pollution Abatement Fund",
+    "council_districts": [
+      14
+    ],
+    "construction_start": "2026-12-20",
+    "construction_end": "2027-12-18",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=8905",
+    "listed": true,
+    "work_order": "SZS12117",
+    "work_order_status": "Active",
+    "contractor": null,
+    "address": "1000 North Avenue 67 90042",
+    "neighborhood_councils": [],
+    "scope": "This Emergency Storm Drain Repair (ESDR) project will perform an initial investigation to assess the existing channel within easement and make repairs or replacement as necessary.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

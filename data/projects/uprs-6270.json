@@ -1,0 +1,37 @@
+{
+  "id": "uprs-6270",
+  "title": "Soto Street Widening from Multnomah St to Mission Rd",
+  "work_orders": [
+    "E700320A"
+  ],
+  "council_districts": [
+    14
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 6270,
+    "title": "Soto Street Widening from Multnomah St to Mission Rd",
+    "project_number": "XXX5",
+    "program": "Bridges, Sidewalks and Streets",
+    "phase": "Design",
+    "cost": "$23,000,000.00",
+    "funding": "Local Transportation Fund, Other, Transportation Grant Fund, Regional Surface Transportation Project",
+    "council_districts": [
+      14
+    ],
+    "construction_start": "2028-07-03",
+    "construction_end": "2030-07-01",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=6270",
+    "listed": true,
+    "work_order": "E700320A",
+    "work_order_status": "Active",
+    "contractor": null,
+    "address": "Soto St from Multnomah St to Mission Rd",
+    "neighborhood_councils": [
+      "LA-32 NC"
+    ],
+    "scope": "The Project's improvements will widen the existing Soto Street roadway from Multnomah Street to Mission Road. The roadway widening would increase capacity and would configured to include the following: - Two southbound and two northbound traffic lanes; - Two protected bicycle lanes (one in each direction); - Widened sidewalks on the east and west side of Soto Street; - New traffic signal intersection at Multnomah Street and Soto Street. The project will require cutting hillside property that rises from the east and constructing a retaining wall. The Project will require partial right-of-way from 13 parcels east of Soto Street to accommodate the widening, for a total of 90 feet.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

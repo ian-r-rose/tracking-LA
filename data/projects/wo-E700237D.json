@@ -1,0 +1,37 @@
+{
+  "id": "wo-E700237D",
+  "title": "FINAL CLOSE OUT CHANGE ORDER NO. 31 – AXIOM GROUP",
+  "work_orders": [
+    "E700237D"
+  ],
+  "council_districts": [
+    14
+  ],
+  "first_seen": "2026-12-30",
+  "events": [
+    {
+      "id": "bpw-2026-02-23-2651-4",
+      "date": "2026-02-23",
+      "stage": "change order",
+      "text": "FINAL CLOSE OUT CHANGE ORDER NO. 31 – AXIOM GROUP: AUTHORIZE the City Engineer to issue Final Close Out Change Order No. 31 for the Construction of the Sixth Street Viaduct - Mission/Myers Roundabout Project to adjust the contract fixed cash allowances and bid quantities, and to compensate Axiom Group for extra work performed for the City of Los Angeles in the amount of $339,182.81;",
+      "source": "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=23094",
+      "seen": "2026-12-30"
+    },
+    {
+      "id": "bpw-2026-03-02-2667-4",
+      "date": "2026-03-02",
+      "stage": "change order",
+      "text": "FINAL CLOSE OUT CHANGE ORDER NO. 31 – AXIOM GROUP: AUTHORIZE the City Engineer to issue Final Close Out Change Order No. 31 for the Construction of the Sixth Street Viaduct - Mission/Myers Roundabout Project to adjust the contract fixed cash allowances and bid quantities, and to compensate Axiom Group for extra work performed for the City of Los Angeles in the amount of $339,182.81;",
+      "source": "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=23190",
+      "seen": "2026-12-30"
+    },
+    {
+      "id": "bpw-2026-04-29-2700-2",
+      "date": "2026-04-29",
+      "stage": "other",
+      "text": "CORRECTION TO CONTRACT – AXIOM GROUP: APPROVE the correction of the contract number (C-124944 to C-137467) due to the technical error.",
+      "source": "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=23762",
+      "seen": "2026-12-30"
+    }
+  ]
+}

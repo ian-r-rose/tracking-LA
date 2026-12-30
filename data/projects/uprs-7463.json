@@ -1,0 +1,37 @@
+{
+  "id": "uprs-7463",
+  "title": "CBD Sewer Rehab Unit 11A - 6th St Siphon to Santa Fe Ave",
+  "work_orders": [
+    "SZC14224"
+  ],
+  "council_districts": [
+    14
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 7463,
+    "title": "CBD Sewer Rehab Unit 11A - 6th St Siphon to Santa Fe Ave",
+    "project_number": "C1042",
+    "program": "Sewers",
+    "phase": "Construction",
+    "cost": "$1,206,997.00",
+    "funding": "Sewer Construction and Maintenance Fund",
+    "council_districts": [
+      14
+    ],
+    "construction_start": "2023-06-18",
+    "construction_end": "2026-11-18",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=7463",
+    "listed": true,
+    "work_order": "SZC14224",
+    "work_order_status": "Active",
+    "contractor": "Los Angeles Engineering, Inc.",
+    "address": null,
+    "neighborhood_councils": [
+      "Historic Cultural North NC"
+    ],
+    "scope": "Rehabilitate approximately 477 linear feet of existing 36-inch circular sewers in the Central Business District by ultra violet cured-in-place pipe(UV CIPP). The alignment of the reach begins at the 6th Street Siphon outlet structure continuing west on 6th Street towards Santa Fe Avenue, then south on Santa Fe Avenue. Rehabilitate 6th Street Siphon outlet structure and existing maintenance holes.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

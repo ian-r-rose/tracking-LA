@@ -1,0 +1,37 @@
+{
+  "id": "uprs-8179",
+  "title": "Pheasant Drive (781) Road Abandonment",
+  "work_orders": [
+    "E1909258"
+  ],
+  "council_districts": [
+    1
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 8179,
+    "title": "Pheasant Drive (781) Road Abandonment",
+    "project_number": "M1222",
+    "program": "Bridges, Sidewalks and Streets",
+    "phase": "Right of Way/Approvals",
+    "cost": "$2,789,000.00",
+    "funding": "General Fund, Road Rehabilitation and Maintenance Fund",
+    "council_districts": [
+      1
+    ],
+    "construction_start": "2027-11-15",
+    "construction_end": "2028-07-14",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=8179",
+    "listed": true,
+    "work_order": "E1909258",
+    "work_order_status": "Active",
+    "contractor": null,
+    "address": "761 Pheasant Drive",
+    "neighborhood_councils": [
+      "Arroyo Seco NC"
+    ],
+    "scope": "This project will remove two failing existing timber bulkheads and install pipe and board structures, regrade the roadway to redirect drainage from the downslope and install new AC berm.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

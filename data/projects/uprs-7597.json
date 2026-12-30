@@ -1,0 +1,37 @@
+{
+  "id": "uprs-7597",
+  "title": "PP 602 Union Pacific Rehabilitation",
+  "work_orders": [
+    "SZC14283"
+  ],
+  "council_districts": [
+    14
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 7597,
+    "title": "PP 602 Union Pacific Rehabilitation",
+    "project_number": "C1048",
+    "program": "Sewers",
+    "phase": "Design",
+    "cost": "$18,975,033.00",
+    "funding": "Sewer Construction and Maintenance Fund",
+    "council_districts": [
+      14
+    ],
+    "construction_start": "2027-07-07",
+    "construction_end": "2029-06-29",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=7597",
+    "listed": true,
+    "work_order": "SZC14283",
+    "work_order_status": "Active",
+    "contractor": null,
+    "address": "3716 Union Pacific Ave, Boyle Heights, Ca 90023",
+    "neighborhood_councils": [
+      "Boyle Heights NC"
+    ],
+    "scope": "The project will rehabilitate Pumping Plant #602 Union Pacific located on 3716 Union Pacific Avenue, Boyle Heights, CA 90023. The work include the rehabilitation of the concrete and lining in the wet well, replace the sluice gate and guides, replace floats in the wet well, replace the exhaust ventilation in the wet well, upgrade three submerged pumps, upgrade the lighting in the pump room, upgrade the ventilation fan and HVAC, upgrade the UPS (uninterruptible power supply), MCC (motor control center) and PLC (programmable logic controller) and install a permanent access taps for future bypass needs. The facility shall remain in service during rehabilitation; therefore, by-pass operation is mandatory.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

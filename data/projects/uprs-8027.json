@@ -1,0 +1,37 @@
+{
+  "id": "uprs-8027",
+  "title": "1871 Memorial",
+  "work_orders": [
+    "E1909141"
+  ],
+  "council_districts": [
+    14
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 8027,
+    "title": "1871 Memorial",
+    "project_number": "G1300",
+    "program": "Municipal and Recreational Facilities",
+    "phase": "Design",
+    "cost": "$2,381,854.00",
+    "funding": "Other",
+    "council_districts": [
+      14
+    ],
+    "construction_start": "2027-05-18",
+    "construction_end": "2028-05-16",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=8027",
+    "listed": true,
+    "work_order": "E1909141",
+    "work_order_status": "Active",
+    "contractor": null,
+    "address": "425 N. Los Angeles St, Los Angeles, 90012",
+    "neighborhood_councils": [
+      "Historic Cultural North NC"
+    ],
+    "scope": "This project will construct a memorial near the Chinese American Museum, as a part of a total of eleven memorial monument locations in memory of the Victims of the 1871 Chinese Massacre. The work will include concrete pavement resurfacing, fabrication and installation of artwork consisting of 19 tree trunks, 10 benches, and 3 small tree stumps.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

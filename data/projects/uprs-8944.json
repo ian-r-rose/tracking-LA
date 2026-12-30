@@ -1,0 +1,31 @@
+{
+  "id": "uprs-8944",
+  "title": "LAGWRP CiSCo 13 Urgent Minor Repairs and Construction Services FY26/27-FY27/28",
+  "work_orders": [],
+  "council_districts": [
+    13
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 8944,
+    "title": "LAGWRP CiSCo 13 Urgent Minor Repairs and Construction Services FY26/27-FY27/28",
+    "project_number": "8440",
+    "program": "Water Reclamation Plants",
+    "phase": "Pre-Design",
+    "cost": "$149,900.00",
+    "funding": "Sewer Construction and Maintenance Fund",
+    "council_districts": [
+      13
+    ],
+    "construction_start": "2027-05-02",
+    "construction_end": "2028-06-30",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=8944",
+    "listed": true,
+    "contractor": null,
+    "address": "4600 Colorado Blvd, Los Angeles, CA 90039",
+    "neighborhood_councils": [],
+    "scope": "The scope of this project is to provide LAGWRP with funding specifically allocated to address minor repairs and construction services.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

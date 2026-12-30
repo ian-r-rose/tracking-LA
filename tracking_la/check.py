@@ -9,7 +9,7 @@ import json
 import subprocess
 from pathlib import Path
 
-from tracking_la import reportbacks
+from tracking_la import projects, reportbacks
 from tracking_la.store import DATA, SOURCE_FIELDS
 
 OUTCOME_STATUSES = {"approved", "denied", "continued", "withdrawn", "filed", "other"}
@@ -84,6 +84,7 @@ def check_all(root: Path = DATA) -> int:
     bad = 0
     paths = [(p, check_item) for p in sorted((root / "items").rglob("*.json"))]
     paths += [(p, check_report_back) for p in sorted((root / "report-backs").glob("*.json"))]
+    paths += [(p, projects.check_record) for p in sorted((root / "projects").glob("*.json"))]
     paths += [(p, check_digest) for p in sorted((root / "digests").glob("*.md"))]
     for path, check in paths:
         if problems := check(path):

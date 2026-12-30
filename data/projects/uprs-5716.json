@@ -1,0 +1,37 @@
+{
+  "id": "uprs-5716",
+  "title": "LAGWRP- Primary Settling System Rehabilitation",
+  "work_orders": [
+    "SZL11255"
+  ],
+  "council_districts": [
+    13
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 5716,
+    "title": "LAGWRP- Primary Settling System Rehabilitation",
+    "project_number": "4188",
+    "program": "Water Reclamation Plants",
+    "phase": "Design",
+    "cost": "$15,600,000.00",
+    "funding": "Sewer Construction and Maintenance Fund",
+    "council_districts": [
+      13
+    ],
+    "construction_start": "2027-12-01",
+    "construction_end": "2030-05-31",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=5716",
+    "listed": true,
+    "work_order": "SZL11255",
+    "work_order_status": "Active",
+    "contractor": null,
+    "address": "4600 Colorado Blvd, Los Angeles, CA 90039",
+    "neighborhood_councils": [
+      "Atwater Village NC"
+    ],
+    "scope": "1) Structural repairs and improvements 2) Replace sludge and scum collection system including; pumps, chain and flights 3) Install new aluminum covers 4) Replace HPE piping system",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

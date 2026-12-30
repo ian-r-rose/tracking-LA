@@ -1,0 +1,37 @@
+{
+  "id": "uprs-7772",
+  "title": "Bushwick Street Between Estara Ave and Ave 36",
+  "work_orders": [
+    "E1909039"
+  ],
+  "council_districts": [
+    1
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 7772,
+    "title": "Bushwick Street Between Estara Ave and Ave 36",
+    "project_number": "M1155",
+    "program": "Bridges, Sidewalks and Streets",
+    "phase": "Design",
+    "cost": "$2,766,082.00",
+    "funding": "Road Rehabilitation and Maintenance Fund, Street Damage Restoration Fund, Capital and Technology Improvement Expenditure Pro",
+    "council_districts": [
+      1
+    ],
+    "construction_start": "2028-03-02",
+    "construction_end": "2029-02-28",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=7772",
+    "listed": true,
+    "work_order": "E1909039",
+    "work_order_status": "Active",
+    "contractor": null,
+    "address": "Bushwick Street Between Estara Ave and Ave 36",
+    "neighborhood_councils": [
+      "Glassell Park NC"
+    ],
+    "scope": "The project is located at Bushwick Street from Estara Avenue to Avenue 36th. Due to settlement and subgrade issues, the roadway and sidewalk are damaged. The project will include reconstruction of the roadway, sidewalk, curb ramp, curb and gutter.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

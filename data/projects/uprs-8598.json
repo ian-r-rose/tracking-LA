@@ -1,0 +1,31 @@
+{
+  "id": "uprs-8598",
+  "title": "LAGWRP Hazardous Materials Storage Building Replacement",
+  "work_orders": [],
+  "council_districts": [
+    14
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 8598,
+    "title": "LAGWRP Hazardous Materials Storage Building Replacement",
+    "project_number": "8437",
+    "program": "Water Reclamation Plants",
+    "phase": "Design",
+    "cost": "$1,148,000.00",
+    "funding": "Sewer Construction and Maintenance Fund",
+    "council_districts": [
+      14
+    ],
+    "construction_start": "2027-03-02",
+    "construction_end": "2028-02-28",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=8598",
+    "listed": true,
+    "contractor": null,
+    "address": "4600 Colorado Blvd. Los Angeles 90039",
+    "neighborhood_councils": [],
+    "scope": "Demolishment, removal and haul away, and dispose of the existing/leaking hazardous material storage buildings, prepare the site for a proper foundation as needed, procure and install a new unit (complete assembled unit includes building structure, lighting, ventilation, sprinkler system, etc.) and obtain its applicable permits.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

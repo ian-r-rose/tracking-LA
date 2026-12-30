@@ -1,0 +1,35 @@
+{
+  "id": "uprs-8253",
+  "title": "ESDR - 2460 Enterprise Ave-Pplant 710",
+  "work_orders": [
+    "SZS11945"
+  ],
+  "council_districts": [
+    14
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 8253,
+    "title": "ESDR - 2460 Enterprise Ave-Pplant 710",
+    "project_number": "J974",
+    "program": "Water Quality and Storm Water",
+    "phase": "Construction",
+    "cost": "$73,000.00",
+    "funding": "Stormwater Pollution Abatement Fund",
+    "council_districts": [
+      14
+    ],
+    "construction_start": "2023-11-21",
+    "construction_end": "2025-03-31",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=8253",
+    "listed": true,
+    "work_order": "SZS11945",
+    "work_order_status": "Active",
+    "contractor": "Mike Prlich & Sons, Inc.",
+    "address": "2460 Enterprise Ave",
+    "neighborhood_councils": [],
+    "scope": "this Emergency Storm Drain Repair (ESDR) project will perform an initial investigation to determine which portion of pipe will be removed and replaced.This is needed to prevent any possible personal injury.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

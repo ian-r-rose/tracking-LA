@@ -1,0 +1,82 @@
+{
+  "id": "uprs-6942",
+  "title": "NOS Rehab Unit 33 - Magnolia Blvd and Woodman Ave",
+  "work_orders": [
+    "SZC14011"
+  ],
+  "council_districts": [
+    4
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 6942,
+    "title": "NOS Rehab Unit 33 - Magnolia Blvd and Woodman Ave",
+    "project_number": "C1028",
+    "program": "Sewers",
+    "phase": "Construction",
+    "cost": "$32,880,220.00",
+    "funding": "Sewer Construction and Maintenance Fund",
+    "council_districts": [
+      4
+    ],
+    "construction_start": "2026-09-30",
+    "construction_end": "2029-05-25",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=6942",
+    "listed": true,
+    "work_order": "SZC14011",
+    "work_order_status": "Active",
+    "contractor": "Spiniello Companies",
+    "address": null,
+    "neighborhood_councils": [
+      "Sherman Oaks NC"
+    ],
+    "scope": "This project will rehabilitate approximately 2,232 feet of 51” and 3,663 feet of 39” clay tile-lined reinforced concrete semi-elliptical pipe with reinforced polymer mortar pipe (RPMP) by sliplining. The project involves constructing seven (7) access pits along the alignment to aid in cleaning and lining the NOS, installing one (1) new maintenance hole, removal and replacement of four (4) new maintenance holes including a new special transition structure, retrofitting and rehabilitating one (1) existing maintenance hole, and reconnecting eight (8) existing lateral sewers. This project also includes the work to install 2,784 feet of five (5) 8” Vitrified Clay Pipe (VCP) local sewers, the reconnection of forty-two (42) house connections along the project alignment to the new local sewers and constructing trap house connections. Furthermore, sewer bypassing along with traffic and odor control will be required as well as cleaning the pipe by removing the fallen tiles, debris and other obstructions and rehabilitation.",
+    "page_read": "2026-12-30"
+  },
+  "events": [
+    {
+      "id": "bpw-2026-02-18-2649-4",
+      "date": "2026-02-18",
+      "stage": "advertised",
+      "text": "Specifications adopted; bids invited for North Outfall Sewer Rehabilitation Unit 33 - Magnolia Boulevard and Woodman Avenue (Re-Bid), estimate $24,923,450; bids due Wednesday, April 15, 2026",
+      "source": "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=23080",
+      "amount": "$24,923,450",
+      "seen": "2026-12-30"
+    },
+    {
+      "id": "bpw-2026-04-13-2713-1",
+      "date": "2026-04-13",
+      "stage": "bid date changed",
+      "text": "BID EXTENSION – NORTH OUTFALL SEWER REHABILITATION UNIT 33 - MAGNOLIA BOULEVARD AND WOODMAN AVENUE (REBID) PROJECT: GRANT an extension of the bid date from April 15, 2026 to May 6, 2026;",
+      "source": "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=23606",
+      "seen": "2026-12-30"
+    },
+    {
+      "id": "bpw-2026-04-15-2694-1",
+      "date": "2026-04-15",
+      "stage": "bids received",
+      "text": "Bids received for North Outfall Sewer Rehabilitation Unit 33 - Magnolia Boulevard and Woodman Avenue, estimate $24,923,450",
+      "source": "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=23610",
+      "amount": "$24,923,450",
+      "seen": "2026-12-30"
+    },
+    {
+      "id": "bpw-2026-05-06-2718-1",
+      "date": "2026-05-06",
+      "stage": "bids received",
+      "text": "Bids received for North Outfall Sewer Rehabilitation Unit 33 - Magnolia Boulevard and Woodman Avenue, estimate $24,923,450",
+      "source": "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=23852",
+      "amount": "$24,923,450",
+      "seen": "2026-12-30"
+    },
+    {
+      "id": "bpw-2026-09-28-2834-1",
+      "date": "2026-09-28",
+      "stage": "awarded",
+      "text": "CONTRACT AWARD – NORTH OUTFALL SEWER REHABILITATION UNIT 33 MAGNOLIA BOULEVARD AND WOODMAN AVENUE (RE-BID): DECLARE Spiniello Infrastructure West, Inc., the first low bidder, to be the lowest responsive, responsible bidder, and AWARD Spiniello a contract for the North Outfall Sewer Rehabilitation Unit 33 - Magnolia Boulevard and Woodman Avenue (Re-Bid) for $31,314,495",
+      "source": "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=24969",
+      "amount": "$31,314,495",
+      "seen": "2026-12-30"
+    }
+  ]
+}

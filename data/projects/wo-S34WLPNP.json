@@ -1,0 +1,22 @@
+{
+  "id": "wo-S34WLPNP",
+  "title": "LINCOLN PARK NEIGHBORHOOD GREEN STREET NETWORK PROJECT",
+  "work_orders": [
+    "S34WLPNP"
+  ],
+  "council_districts": [
+    1,
+    14
+  ],
+  "first_seen": "2026-12-30",
+  "events": [
+    {
+      "id": "bpw-2026-08-17-2810-3",
+      "date": "2026-08-17",
+      "stage": "consultant task order",
+      "text": "REVISED TASK ORDER SOLICITATION (TOS) NO. 64 – LINCOLN PARK NEIGHBORHOOD GREEN STREET NETWORK PROJECT: AUTHORIZE the City Engineer to issue a second revision of the task for TOS No. 64 to Stantec Consulting Services, Inc., increasing the budget authority from $2,130,000 to $2,450,000, including contingency, for pre-design, design, bid and award support, and design services during construction for the Lincoln Park Neighborhood Green Street Network Project.",
+      "source": "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=24658",
+      "seen": "2026-12-30"
+    }
+  ]
+}

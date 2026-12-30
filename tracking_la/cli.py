@@ -15,6 +15,7 @@ from tracking_la import http_client
 from tracking_la import canary
 from tracking_la import digested as digested_csv
 from tracking_la import health
+from tracking_la import projects
 from tracking_la import reportbacks
 from tracking_la.check import check_all
 from tracking_la.outcomes import PROCESSED, normalize_status, record
@@ -365,6 +366,47 @@ def report_backs(digest_date: str) -> None:
               f" ({len(reportbacks.to_review(r))} document(s))")
 
 
+def fetch_projects(backfill_from: str | None) -> None:
+    """Capital projects in the watched districts: BOE's UPRS reports, and the Board of
+    Public Works items that name their Work Orders (see tracking_la.projects)."""
+    with http_client(timeout=60) as client:
+        run = projects.update(client, backfill_from=date.fromisoformat(backfill_from) if backfill_from else None)
+    print(", ".join(f"{k}: {v}" for k, v in run.counts.items()) or "nothing new")
+    # A backfill reads agendas the daily run doesn't, so its failures say nothing about the sources' health.
+    report_failures(None if backfill_from else "projects", run.failed)
+
+
+def contract_events(digest_date: str) -> list[tuple[dict, dict]]:
+    """(record, event) for each event that's news and not yet in a digest (or in this one)."""
+    digested = digested_csv.load()
+    return [
+        (r, e) for r in projects.load_all().values() for e in r.get("events", [])
+        if projects.news(r, e) and digested.get(projects.event_key(r, e), digest_date) == digest_date
+    ]
+
+
+def contracts(digest_date: str) -> None:
+    """Contract and project events for the digest, by project, latest event first."""
+    found = contract_events(digest_date)
+    by_project: dict[str, list] = {}
+    for r, e in found:
+        by_project.setdefault(r["id"], []).append(e)
+    records = projects.load_all()
+    for rid in sorted(by_project, key=lambda rid: max(e["date"] for e in by_project[rid]), reverse=True):
+        r = records[rid]
+        u = r.get("uprs") or {}
+        print(f"{rid}  {r['title']}  [CD {', '.join(map(str, r['council_districts']))}; {projects.status(r)}]")
+        if u:
+            where = u.get("address") or ", ".join(u.get("neighborhood_councils", [])) or "no address"
+            print(f"     UPRS: {u.get('cost')} est.; construction {u.get('construction_start')} to {u.get('construction_end')};"
+                  f" contractor {u.get('contractor') or 'none yet'}; {where}")
+        for e in by_project[rid]:
+            item = f" (item {e['id']})" if e["id"].startswith("bpw-") else ""
+            print(f"  {e['date']}  {e['stage']}: {e['text'][:300]}{item}")
+            print(f"     {e['source']}")
+    print(f"{len(found)} contract event(s) on {len(by_project)} project(s)")
+
+
 def mark_digested(digest_date: str) -> None:
     """Record in data/digested.csv that every extracted item, decision and report back not
     yet in a digest was covered by this one."""
@@ -377,10 +419,12 @@ def mark_digested(digest_date: str) -> None:
         if (o := item.get("outcome")) and (item["id"], o["recorded"]) not in digested:
             rows.append((digest_date, item["id"], o["recorded"]))
     report_backs = [(digest_date, rid, doc["date"]) for rid, _, _, doc in reportbacks.landed() if (rid, doc["date"]) not in digested]
-    digested_csv.append(rows + report_backs)
+    events = [(digest_date, *projects.event_key(r, e)) for r, e in contract_events(digest_date)
+              if projects.event_key(r, e) not in digested]
+    digested_csv.append(rows + report_backs + events)
     items = sum(1 for r in rows if not r[2])
-    print(f"marked {items} item(s), {len(rows) - items} outcome(s) and {len(report_backs)} report back(s)"
-          f" as covered by the {digest_date} digest")
+    print(f"marked {items} item(s), {len(rows) - items} outcome(s), {len(report_backs)} report back(s)"
+          f" and {len(events)} contract event(s) as covered by the {digest_date} digest")
 
 
 def main() -> None:
@@ -406,6 +450,10 @@ def main() -> None:
     p.add_argument("--date", default=la_today(), help="Digest date; items already in it are listed too (default: today in LA)")
     p = sub.add_parser("report-backs", help="List report backs that came in and aren't in a digest yet")
     p.add_argument("--date", default=la_today(), help="Digest date; report backs already in it are listed too (default: today in LA)")
+    p = sub.add_parser("projects", help="Follow capital projects in the watched districts (BOE's UPRS and Board of Public Works items)")
+    p.add_argument("--backfill-from", metavar="YYYY-MM-DD", help="Also read Board of Public Works agendas from this date for contract history")
+    p = sub.add_parser("contracts", help="List contract and project events not yet in a digest")
+    p.add_argument("--date", default=la_today(), help="Digest date; events already in it are listed too (default: today in LA)")
     p = sub.add_parser("mark-digested", help="Record that all undigested items were covered by a digest")
     p.add_argument("date", help="Digest date, YYYY-MM-DD")
     p = sub.add_parser("site", help="Build the static site")
@@ -428,6 +476,10 @@ def main() -> None:
         council_files()
     elif args.command == "decisions":
         decisions(args.date)
+    elif args.command == "projects":
+        fetch_projects(args.backfill_from)
+    elif args.command == "contracts":
+        contracts(args.date)
     elif args.command == "report-backs":
         report_backs(args.date)
     elif args.command == "site":

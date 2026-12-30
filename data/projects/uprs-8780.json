@@ -1,0 +1,37 @@
+{
+  "id": "uprs-8780",
+  "title": "Blue Canyon Drive (3751) Bulkhead",
+  "work_orders": [
+    "E1909575"
+  ],
+  "council_districts": [
+    4
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 8780,
+    "title": "Blue Canyon Drive (3751) Bulkhead",
+    "project_number": "M1262",
+    "program": "Bridges, Sidewalks and Streets",
+    "phase": "Design",
+    "cost": "$576,000.00",
+    "funding": "Road Rehabilitation and Maintenance Fund",
+    "council_districts": [
+      4
+    ],
+    "construction_start": "2027-07-16",
+    "construction_end": "2028-02-13",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=8780",
+    "listed": true,
+    "work_order": "E1909575",
+    "work_order_status": "Active",
+    "contractor": null,
+    "address": "3751 Blue Canyon Drive",
+    "neighborhood_councils": [
+      "Studio City NC"
+    ],
+    "scope": "This project installs a new steel beam and pre-cast concrete lagging bulkhead with a gradebeam, approximately 56-ft long, 4.5-ft high.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

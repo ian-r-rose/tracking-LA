@@ -1,0 +1,37 @@
+{
+  "id": "uprs-6925",
+  "title": "Skid Row Neighborhood Improvement Project",
+  "work_orders": [
+    "SZS11752"
+  ],
+  "council_districts": [
+    14
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 6925,
+    "title": "Skid Row Neighborhood Improvement Project",
+    "project_number": "J779",
+    "program": "Water Quality and Storm Water",
+    "phase": "Construction",
+    "cost": "$300,000.00",
+    "funding": "Community Development Block Grant",
+    "council_districts": [
+      14
+    ],
+    "construction_start": "2019-09-02",
+    "construction_end": "2024-06-30",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=6925",
+    "listed": true,
+    "work_order": "SZS11752",
+    "work_order_status": "Active",
+    "contractor": null,
+    "address": "Los Angeles Downtown",
+    "neighborhood_councils": [
+      "Downtown Los Angeles NC"
+    ],
+    "scope": "This project will be upgrading pedestrian access ramps to current standards within the Skid Row areas.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

@@ -1,0 +1,35 @@
+{
+  "id": "uprs-8496",
+  "title": "ESDR - Savannah St & Pennsylvania Ave",
+  "work_orders": [
+    "SZS12085"
+  ],
+  "council_districts": [
+    14
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 8496,
+    "title": "ESDR - Savannah St & Pennsylvania Ave",
+    "project_number": "J1117",
+    "program": "Water Quality and Storm Water",
+    "phase": "Construction",
+    "cost": "$48,500.00",
+    "funding": "Stormwater Pollution Abatement Fund",
+    "council_districts": [
+      14
+    ],
+    "construction_start": "2025-06-07",
+    "construction_end": "2026-06-06",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=8496",
+    "listed": true,
+    "work_order": "SZS12085",
+    "work_order_status": "Active",
+    "contractor": "Colich & Sons, L.P.",
+    "address": "Savannah St & Pennsylvania Ave",
+    "neighborhood_councils": [],
+    "scope": "This Emergency Storm Drain Repair (ESDR) project will perform an initial investigation to assess the fallen grate and make repairs or replacement as necessary. This is needed to prevent any possible personal injury.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

@@ -1,0 +1,42 @@
+{
+  "id": "uprs-1355",
+  "title": "Glendale-Hyperion Bridge/LA River S-1881-82-83-84",
+  "work_orders": [
+    "E700067A"
+  ],
+  "council_districts": [
+    4,
+    13
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 1355,
+    "title": "Glendale-Hyperion Bridge/LA River S-1881-82-83-84",
+    "project_number": "X145",
+    "program": "Bridges, Sidewalks and Streets",
+    "phase": "Construction",
+    "cost": "$208,824,888.00",
+    "funding": "Seismic Bond, Highway Bridge Replacement and Rehab. Program, Capital and Technology Improvement Expenditure Pro",
+    "council_districts": [
+      4,
+      13
+    ],
+    "construction_start": "2025-11-28",
+    "construction_end": "2031-07-22",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=1355",
+    "listed": true,
+    "work_order": "E700067A",
+    "work_order_status": "Active",
+    "contractor": null,
+    "address": "Glendale Blvd & Hyperion Ave Bridges over LA River",
+    "neighborhood_councils": [
+      "Atwater Village NC",
+      "Historic Cultural North NC",
+      "Los Feliz NC",
+      "Silver Lake NC"
+    ],
+    "scope": "This is part of the viaduct complex rehabilitation project along the historical corridor of Hyperion Avenue and Glendale Blvd. Work includes seismic retrofit and widening of bridges, re-configuration of roadway, installation of bike lanes on Hyperion Avenue, and upgrading of various elements to meet current infrastructure standards. While implementing the major overhaul, this project aims at preservation of all historical elements: replication of historical balustrade railing, preservation of historical pylons, and refurbishment of existing light poles. Work also includes re-alignment of I-5 northbound off ramp, construction of a bicycle and pedestrian access ramp between northbound Glendale Boulevard and the LA River Bikeway, and creation of an infiltration basin to protect the water quality of LA River. A pedestrian bridge was completed in Jan. 2020 over the adjacent Red Car piers crossing LA River and serves as pedestrian/bicycle access mitigation for when the construction of the larger bridge complex occurs. Please refer to a separate project titled 'Red Car Pedestrian Bridge' (W.O. E700503A) in this Uniform Project Reporting System for more information.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

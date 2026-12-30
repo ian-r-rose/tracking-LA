@@ -1,0 +1,35 @@
+{
+  "id": "uprs-8893",
+  "title": "ESDR - 1111 S Avenue 66 -CB",
+  "work_orders": [
+    "SZS12063"
+  ],
+  "council_districts": [
+    14
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 8893,
+    "title": "ESDR - 1111 S Avenue 66 -CB",
+    "project_number": "J1095",
+    "program": "Water Quality and Storm Water",
+    "phase": "Construction",
+    "cost": "$30,000.00",
+    "funding": "Stormwater Pollution Abatement Fund",
+    "council_districts": [
+      14
+    ],
+    "construction_start": "2025-02-12",
+    "construction_end": "2026-12-31",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=8893",
+    "listed": true,
+    "work_order": "SZS12063",
+    "work_order_status": "Active",
+    "contractor": "Vido Artukovich & Son",
+    "address": "111 S Avenue 66 -0042",
+    "neighborhood_councils": [],
+    "scope": "LASAN had reported that the existing catch basin deck (CLAMMS ID 46605461111098) is eroding and has created a tripping hazard. The contractor is directed to remove the existing catch basin deck (CLAMMS ID 46605461111098), including removal of debris inside the catch basin, traffic control, removal & haul away, and site restoration, and make repairs as necessary.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

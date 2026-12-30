@@ -1,0 +1,37 @@
+{
+  "id": "uprs-4653",
+  "title": "NOS Rehab Unit 17 - Colorado Blvd to Rigali Ave",
+  "work_orders": [
+    "SZC14106"
+  ],
+  "council_districts": [
+    13
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 4653,
+    "title": "NOS Rehab Unit 17 - Colorado Blvd to Rigali Ave",
+    "project_number": "C825",
+    "program": "Sewers",
+    "phase": "Design",
+    "cost": "$20,191,059.00",
+    "funding": "Sewer Construction and Maintenance Fund",
+    "council_districts": [
+      13
+    ],
+    "construction_start": "2027-09-02",
+    "construction_end": "2029-08-31",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=4653",
+    "listed": true,
+    "work_order": "SZC14106",
+    "work_order_status": "Active",
+    "contractor": null,
+    "address": "Sewer Easement from Colorado Blvd RWto Rigali Ave",
+    "neighborhood_councils": [
+      "Atwater Village NC"
+    ],
+    "scope": "This project will rehabilitate approximately 550 linear feet of 42” and 3480 linear feet of 48” concrete, clay tile lined Burns Mcdonnel semi-elliptical North Outfall Sewer (NOS) from Maintenance Hole 44510093 located inside the Los Angeles-Glendale Water Reclamation Plant to Rigali Avenue. The majority of this alignment runs through private properties. The work also includes sewer cleaning, rehabilitation and upgrading the existing maintenance holes, installation of new maintenance holes, reconnection of existing lateral local sewers and house connections, traffic control, odor control, and sewer bypass.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

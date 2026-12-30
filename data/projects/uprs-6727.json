@@ -1,0 +1,47 @@
+{
+  "id": "uprs-6727",
+  "title": "Taylor Yard Paseo del Rio Project",
+  "work_orders": [
+    "E1908532"
+  ],
+  "council_districts": [
+    1
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 6727,
+    "title": "Taylor Yard Paseo del Rio Project",
+    "project_number": "LAR02",
+    "program": "Water Quality and Storm Water",
+    "phase": "Design",
+    "cost": "$11,500,000.00",
+    "funding": "General Fund, Private or other agency, Municipal Improvement Corp of Los Angeles, Other, Department of Water and Power, Proposition 68",
+    "council_districts": [
+      1
+    ],
+    "construction_start": "2028-11-26",
+    "construction_end": "2031-05-04",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=6727",
+    "listed": true,
+    "work_order": "E1908532",
+    "work_order_status": "Active",
+    "contractor": null,
+    "address": "2850 Kerr Street, Los Angeles, CA",
+    "neighborhood_councils": [
+      "Glassell Park NC",
+      "Greater Cypress Park NC"
+    ],
+    "scope": "Targeted remediation, a multi-use event space for local and regional events, and activation of the river's edge at the Taylor Yard G2 Parcel along the LA River.",
+    "page_read": "2026-12-30"
+  },
+  "events": [
+    {
+      "id": "bpw-2026-07-13-2780-4",
+      "date": "2026-07-13",
+      "stage": "budget or contract change",
+      "text": "UPDATED FUNDING TABLE – TAYLOR YARD PASEO DEL RIO PROJECT AND PROPOSITION O WATER QUALITY IMPROVEMENT PROJECT: AUTHORIZE the adjustment of funding of Task Order Solicitation No. 48 for pre-design, design, environmental review and documentation, bid and award support, and design services during construction for the Taylor Yard Paseo del Rio Project and Proposition O Water Quality Improvement Project by Tetra Tech, as follows:",
+      "source": "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=24382",
+      "seen": "2026-12-30"
+    }
+  ]
+}

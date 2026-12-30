@@ -1,0 +1,35 @@
+{
+  "id": "uprs-8402",
+  "title": "Ballona Creek Multi-use Path Extension and Connections",
+  "work_orders": [
+    "E1909248"
+  ],
+  "council_districts": [
+    10
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 8402,
+    "title": "Ballona Creek Multi-use Path Extension and Connections",
+    "project_number": "X183",
+    "program": "Bridges, Sidewalks and Streets",
+    "phase": "Pre-Design",
+    "cost": "$43,338,000.00",
+    "funding": "General Fund, Anticipated funds, Active Transportation Program",
+    "council_districts": [
+      10
+    ],
+    "construction_start": "2030-02-03",
+    "construction_end": "2032-07-02",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=8402",
+    "listed": true,
+    "work_order": "E1909248",
+    "work_order_status": "Active",
+    "contractor": null,
+    "address": null,
+    "neighborhood_councils": [],
+    "scope": "The project will provide a combination of 1.6-miles of multi-use path and .4-miles of protected facilities as the northeastern extension of the existing 6.7-mile Class I Ballona Creek Multi-use Path from Syd Kronenthal Park in Culver City to the Mid-City community of the City of Los Angeles. A multi-use path is proposed from the current end of the path to a new Class IV facility on Fairfax Avenue; passing under Interstate 10 to a new Class I multi-use path on Cologne Street; to a new Class IV facility on Cochran Avenue; to the existing Class II Bike Paths on Venice Blvd. In addition, the project will provide 2.3-miles of path connections on local streets, thirteen trailheads and eight controlled pedestrian/cyclist crossings.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

@@ -1,0 +1,49 @@
+{
+  "id": "uprs-7236",
+  "title": "SSRP D CON 05 (H10 & N10)",
+  "work_orders": [
+    "SZC14158"
+  ],
+  "council_districts": [
+    1,
+    5,
+    9,
+    13
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 7236,
+    "title": "SSRP D CON 05 (H10 & N10)",
+    "project_number": "C1037",
+    "program": "Sewers",
+    "phase": "Construction",
+    "cost": "$3,878,679.00",
+    "funding": "Sewer Construction and Maintenance Fund",
+    "council_districts": [
+      1,
+      5,
+      9,
+      13
+    ],
+    "construction_start": "2025-05-23",
+    "construction_end": "2027-09-30",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=7236",
+    "listed": true,
+    "work_order": "SZC14158",
+    "work_order_status": "Active",
+    "contractor": "Ramona, Inc.",
+    "address": "various",
+    "neighborhood_councils": [
+      "Central Hollywood NC",
+      "Downtown Los Angeles NC",
+      "Empowerment Congress North Area NDC",
+      "Greater Wilshire NC",
+      "Mid City West CC",
+      "Pico-Union NC",
+      "Westlake South"
+    ],
+    "scope": "The SSRP D CON 05 (H10 & N10) will renew 10,524 reach-feet (1.99 reach-miles) of structural/ condition “D” of sewer lines as part of the Wastewater Collection System Secondary Sewer Renewal Program. The project area is bounded by Sunset Boulevard to the north; Figueroa Street to the east; Adams Boulevard to the south; and Hoover Street to the west. The original scope was identified by the LA Sanitation. Additionally, an existing 8-inch VCP, 144 feet-reach was added to scope of the project during the Design phase. The rescope consists of: R&R, spot repairs and/or lining 135 reach-feet of 6-inch pipes; R&R, spot repairs and/or lining 8,692 reach-feet of 8-inch pipes; R&R, spot repairs and/or lining 656 reach-feet of 10-inch pipes; R&R, spot repairs and/or lining 1,041 reach-feet of 12-inch pipes; Remove 4 Flush Tanks; Remove and Replace 2 Drop Maintenance Holes (MH); Remove 2 Lamp Holes and construct 2 new MHs; Remove and replace 1 existing MH; Remodeling 1 MH Base; Construct 3 new MHs; Adjust 18 MHs to grade; Install 9 service lateral connection; Reconnect 157 existing HCs.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

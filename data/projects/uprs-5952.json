@@ -1,0 +1,37 @@
+{
+  "id": "uprs-5952",
+  "title": "Hollywood Sanitation Yard",
+  "work_orders": [
+    "SZC13946"
+  ],
+  "council_districts": [
+    13
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 5952,
+    "title": "Hollywood Sanitation Yard",
+    "project_number": "G1011",
+    "program": "Municipal and Recreational Facilities",
+    "phase": "Construction",
+    "cost": "$19,279,400.00",
+    "funding": "Sewer Construction and Maintenance Fund",
+    "council_districts": [
+      13
+    ],
+    "construction_start": "2025-08-21",
+    "construction_end": "2027-10-15",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=5952",
+    "listed": true,
+    "work_order": "SZC13946",
+    "work_order_status": "Active",
+    "contractor": "PCN3 General Engineering Contractor",
+    "address": "6014 W Waring Ave., Hollywood, CA 90038",
+    "neighborhood_councils": [
+      "Central Hollywood NC"
+    ],
+    "scope": "Complete redevelopment of the 38,500 square-feet existing maintenance yard. The scope includes clearing the site of all existing developments, demolition of about 13,000 square-feet 4 single-story building structures, construction of a new 2-story building structure approximately 8,500 square-feet of floor area, 1,760 square-feet of storage building and 5,700 square-feet carport canopy structures, including, paved lot for both service trucks and employee parking, landscaping, and site security fencing. The proposed building will house offices, restrooms and shower facility, storage, and other amenities to support the daily yard operation. This project is an In-House design with consultant (IBI Group) to provide support on Cost Estimating,Constructability/Value Engineering, Methane Mitigation Design, LEED and Net-Zero-Energy certification.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

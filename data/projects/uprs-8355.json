@@ -1,0 +1,44 @@
+{
+  "id": "uprs-8355",
+  "title": "PP654-Ballona Creek Pumping Plant Rehabilitation Project",
+  "work_orders": [
+    "SZC14550"
+  ],
+  "council_districts": [
+    10
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 8355,
+    "title": "PP654-Ballona Creek Pumping Plant Rehabilitation Project",
+    "project_number": "C1081",
+    "program": "Sewers",
+    "phase": "Pre-Design",
+    "cost": "$6,179,785.00",
+    "funding": "Sewer Construction and Maintenance Fund",
+    "council_districts": [
+      10
+    ],
+    "construction_start": "2029-01-16",
+    "construction_end": "2030-07-12",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=8355",
+    "listed": true,
+    "work_order": "SZC14550",
+    "work_order_status": "Active",
+    "contractor": null,
+    "address": "5550 Inglewood Blvd, Culver City",
+    "neighborhood_councils": [],
+    "scope": "The scope of work includes but is not limited to: replace existing automatic circuit control with an automatic transfer system, replace (4) centrifugal pumps, upgrade the wet well, upgrade (2) generators, replace sump pump piping, upgrade lighting, replace railings and stairways, replace all hatches, replace doors, provide new sluice gate, upgrade water supply in wet well, upgrade HVAC in control room, provide higher level of security, replace grates, upgrade restrooms per LADBS, add protective anti-graffiti coating to outside walls, and upgrade entrance gate to plant.",
+    "page_read": "2026-12-30"
+  },
+  "events": [
+    {
+      "id": "bpw-2026-06-10-2750-3",
+      "date": "2026-06-10",
+      "stage": "consultant task order",
+      "text": "TASK ORDER SOLICITATION (TOS) NO. 99 – BALLONA CREEK PUMPING PLANT NO. 654 REHABILITATION PROJECT: AUTHORIZE the City Engineer to issue the task to Stantec, Inc. from the Pre-Qualified On-Call Wastewater and Environmental Engineering Services Consultants List to provide pre-design, design, and design support services during construction for the Ballona Creek Pumping Plant No. 654 Rehabilitation Project, as stated in TOS No. 99, with a budget authority of $1,218,446, including contingency.",
+      "source": "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=24195",
+      "seen": "2026-12-30"
+    }
+  ]
+}

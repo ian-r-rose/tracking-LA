@@ -1,0 +1,37 @@
+{
+  "id": "uprs-6818",
+  "title": "La Brea Avenue Complete Street Improvements",
+  "work_orders": [
+    "ECM0220V"
+  ],
+  "council_districts": [
+    10
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 6818,
+    "title": "La Brea Avenue Complete Street Improvements",
+    "project_number": "CS0018",
+    "program": "Bridges, Sidewalks and Streets",
+    "phase": "Design",
+    "cost": "$11,532,000.00",
+    "funding": "Other, Road Rehabilitation and Maintenance Fund",
+    "council_districts": [
+      10
+    ],
+    "construction_start": "2027-12-01",
+    "construction_end": "2029-11-28",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=6818",
+    "listed": true,
+    "work_order": "ECM0220V",
+    "work_order_status": "Active",
+    "contractor": null,
+    "address": "La Brea Av between Coliseum St and Adams Blvd",
+    "neighborhood_councils": [
+      "West Adams NC"
+    ],
+    "scope": "This project will provide street improvements that may consists of: Repairing damaged street pavement, curb and gutter, ADA compliant curb ramps and sidewalks Install Vision Zero safety elements including new traffic signals and upgrading existing ones with protected left turns.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

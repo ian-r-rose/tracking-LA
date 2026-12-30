@@ -1,0 +1,35 @@
+{
+  "id": "uprs-8704",
+  "title": "ESDR - 1810 N CRESCENT HEIGHTS BLVD",
+  "work_orders": [
+    "SZS11980"
+  ],
+  "council_districts": [
+    4
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 8704,
+    "title": "ESDR - 1810 N CRESCENT HEIGHTS BLVD",
+    "project_number": "J1009",
+    "program": "Water Quality and Storm Water",
+    "phase": "Construction",
+    "cost": "$25,000.00",
+    "funding": "Stormwater Pollution Abatement Fund",
+    "council_districts": [
+      4
+    ],
+    "construction_start": "2024-03-22",
+    "construction_end": "2028-05-26",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=8704",
+    "listed": true,
+    "work_order": "SZS11980",
+    "work_order_status": "Active",
+    "contractor": "Colich & Sons, L.P.",
+    "address": "1810 N CRESCENT HEIGHTS BLVD",
+    "neighborhood_councils": [],
+    "scope": "This project will investigate the access and drainage for the existing basin to determine scope of work for requested improvements.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

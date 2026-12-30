@@ -1,0 +1,46 @@
+{
+  "id": "uprs-8373",
+  "title": "PP 606-Dacotah Rehabilitation",
+  "work_orders": [
+    "SZC14549"
+  ],
+  "council_districts": [
+    14
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 8373,
+    "title": "PP 606-Dacotah Rehabilitation",
+    "project_number": "C1082",
+    "program": "Sewers",
+    "phase": "Pre-Design",
+    "cost": "$9,969,700.00",
+    "funding": "Sewer Construction and Maintenance Fund",
+    "council_districts": [
+      14
+    ],
+    "construction_start": "2029-01-09",
+    "construction_end": "2031-01-08",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=8373",
+    "listed": true,
+    "work_order": "SZC14549",
+    "work_order_status": "Active",
+    "contractor": null,
+    "address": "1164 Dacotah Street, Boyle Heights, CA 90023",
+    "neighborhood_councils": [
+      "Boyle Heights NC"
+    ],
+    "scope": "The scope of work includes the rehabilitation of the wet well lining, sluice gate/guide, Muffin Monster/Grinder inlet structure with bypass, wet well structure including the EBS float tree, and installation of a access hatch for the wet well. Work in the dry-well includes the replacement of five (5) pumps and five (5) motor, ancillary valves and piping, flowmeter, sump pump and dry-pit ventilation. As for the control room, work includes the replacement of the PLC controls/communication, Uninterruptable Power Source (UPS), Variable Frequency Drives (VFD), Motor Control Center (MCC), instrumentation, generator system, Automatic Transfer Switch (ATS), HVAC and lighting system. Scope of work includes the assessment and rehabilitation of the force main consisting of 20” ductile iron pipe (114.1’) and 21” VCP (1,636.8’).",
+    "page_read": "2026-12-30"
+  },
+  "events": [
+    {
+      "id": "bpw-2026-10-14-2847-5",
+      "date": "2026-10-14",
+      "stage": "consultant task order",
+      "text": "TASK ORDER SOLICITATION (TOS) NO. 101 – DACOTAH PUMPING PLANT NO. 606 REHABILITATION PROJECT: AUTHORIZE the City Engineer to issue the task to Lee & Ro, Inc. from the Pre-Qualified On-Call Wastewater and Environmental Engineering Services Consultants List to provide pre-design, design, and design support services during construction for the Dacotah Pumping Plant No. 606 Rehabilitation Project, as stated in TOS No. 101, with a budget authority of $1,328,604, including contingency.",
+      "source": "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=25144",
+      "seen": "2026-12-30"
+    }
+  ]
+}

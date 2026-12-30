@@ -1,0 +1,46 @@
+{
+  "id": "uprs-7671",
+  "title": "Hollenbeck Sewer Rehab",
+  "work_orders": [
+    "SZC14544"
+  ],
+  "council_districts": [
+    14
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 7671,
+    "title": "Hollenbeck Sewer Rehab",
+    "project_number": "C1063",
+    "program": "Sewers",
+    "phase": "Design",
+    "cost": "$13,691,000.00",
+    "funding": "Sewer Construction and Maintenance Fund",
+    "council_districts": [
+      14
+    ],
+    "construction_start": "2029-01-02",
+    "construction_end": "2031-06-30",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=7671",
+    "listed": true,
+    "work_order": "SZC14544",
+    "work_order_status": "Active",
+    "contractor": null,
+    "address": "4th Street to Boyle Avenue",
+    "neighborhood_councils": [
+      "Boyle Heights NC"
+    ],
+    "scope": "This project will remove and replace approximately 1,747 LF of existing 18-in diameter and rehab 291 LF of an 8-in diameter vitrified clay pipe (VCP) in the Lincoln Heights Primary Sewer Basin (PSB). The Lincoln Heights PSB is in central Los Angeles and is comprised of multiple sewer networks. The sewer pipe segments for this project are located within Hollenbeck Park with portions of the sewer pipe under Hollenbeck Park Lake. The 18-in sewer alignment runs between 4th St and Boyle Ave, from maintenance hole (MH) 515-10-050 to MH 515-10-098. Additionally, an 8-inch VCP sewer from Saint Louis St that connects to the 18-inch VCP sewer line at (MH) 515-10-080 will be rehabilitated. Project Inventory Characteristics: - Remove and replace approximately 1,747 LF of 18-inch VCP pipe (4 segments) - Rehabilitate 291 LF of 8-inch VCP pipe (1 segment) by UV-CIPP - Evaluate options to abandon, protect-in-place or take no action on one (1) maintenance hole - Rehabilitate six (6) maintenance holes - Reconnect six (6) wye connections",
+    "page_read": "2026-12-30"
+  },
+  "events": [
+    {
+      "id": "bpw-2026-10-07-2844-3",
+      "date": "2026-10-07",
+      "stage": "consultant task order",
+      "text": "REVISED WORK ORDER NUMBER – TASK ORDER SOLICITATION (TOS) NO. ED21-055 – HOLLENBECK PARK LAKE REHABILITATION AND SEWER REPLACEMENT PROJECT: AUTHORIZE the City Engineer to issue the task to Environmental Science Associates from the Pre-Qualified On-Call Environmental Documentation Consultant Services List to provide an Environmental Impact Report for the Hollenbeck Park Lake Rehabilitation and Sewer Replacement Project, as stated in TOS No. ED21-055, with a budget authority of $1,376,000, includi",
+      "source": "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=25089",
+      "seen": "2026-12-30"
+    }
+  ]
+}

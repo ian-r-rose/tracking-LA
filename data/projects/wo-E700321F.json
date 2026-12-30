@@ -1,0 +1,22 @@
+{
+  "id": "wo-E700321F",
+  "title": "INTERSECTION IMPROVEMENTS ON HYPERION AVENUE AND GLENDALE BOULEVARD PROJECT",
+  "work_orders": [
+    "E700321F"
+  ],
+  "council_districts": [
+    4,
+    13
+  ],
+  "first_seen": "2026-12-30",
+  "events": [
+    {
+      "id": "bpw-2026-07-27-2787-1",
+      "date": "2026-07-27",
+      "stage": "consultant task order",
+      "text": "TASK ORDER SOLICITATION (TOS) NO. 114 – INTERSECTION IMPROVEMENTS ON HYPERION AVENUE AND GLENDALE BOULEVARD PROJECT: AUTHORIZE the City Engineer to issue the task to Psomas, from the Pre-Qualified On-Call Bridge/Civil Engineering and Other Design and Support Services Consultants List to provide bid and award support and design support during construction for the Intersection Improvements on Hyperion Avenue and Glendale Boulevard Project, as stated in TOS No. 114, with a budget authority of $453,",
+      "source": "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=24488",
+      "seen": "2026-12-30"
+    }
+  ]
+}

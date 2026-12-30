@@ -1,0 +1,35 @@
+{
+  "id": "uprs-8485",
+  "title": "ESDR - 505 W 6th St-CB",
+  "work_orders": [
+    "SZS12060"
+  ],
+  "council_districts": [
+    14
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 8485,
+    "title": "ESDR - 505 W 6th St-CB",
+    "project_number": "J1093",
+    "program": "Water Quality and Storm Water",
+    "phase": "Construction",
+    "cost": "$37,000.00",
+    "funding": "Stormwater Pollution Abatement Fund",
+    "council_districts": [
+      14
+    ],
+    "construction_start": "2025-02-07",
+    "construction_end": "2026-02-06",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=8485",
+    "listed": true,
+    "work_order": "SZS12060",
+    "work_order_status": "Active",
+    "contractor": "Mike Prlich & Sons, Inc.",
+    "address": "505 W 6th Street",
+    "neighborhood_councils": [],
+    "scope": "This Emergency Storm Drain Repair (ESDR) project will perform an initial investigation to assess the catch basin and make repairs or replacement as necessary. This is needed to prevent any possible personal injury.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

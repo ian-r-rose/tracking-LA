@@ -1,0 +1,50 @@
+{
+  "id": "wo-E1909474",
+  "title": "Pico Boulevard Safety and Mobility Project",
+  "work_orders": [
+    "E1909474"
+  ],
+  "council_districts": [
+    1,
+    9,
+    10
+  ],
+  "first_seen": "2026-12-30",
+  "events": [
+    {
+      "id": "bpw-2026-07-22-2785-11",
+      "date": "2026-07-22",
+      "stage": "other",
+      "text": "PROJECT LABOR AGREEMENT – PICO BOULEVARD SAFETY AND MOBILITY PROJECT",
+      "source": "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=24455",
+      "seen": "2026-12-30"
+    },
+    {
+      "id": "bpw-2026-07-22-2785-4",
+      "date": "2026-07-22",
+      "stage": "advertised",
+      "text": "Specifications adopted; bids invited for Pico Boulevard Safety and Mobility Project, estimate $11,490,716; bids due Wednesday, August 26, 2026",
+      "source": "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=24455",
+      "amount": "$11,490,716",
+      "seen": "2026-12-30"
+    },
+    {
+      "id": "bpw-2026-08-26-2816-1",
+      "date": "2026-08-26",
+      "stage": "bids received",
+      "text": "Bids received for Pico Boulevard Safety and Mobility Project, estimate $11,490,716",
+      "source": "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=24708",
+      "amount": "$11,490,716",
+      "seen": "2026-12-30"
+    },
+    {
+      "id": "bpw-2026-12-18-2909-3",
+      "date": "2026-12-18",
+      "stage": "awarded",
+      "text": "CONTRACT AWARD – AXIOM GROUP (AXIOM): DECLARE Axiom, first low bidder, to be the lowest responsive, responsible bidder, and AWARD Axiom a contract for the Pico Boulevard Safety and Mobility Project for $11,453,385.25",
+      "source": "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=25776",
+      "amount": "$11,453,385.25",
+      "seen": "2026-12-30"
+    }
+  ]
+}

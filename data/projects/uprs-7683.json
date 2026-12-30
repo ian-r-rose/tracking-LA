@@ -1,0 +1,63 @@
+{
+  "id": "uprs-7683",
+  "title": "Sidewalk Repair Program - Package No. 62: Design/Build Access Request Acceleration Sites",
+  "work_orders": [
+    "E1908792"
+  ],
+  "council_districts": [
+    1,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 7683,
+    "title": "Sidewalk Repair Program - Package No. 62: Design/Build Access Request Acceleration Sites",
+    "project_number": "SP89",
+    "program": "Bridges, Sidewalks and Streets",
+    "phase": "Construction",
+    "cost": "$6,792,231.00",
+    "funding": "Road Rehabilitation and Maintenance Fund",
+    "council_districts": [
+      1,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "construction_start": "2023-05-12",
+    "construction_end": "2027-02-28",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=7683",
+    "listed": true,
+    "work_order": "E1908792",
+    "work_order_status": "Active",
+    "contractor": "Access Pacific, Inc.",
+    "address": "1400 COCHRAN",
+    "neighborhood_councils": [
+      "Varies"
+    ],
+    "scope": "Acceleration of sidewalk repairs and accessibility upgrades for 50 Access Request Sites via design/build construction method. Access Request projects reconstruct exisiting pedestrian facilities in response to requests from residents with mobility disabilities. The scope of work is limited to the removal of the specific ADA access barrier(s) identified by requestor/resident with a disability.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

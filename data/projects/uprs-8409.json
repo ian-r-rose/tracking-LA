@@ -1,0 +1,48 @@
+{
+  "id": "uprs-8409",
+  "title": "Sepulveda Blvd/Mulholland Dr Tunnel Repair Phase 1",
+  "work_orders": [
+    "E1909467"
+  ],
+  "council_districts": [
+    4,
+    5,
+    11
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 8409,
+    "title": "Sepulveda Blvd/Mulholland Dr Tunnel Repair Phase 1",
+    "project_number": "x185",
+    "program": "Bridges, Sidewalks and Streets",
+    "phase": "Pre-Design",
+    "cost": "$1,700,000.00",
+    "funding": "Capital and Technology Improvement Expenditure Pro",
+    "council_districts": [
+      4,
+      5,
+      11
+    ],
+    "construction_start": "2028-06-02",
+    "construction_end": "2028-12-01",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=8409",
+    "listed": true,
+    "work_order": "E1909467",
+    "work_order_status": "Active",
+    "contractor": null,
+    "address": "15951 W MULHOLLAND DR 90049",
+    "neighborhood_councils": [],
+    "scope": "The project addresses emergency structural repairs and design of long-term drainage improvements for the Sepulveda Boulevard Tunnel near Mulholland Drive. Persistent water infiltration has led to cracking, spalling, and tile detachment within the tunnel. Immediate work includes patching concrete, sealing cracks, replacing tiles, cleaning surfaces, and repairing potholes, while engineering services will design a new drainage system to prevent future damage. The project is funded through Senate Bill 1, Fund 59V, Account 50CZEO.",
+    "page_read": "2026-12-30"
+  },
+  "events": [
+    {
+      "id": "bpw-2026-05-18-2722-6",
+      "date": "2026-05-18",
+      "stage": "consultant task order",
+      "text": "TASK ORDER SOLICITATION (TOS) NO. 113 – SEPULVEDA BOULEVARD TUNNEL NEAR MULHOLLAND DRIVE PHASE 1 PROJECT: AUTHORIZE the City Engineer to issue the task to Mott MacDonald Group, Inc., from the Pre-Qualified On-Call Bridge/Civil Engineering and Other Design and Support Services Consultants List to provide engineering services for the Sepulveda Boulevard Tunnel Near Mulholland Drive Phase 1 Project, as stated in TOS No. 113, with a budget authority of $1,497,115, including contingency.",
+      "source": "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=23950",
+      "seen": "2026-12-30"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "uprs-6346",
+  "title": "NOS Rehab Unit 35 - Noble to Cedros",
+  "work_orders": [
+    "SZC13461"
+  ],
+  "council_districts": [
+    4
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 6346,
+    "title": "NOS Rehab Unit 35 - Noble to Cedros",
+    "project_number": "C982",
+    "program": "Sewers",
+    "phase": "Construction",
+    "cost": "$31,276,852.00",
+    "funding": "Sewer Construction and Maintenance Fund",
+    "council_districts": [
+      4
+    ],
+    "construction_start": "2023-10-02",
+    "construction_end": "2027-09-30",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=6346",
+    "listed": true,
+    "work_order": "SZC13461",
+    "work_order_status": "Active",
+    "contractor": "J. R. Pipeline Co., Inc.",
+    "address": null,
+    "neighborhood_councils": [
+      "Sherman Oaks NC",
+      "Van Nuys NC"
+    ],
+    "scope": "This project will rehabilitate portions of the existing North Outfall Sewer (NOS) between Burbank Blvd/Sepulveda Blvd and Magnolia Blvd/Cedros Ave. These portions of the existing NOS are approximately 6,230 (lineal foot)LF comprising: 2,268 feet of 24-inch (circular), 2,537 feet of 36-inch (semi-elliptical), 60 feet of 45-inch (semi-elliptical), and 1,366 feet of 51-inch (semi-elliptical) concrete tiled-lined sewer. Work includes the replacement or rehabilitation of 9 existing Maintenance Holes (MHs); construction of 4 buried MHs; cleaning the pipes by removing fallen tiles, debris and other obstructions; preparation of the NOS interior for the liner installation; sewer bypasses; odor and traffic control; (and reinstatement of existing house connections).",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

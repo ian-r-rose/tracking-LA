@@ -1,0 +1,37 @@
+{
+  "id": "uprs-6266",
+  "title": "NOS Rehab Unit 24 - Gaylord Dr to Keystone St",
+  "work_orders": [
+    "SZC14385"
+  ],
+  "council_districts": [
+    4
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 6266,
+    "title": "NOS Rehab Unit 24 - Gaylord Dr to Keystone St",
+    "project_number": "C967",
+    "program": "Sewers",
+    "phase": "Design",
+    "cost": "$14,250,881.00",
+    "funding": "Sewer Construction and Maintenance Fund",
+    "council_districts": [
+      4
+    ],
+    "construction_start": "2028-01-01",
+    "construction_end": "2029-12-31",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=6266",
+    "listed": true,
+    "work_order": "SZC14385",
+    "work_order_status": "Active",
+    "contractor": null,
+    "address": null,
+    "neighborhood_councils": [
+      "Los Feliz NC"
+    ],
+    "scope": "This project will rehabilitate portions of the existing North Outfall Sewer (NOS) between Gaylord Drive and Keystone Street. These portions of the existing NOS are approximately 2,207 linear reach feet comprising: 1,345 feet of 36- inch (Semi-Elliptical) concrete tile lined sewer and 862 feet of 48-inch (Semi-Elliptical) reinforced concrete tiled-lined sewer. In addition, the scope of work includes sewer cleaning of 1,074 feet of 60-inch (Circular) reinforced concrete tiled-lined sewer. Work includes the replacement or rehabilitation construction of maintenance holes; cleaning the pipes by removing fallen tiles, debris and other obstructions; preparation of the NOS interior for the liner installation; sewer bypasses; odor and traffic control; (and reinstatement of existing house connections).",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

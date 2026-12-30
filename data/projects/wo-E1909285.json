@@ -1,0 +1,21 @@
+{
+  "id": "wo-E1909285",
+  "title": "1ST STREET VIADUCT OVER GLENDALE BLVD FIRE DAMAGE REPAIR",
+  "work_orders": [
+    "E1909285"
+  ],
+  "council_districts": [
+    13
+  ],
+  "first_seen": "2026-12-30",
+  "events": [
+    {
+      "id": "bpw-2026-07-15-2781-7",
+      "date": "2026-07-15",
+      "stage": "completed",
+      "text": "CONTRACT ACCEPTANCE – 1ST STREET VIADUCT OVER GLENDALE BLVD FIRE DAMAGE REPAIR: ACCEPT this contract.",
+      "source": "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=24403",
+      "seen": "2026-12-30"
+    }
+  ]
+}

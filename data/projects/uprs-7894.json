@@ -1,0 +1,46 @@
+{
+  "id": "uprs-7894",
+  "title": "Ziegler Estate Phase II",
+  "work_orders": [
+    "E1908668"
+  ],
+  "council_districts": [
+    1
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 7894,
+    "title": "Ziegler Estate Phase II",
+    "project_number": "G1209",
+    "program": "Municipal and Recreational Facilities",
+    "phase": "Construction",
+    "cost": "$3,452,862.00",
+    "funding": "Community Development Block Grant",
+    "council_districts": [
+      1
+    ],
+    "construction_start": "2026-05-29",
+    "construction_end": "2028-07-15",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=7894",
+    "listed": true,
+    "work_order": "E1908668",
+    "work_order_status": "Active",
+    "contractor": "Department of General Services",
+    "address": "4601 N Figueroa St, Los Angeles, CA 90065",
+    "neighborhood_councils": [
+      "Arroyo Seco NC"
+    ],
+    "scope": "The repair and renovation of the Ziegler Estate building, a National Historic Landmark, including excavation, observation pits, soils analysis, structural framing and foundation system reinforcement, architectural restoration, re-roofing, and upgrade of electrical, plumbing and HVAC systems.",
+    "page_read": "2026-12-30"
+  },
+  "events": [
+    {
+      "id": "bpw-2026-09-23-2832-7",
+      "date": "2026-09-23",
+      "stage": "consultant task order",
+      "text": "REVISED SOLE SOURCE TASK ORDER SOLICITATION (TOS) NO.ED21-041 – ZIEGLER ESTATE PROJECT: AUTHORIZE the City Engineer to issue a revision of the sole source task for TOS No. ED21-041 to ICF Jones & Stokes, Inc., increasing the budget authority from $36,120 to $58,921.91, including contingency, for environmental support services for the Ziegler Estate Project.",
+      "source": "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=24906",
+      "seen": "2026-12-30"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "uprs-8899",
+  "title": "ESDR - 3851 Clayton Avenue-CB",
+  "work_orders": [
+    "SZS12110"
+  ],
+  "council_districts": [
+    4
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 8899,
+    "title": "ESDR - 3851 Clayton Avenue-CB",
+    "project_number": "J1142",
+    "program": "Water Quality and Storm Water",
+    "phase": "Bid & Award",
+    "cost": "$25,000.00",
+    "funding": "Stormwater Pollution Abatement Fund",
+    "council_districts": [
+      4
+    ],
+    "construction_start": "2027-01-05",
+    "construction_end": "2028-01-03",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=8899",
+    "listed": true,
+    "work_order": "SZS12110",
+    "work_order_status": "Active",
+    "contractor": null,
+    "address": "3851 W CLAYTON AVE 90027",
+    "neighborhood_councils": [],
+    "scope": "This Emergency Storm Drain Repair (ESDR) project will perform an initial investigation to assess the existing grating basin and make repairs or replacement as necessary.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

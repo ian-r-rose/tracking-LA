@@ -1,0 +1,37 @@
+{
+  "id": "uprs-8401",
+  "title": "Sunset Plaza Drive (1816) Bulkhead - DWP",
+  "work_orders": [
+    "E1909455"
+  ],
+  "council_districts": [
+    4
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 8401,
+    "title": "Sunset Plaza Drive (1816) Bulkhead - DWP",
+    "project_number": "M1251",
+    "program": "Bridges, Sidewalks and Streets",
+    "phase": "Design",
+    "cost": "$756,000.00",
+    "funding": "Department of Water and Power",
+    "council_districts": [
+      4
+    ],
+    "construction_start": "2027-09-15",
+    "construction_end": "2028-02-12",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=8401",
+    "listed": true,
+    "work_order": "E1909455",
+    "work_order_status": "Active",
+    "contractor": null,
+    "address": "1816 Sunset Plaza Drive",
+    "neighborhood_councils": [
+      "Bel Air-Beverly Crest NC"
+    ],
+    "scope": "This project will repair a washout with a new bulkhead, (approx. L=24-ft, H=10-ft) per LADWP request.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

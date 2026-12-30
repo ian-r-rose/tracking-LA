@@ -1,0 +1,37 @@
+{
+  "id": "uprs-7660",
+  "title": "Benjamin Franklin Library Renovations",
+  "work_orders": [
+    "E1908948"
+  ],
+  "council_districts": [
+    14
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 7660,
+    "title": "Benjamin Franklin Library Renovations",
+    "project_number": "G1194",
+    "program": "Municipal and Recreational Facilities",
+    "phase": "Construction",
+    "cost": "$5,500,000.00",
+    "funding": "Library Bond 98",
+    "council_districts": [
+      14
+    ],
+    "construction_start": "2025-11-15",
+    "construction_end": "2027-05-30",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=7660",
+    "listed": true,
+    "work_order": "E1908948",
+    "work_order_status": "Active",
+    "contractor": "Department of General Services",
+    "address": "2200 E. 1st St. Los Angeles, CA 90033",
+    "neighborhood_councils": [
+      "Boyle Heights NC"
+    ],
+    "scope": "Design and construction of new tenant improvements, new programs such as Adult Literacy & New Americans Centers, structural upgrades for known structural deficiencies, adjustments to the building egress, upgrades to the building electrical systems to meet the City’s Electrification goals, including new Photovoltaics, Battery Energy Storage System (BESS), Electric Vehicle charging stations, and improvements to the site, including cool pavement in the parking lot and addition of landscaping. Additional pending scope includes LEED Certification (Leadership in Energy and Environmental Design).",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

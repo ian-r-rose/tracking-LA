@@ -1,0 +1,37 @@
+{
+  "id": "uprs-7558",
+  "title": "ESDR - 948 E. 2nd St - Lateral",
+  "work_orders": [
+    "SZS11825"
+  ],
+  "council_districts": [
+    14
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 7558,
+    "title": "ESDR - 948 E. 2nd St - Lateral",
+    "project_number": "J851",
+    "program": "Water Quality and Storm Water",
+    "phase": "Construction",
+    "cost": "$60,000.00",
+    "funding": "Stormwater Pollution Abatement Fund",
+    "council_districts": [
+      14
+    ],
+    "construction_start": "2021-03-10",
+    "construction_end": "2024-06-25",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=7558",
+    "listed": true,
+    "work_order": "SZS11825",
+    "work_order_status": "Active",
+    "contractor": "Colich and Sons, L.P.",
+    "address": "948 E. 2ND Street",
+    "neighborhood_councils": [
+      "Arts District Little Tokyo"
+    ],
+    "scope": "This Emergency Storm Drain Repair (ESDR) project will perform an initial investigation, including CCTV, to assess the condition of the 12-inch diameter VCP storm drain lateral, spot repair to retrieve the lodged cleaning equipment, and make repairs as necessary. The contractor is also instructed to secure the site by installing steel plates over the section of damaged street.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

@@ -1,0 +1,37 @@
+{
+  "id": "uprs-8290",
+  "title": "LASAN Washington Yard EV Charging Stations",
+  "work_orders": [
+    "E1909312"
+  ],
+  "council_districts": [
+    14
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 8290,
+    "title": "LASAN Washington Yard EV Charging Stations",
+    "project_number": "G1305",
+    "program": "Municipal and Recreational Facilities",
+    "phase": "Design",
+    "cost": "$173,000.00",
+    "funding": "Municipal Improvement Corp of Los Angeles",
+    "council_districts": [
+      14
+    ],
+    "construction_start": "2027-02-17",
+    "construction_end": "2027-08-16",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=8290",
+    "listed": true,
+    "work_order": "E1909312",
+    "work_order_status": "Active",
+    "contractor": null,
+    "address": "2649 E WASHINGTON BLVD 90021",
+    "neighborhood_councils": [
+      "Downtown Los Angeles NC"
+    ],
+    "scope": "This is a Design project that will construct three (3) Level 2 EV charging stations in the LASAN Washington Yard located at 2649 E. Washington Blvd., Los Angeles, CA 90021. BOE’s role is to provide engineering design and technical support.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

@@ -1,0 +1,35 @@
+{
+  "id": "uprs-8252",
+  "title": "1604 Eubank at Q St-PPlant 678",
+  "work_orders": [
+    "SZS11944"
+  ],
+  "council_districts": [
+    1
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 8252,
+    "title": "1604 Eubank at Q St-PPlant 678",
+    "project_number": "J973",
+    "program": "Water Quality and Storm Water",
+    "phase": "Construction",
+    "cost": "$230,000.00",
+    "funding": "Stormwater Pollution Abatement Fund",
+    "council_districts": [
+      1
+    ],
+    "construction_start": "2023-11-21",
+    "construction_end": "2024-11-20",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=8252",
+    "listed": true,
+    "work_order": "SZS11944",
+    "work_order_status": "Active",
+    "contractor": "Vido Artukovich & Son",
+    "address": "1604 Eubank St.",
+    "neighborhood_councils": [],
+    "scope": "this Emergency Storm Drain Repair (ESDR) project will perform an initial investigation to assess the existing mix flow pump, discharge line and valves and make repairs or replacemment as necessary. This is needed to prevent any possible personal injury.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

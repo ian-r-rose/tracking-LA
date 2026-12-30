@@ -1,0 +1,35 @@
+{
+  "id": "uprs-7884",
+  "title": "ESDR - 6100 Pine Crest Drive - F&C",
+  "work_orders": [
+    "SZS11904"
+  ],
+  "council_districts": [
+    14
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 7884,
+    "title": "ESDR - 6100 Pine Crest Drive - F&C",
+    "project_number": "J930",
+    "program": "Water Quality and Storm Water",
+    "phase": "Construction",
+    "cost": "$25,000.00",
+    "funding": "Stormwater Pollution Abatement Fund",
+    "council_districts": [
+      14
+    ],
+    "construction_start": "2023-02-28",
+    "construction_end": "2024-06-27",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=7884",
+    "listed": true,
+    "work_order": "SZS11904",
+    "work_order_status": "Active",
+    "contractor": "Ferreira Construction, Co., Inc",
+    "address": "6100 Pine Crest Drive",
+    "neighborhood_councils": [],
+    "scope": "This Emergency Storm Drain Repair project will assess the buried cover and opening of the maintenance hole (CLAMMS ID 46712466161077) on Pine Crest Drive, 35-ft west of Ebey Drive. The contractor is directed to adjust the maintenance hole to grade and restore street to its original condition.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

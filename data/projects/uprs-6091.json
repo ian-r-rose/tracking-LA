@@ -1,0 +1,46 @@
+{
+  "id": "uprs-6091",
+  "title": "Sixth Street Viaduct - Park, Arts, and River Connectivity (PARC) Improvements",
+  "work_orders": [
+    "E700235F"
+  ],
+  "council_districts": [
+    14
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 6091,
+    "title": "Sixth Street Viaduct - Park, Arts, and River Connectivity (PARC) Improvements",
+    "project_number": "X149J",
+    "program": "Municipal and Recreational Facilities",
+    "phase": "Construction",
+    "cost": "$67,675,003.00",
+    "funding": "Private or other agency, Community Redevelopment Agency, Proposition K, Municipal Improvement Corp of Los Angeles, Other",
+    "council_districts": [
+      14
+    ],
+    "construction_start": "2023-09-25",
+    "construction_end": "2027-02-28",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=6091",
+    "listed": true,
+    "work_order": "E700235F",
+    "work_order_status": "Active",
+    "contractor": "Los Angeles Engineering, Inc.",
+    "address": "Sixth Steet Viaduct",
+    "neighborhood_councils": [
+      "Arts District Little Tokyo"
+    ],
+    "scope": "Development of a new 12 acre park underneath and adjacent to the Sixth Street Viaduct from Mateo Street on the west to the US101 freeway to the east. The park features walking/jogging paths, dog parks, restroom buildings, Rec & Park staff building, cafe building, performance arts plaza, adult fitness equipment, synthetic soccer field, multi-purpose fields, basketball court, children's mister area, picnicking/grilling areas, general landscaping and irrigation, fencing, lighting, and tunnel improvements.",
+    "page_read": "2026-12-30"
+  },
+  "events": [
+    {
+      "id": "bpw-2026-04-15-2694-4",
+      "date": "2026-04-15",
+      "stage": "other",
+      "text": "GRANT AGREEMENT – SIXTH STREET VIADUCT - PARK, ARTS, RIVER CONNECTIVITY IMPROVEMENTS PROJECT: GRANT AGREEMENT – SIXTH STREET VIADUCT - PARK, ARTS, RIVER CONNECTIVITY IMPROVEMENTS PROJECT",
+      "source": "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=23610",
+      "seen": "2026-12-30"
+    }
+  ]
+}

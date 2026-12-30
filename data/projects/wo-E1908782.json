@@ -1,0 +1,22 @@
+{
+  "id": "wo-E1908782",
+  "title": "SIDEWALK REPAIR PROGRAM – SMALL SIDEWALK REPAIR ACCESS REQUEST ACCELERATION PACKAGE NO. 21",
+  "work_orders": [
+    "E1908782"
+  ],
+  "council_districts": [
+    9,
+    14
+  ],
+  "first_seen": "2026-12-30",
+  "events": [
+    {
+      "id": "bpw-2026-01-21-2623-11",
+      "date": "2026-01-21",
+      "stage": "completed",
+      "text": "CONTRACT ACCEPTANCE – SIDEWALK REPAIR PROGRAM – SMALL SIDEWALK REPAIR ACCESS REQUEST ACCELERATION PACKAGE NO. 21: ACCEPT this contract.",
+      "source": "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=22826",
+      "seen": "2026-12-30"
+    }
+  ]
+}

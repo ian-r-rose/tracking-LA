@@ -1,0 +1,35 @@
+{
+  "id": "uprs-8512",
+  "title": "ESDR - 17300 Figueroa St-CB",
+  "work_orders": [
+    "SZS11984"
+  ],
+  "council_districts": [
+    1
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 8512,
+    "title": "ESDR - 17300 Figueroa St-CB",
+    "project_number": "J1013",
+    "program": "Water Quality and Storm Water",
+    "phase": "Construction",
+    "cost": "$25,000.00",
+    "funding": "Stormwater Pollution Abatement Fund",
+    "council_districts": [
+      1
+    ],
+    "construction_start": "2024-04-02",
+    "construction_end": "2025-12-31",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=8512",
+    "listed": true,
+    "work_order": "SZS11984",
+    "work_order_status": "Active",
+    "contractor": "Mike Bubalo Const.",
+    "address": "17300 Figueroa Street",
+    "neighborhood_councils": [],
+    "scope": "This Emergency Storm Drain Repair (ESDR) project will perform an initial investigation to assess the catch basin and make repairs or replacement as necessary. This is needed to prevent any possible personal injury.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

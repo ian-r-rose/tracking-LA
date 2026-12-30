@@ -1,0 +1,38 @@
+{
+  "id": "uprs-7588",
+  "title": "AHSC Round 5 - 619 Westlake STI & TRA Improvements",
+  "work_orders": [
+    "E1908906"
+  ],
+  "council_districts": [
+    1
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 7588,
+    "title": "AHSC Round 5 - 619 Westlake STI & TRA Improvements",
+    "project_number": "M1137",
+    "program": "Bridges, Sidewalks and Streets",
+    "phase": "Design",
+    "cost": "$3,710,363.00",
+    "funding": "Affordable Housing and Sustainable Communities",
+    "council_districts": [
+      1
+    ],
+    "construction_start": "2027-08-02",
+    "construction_end": "2028-07-31",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=7588",
+    "listed": true,
+    "work_order": "E1908906",
+    "work_order_status": "Active",
+    "contractor": null,
+    "address": "619 S. Westlake Ave",
+    "neighborhood_councils": [
+      "MacArthur Park NC",
+      "Westlake South"
+    ],
+    "scope": "The scope of work for the Sustainable Transportation Infrastructure (STI) and Transportation Related Infrastructure (TRA) includes the following: • Sidewalk and curb ramp replacements and upgrades • Addition of curb extensions and crosswalks • Addition of protected bicycle lanes • Addition of bus shelters and bus stop lights • Addition of new trees and signage",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

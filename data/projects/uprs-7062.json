@@ -1,0 +1,37 @@
+{
+  "id": "uprs-7062",
+  "title": "AHSC Round 4 - Hollywood Arts Collective STI & TRA Improvements",
+  "work_orders": [
+    "E1908682"
+  ],
+  "council_districts": [
+    13
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 7062,
+    "title": "AHSC Round 4 - Hollywood Arts Collective STI & TRA Improvements",
+    "project_number": "M1078",
+    "program": "Bridges, Sidewalks and Streets",
+    "phase": "Construction",
+    "cost": "$5,198,778.00",
+    "funding": "Capital and Technology Improvement Expenditure Pro, Affordable Housing and Sustainable Communities",
+    "council_districts": [
+      13
+    ],
+    "construction_start": "2025-10-14",
+    "construction_end": "2027-11-12",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=7062",
+    "listed": true,
+    "work_order": "E1908682",
+    "work_order_status": "Active",
+    "contractor": "Excel Paving",
+    "address": "1637 N Wilcox Ave, 90028",
+    "neighborhood_councils": [
+      "Central Hollywood NC"
+    ],
+    "scope": "This project is part of the Affordable Housing and Sustainable Communities (AHSC) grant, Cycle 4. The City of Los Angeles is responsible for implementing the Sustainable Transportation Infrastructure (STI) and Transit Related Amenities (TRA) scope of the grant. The STI/TRA scope includes the following: Sidewalk and curb ramp replacement/upgrades, curb extensions, new or upgraded high visibility crosswalks, bicycle boulevard treatments including Class III pavement markings, traffic calming and crossing enhancements, bike racks, parkway enhancements, new street trees, bus stop enhancements including lighting installation and upgrades, a new bus shelter and bus benches, and the upgrade from diesel to electric engine of a replacement LADOT DASH Transit bus.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

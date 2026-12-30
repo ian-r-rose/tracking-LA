@@ -1,0 +1,37 @@
+{
+  "id": "uprs-8181",
+  "title": "Tuxedo Terrace (5761) Bulkhead",
+  "work_orders": [
+    "E1909411"
+  ],
+  "council_districts": [
+    4
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 8181,
+    "title": "Tuxedo Terrace (5761) Bulkhead",
+    "project_number": "M1224",
+    "program": "Bridges, Sidewalks and Streets",
+    "phase": "Construction",
+    "cost": "$449,000.00",
+    "funding": "Road Rehabilitation and Maintenance Fund",
+    "council_districts": [
+      4
+    ],
+    "construction_start": "2026-09-03",
+    "construction_end": "2027-06-01",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=8181",
+    "listed": true,
+    "work_order": "E1909411",
+    "work_order_status": "Active",
+    "contractor": "Clarke Contracting Corp.",
+    "address": "5761 Tuxedo Terrace",
+    "neighborhood_councils": [
+      "Hollywood United NC"
+    ],
+    "scope": "This project removes and replaces an existing failing retaining wall (H=7.5-ft, L=24-ft).",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

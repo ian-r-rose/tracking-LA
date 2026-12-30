@@ -1,0 +1,45 @@
+{
+  "id": "wo-E1909519",
+  "title": "Sidewalk Repair Program – Package No. 81: Access Request Sites",
+  "work_orders": [
+    "E1909519"
+  ],
+  "council_districts": [
+    1,
+    4,
+    8,
+    9,
+    13,
+    14
+  ],
+  "first_seen": "2026-12-30",
+  "events": [
+    {
+      "id": "bpw-2026-02-25-2652-5",
+      "date": "2026-02-25",
+      "stage": "advertised",
+      "text": "Specifications adopted; bids invited for Sidewalk Repair Program – Package No. 81: Access Request Sites, estimate $2,487,553; bids due Wednesday, April 15, 2026",
+      "source": "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=23137",
+      "amount": "$2,487,553",
+      "seen": "2026-12-30"
+    },
+    {
+      "id": "bpw-2026-04-15-2694-2",
+      "date": "2026-04-15",
+      "stage": "bids received",
+      "text": "Bids received for Sidewalk Repair Program – Package No. 81: Access Request Sites, estimate $2,487,553",
+      "source": "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=23610",
+      "amount": "$2,487,553",
+      "seen": "2026-12-30"
+    },
+    {
+      "id": "bpw-2026-08-07-2804-4",
+      "date": "2026-08-07",
+      "stage": "awarded",
+      "text": "CONTRACT AWARD – SIDEWALK REPAIR PROGRAM - PACKAGE NO. 81: ACCESS REQUEST SITES: DECLARE, Axiom Group (Axiom), first low bidder, to be the lowest responsive, responsible bidder, and AWARD Axiom a contract for the Sidewalk Repair Program - Package No. 81: Access Request Sites Project for $2,103,577.50",
+      "source": "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=24584",
+      "amount": "$2,103,577.50",
+      "seen": "2026-12-30"
+    }
+  ]
+}

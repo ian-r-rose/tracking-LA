@@ -1,0 +1,35 @@
+{
+  "id": "uprs-8926",
+  "title": "ESDR - 216 N AVENUE 18",
+  "work_orders": [
+    "SZS12119"
+  ],
+  "council_districts": [
+    1
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 8926,
+    "title": "ESDR - 216 N AVENUE 18",
+    "project_number": "J1151",
+    "program": "Water Quality and Storm Water",
+    "phase": "Construction",
+    "cost": "$10,000.00",
+    "funding": "",
+    "council_districts": [
+      1
+    ],
+    "construction_start": "2026-05-14",
+    "construction_end": "2027-05-12",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=8926",
+    "listed": true,
+    "work_order": "SZS12119",
+    "work_order_status": "Active",
+    "contractor": "Kodrich Construction",
+    "address": "216 N AVENUE 18 90031",
+    "neighborhood_councils": [],
+    "scope": "Replace vandalized backflow preventer, pressure regulating valve, and associated security cage, part of park irrigation system.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

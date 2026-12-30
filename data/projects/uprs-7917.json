@@ -1,0 +1,37 @@
+{
+  "id": "uprs-7917",
+  "title": "AHSC Round 6 - Crocker Umeya Apartments STI & TRA Improvements",
+  "work_orders": [
+    "E1909417"
+  ],
+  "council_districts": [
+    14
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 7917,
+    "title": "AHSC Round 6 - Crocker Umeya Apartments STI & TRA Improvements",
+    "project_number": "M1180",
+    "program": "Bridges, Sidewalks and Streets",
+    "phase": "Pre-Design",
+    "cost": "$5,339,576.00",
+    "funding": "State Fund",
+    "council_districts": [
+      14
+    ],
+    "construction_start": "2028-08-02",
+    "construction_end": "2029-07-31",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=7917",
+    "listed": true,
+    "work_order": "E1909417",
+    "work_order_status": "Active",
+    "contractor": null,
+    "address": "Croker and 4th and various locations",
+    "neighborhood_councils": [
+      "Arts District Little Tokyo"
+    ],
+    "scope": "This project is part of the Affordable Housing and Sustainable Communities (AHSC) state grant, Round 6. The project aims to reduce greenhouse gas emissions and improve mobility by providing Sustainable Transportation Infrastructure (STI) and Transit Related Amenities (TRA). Improvements will include sidewalk repairs, curb extensions, curb ramps, crosswalks, High Intensity Activated Crosswalk (HAWK), Leading Pedestrian Interval (LPI), bikeways, Rapid Rectangular Flashing Beacon (RRFB), concrete bus pads, street tree planting and lighting upgrades.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

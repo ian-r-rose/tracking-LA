@@ -1,0 +1,35 @@
+{
+  "id": "uprs-8918",
+  "title": "ESDR - 3622 E 6TH ST - CB",
+  "work_orders": [
+    "SZS12118"
+  ],
+  "council_districts": [
+    14
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 8918,
+    "title": "ESDR - 3622 E 6TH ST - CB",
+    "project_number": "J1150",
+    "program": "Water Quality and Storm Water",
+    "phase": "Construction",
+    "cost": "$40,000.00",
+    "funding": "Stormwater Pollution Abatement Fund",
+    "council_districts": [
+      14
+    ],
+    "construction_start": "2025-12-24",
+    "construction_end": "2026-12-23",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=8918",
+    "listed": true,
+    "work_order": "SZS12118",
+    "work_order_status": "Active",
+    "contractor": "MNR Construction Inc.",
+    "address": "3639 E 6TH ST 90023",
+    "neighborhood_councils": [],
+    "scope": "The contractor is directed to stabilize the site and then remove and replace the existing CB deck and replace with new CB deck per S-351-1.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

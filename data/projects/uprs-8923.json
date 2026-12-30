@@ -1,0 +1,35 @@
+{
+  "id": "uprs-8923",
+  "title": "ESDR - N/E Corner of Hollywood Blvd & Ivar Ave",
+  "work_orders": [
+    "SZS12047"
+  ],
+  "council_districts": [
+    13
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 8923,
+    "title": "ESDR - N/E Corner of Hollywood Blvd & Ivar Ave",
+    "project_number": "J1080",
+    "program": "Water Quality and Storm Water",
+    "phase": "Construction",
+    "cost": "$5,000.00",
+    "funding": "Stormwater Pollution Abatement Fund",
+    "council_districts": [
+      13
+    ],
+    "construction_start": "2025-10-31",
+    "construction_end": "2026-12-22",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=8923",
+    "listed": true,
+    "work_order": "SZS12047",
+    "work_order_status": "Active",
+    "contractor": "Clarke Contracting Corp.",
+    "address": "6349 W Hollywood Blvd 90028",
+    "neighborhood_councils": [],
+    "scope": "LASAN has reported that the existing catch basin deck in the northwest corner of the intersection of Hollywood Blvd & Ivar Ave, fronting Hollywood Blvd, (CLAMMS ID 46913461111026) is broken with a void, creating a sidewalk hazard. The contractor is directed to secure the void with cement board and concrete.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

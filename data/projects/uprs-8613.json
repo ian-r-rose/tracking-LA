@@ -1,0 +1,46 @@
+{
+  "id": "uprs-8613",
+  "title": "Middle Zoo Adaptive Reuse",
+  "work_orders": [
+    "E1909492"
+  ],
+  "council_districts": [
+    4
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 8613,
+    "title": "Middle Zoo Adaptive Reuse",
+    "project_number": "G1280",
+    "program": "Municipal and Recreational Facilities",
+    "phase": "Design",
+    "cost": "$12,750,450.00",
+    "funding": "Municipal Improvement Corp of Los Angeles",
+    "council_districts": [
+      4
+    ],
+    "construction_start": "2027-11-06",
+    "construction_end": "2028-09-23",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=8613",
+    "listed": true,
+    "work_order": "E1909492",
+    "work_order_status": "Active",
+    "contractor": null,
+    "address": "5333 Zoo Dr, Los Angeles, CA 90027",
+    "neighborhood_councils": [
+      "Los Feliz NC"
+    ],
+    "scope": "Adaptive reuse of the former Elephants of Asia exhibit to house giraffe, ostriches, yellow-backed duikers, and rhinoceros.",
+    "page_read": "2026-12-30"
+  },
+  "events": [
+    {
+      "id": "bpw-2026-08-12-2806-13",
+      "date": "2026-08-12",
+      "stage": "consultant task order",
+      "text": "TASK ORDER SOLICITATION (TOS) NO. 25-009 – MIDDLE ZOO ADAPTIVE REUSE PROJECT: AUTHORIZE the City Engineer to issue the task to Carrier Johnson + Culture from the Pre-Qualified On-Call Architectural and Related Professional Services Consultants List to provide professional design and construction administration services for the Middle Zoo Adaptive Reuse Project, as stated in TOS No. 25-009, with a budget authority of $1,200,000, including contingency.",
+      "source": "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=24618",
+      "seen": "2026-12-30"
+    }
+  ]
+}

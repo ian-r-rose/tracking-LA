@@ -1,0 +1,62 @@
+{
+  "id": "uprs-6331",
+  "title": "Pio Pico Pocket Park and Parking Structure",
+  "work_orders": [
+    "E1908188"
+  ],
+  "council_districts": [
+    10
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 6331,
+    "title": "Pio Pico Pocket Park and Parking Structure",
+    "project_number": "G1078",
+    "program": "Municipal and Recreational Facilities",
+    "phase": "Construction",
+    "cost": "$29,161,082.00",
+    "funding": "General Fund, Community Redevelopment Agency, Community Development Block Grant, Quimby",
+    "council_districts": [
+      10
+    ],
+    "construction_start": "2024-06-08",
+    "construction_end": "2027-02-05",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=6331",
+    "listed": true,
+    "work_order": "E1908188",
+    "work_order_status": "Active",
+    "contractor": "Ford Construction Co., Inc.",
+    "address": "694 South Oxford Avenue, Los Angeles CA 90005",
+    "neighborhood_councils": [
+      "North Hollywood West NC"
+    ],
+    "scope": "The project consists of developing a pocket park in the 0.60-acre property, the construction of an underground parking structure with a capacity of at least 50 (fifty) parking spaces. In addition 70 (seventy) bicycle racks will be added adjacent to the Library. Modify the existing street parking along 7th Street to accommodate 20 (twenty) parking spaces and 10 (ten) parking spaces at Serrano Avenue. The project design architecturally integrates the existing library façade with the new pocket park and surrounding open spaces as an integral park space. The project design refurbishes all facades, and modifies the west and South side with a new design.",
+    "page_read": "2026-12-30"
+  },
+  "events": [
+    {
+      "id": "bpw-2026-02-02-2643-1",
+      "date": "2026-02-02",
+      "stage": "consultant task order",
+      "text": "REVISED TASK ORDER SOLICITATION (TOS) NO. 17-065A – KLEINFELDER, INC.: AUTHORIZE the City Engineer to issue a revision of the task for TOS No. 17-065A to Kleinfelder, Inc., increasing the budget authority from $144,692 to $218,410 for geotechnical and environmental engineering services for the Pio Pico Library Pocket Park Project.",
+      "source": "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=22928",
+      "seen": "2026-12-30"
+    },
+    {
+      "id": "bpw-2026-04-06-2690-11",
+      "date": "2026-04-06",
+      "stage": "other",
+      "text": "FUNDING SOURCE – PIO PICO LIBRARY POCKET PARK PROJECT: AUTHORIZE the change to the funding allocation sources for the project as shown in the table.",
+      "source": "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=23503",
+      "seen": "2026-12-30"
+    },
+    {
+      "id": "bpw-2026-08-31-2818-2",
+      "date": "2026-08-31",
+      "stage": "consultant task order",
+      "text": "REVISED TASK ORDER SOLICITATION (TOS) NO. 17-065A – PIO PICO LIBRARY POCKET PARK PROJECT: AUTHORIZE the City Engineer to issue a second revision of the task for TOS No. 17-065A to Kleinfelder, Inc., increasing the budget authority from $218,410 to $260,635 for geotechnical and environmental engineering services for the Pio Pico Library Pocket Park Project.",
+      "source": "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=24738",
+      "seen": "2026-12-30"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "uprs-5549",
+  "title": "Griffith Park Phase III - Water System, Trails and Picnic Areas",
+  "work_orders": [
+    "E170139A"
+  ],
+  "council_districts": [
+    4
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 5549,
+    "title": "Griffith Park Phase III - Water System, Trails and Picnic Areas",
+    "project_number": "K330",
+    "program": "Municipal and Recreational Facilities",
+    "phase": "Design",
+    "cost": "$756,294.00",
+    "funding": "Proposition K",
+    "council_districts": [
+      4
+    ],
+    "construction_start": "2027-07-02",
+    "construction_end": "2028-12-31",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=5549",
+    "listed": true,
+    "work_order": "E170139A",
+    "work_order_status": "Active",
+    "contractor": "RAP On-Call Contractor",
+    "address": "Griffith Park - various areas",
+    "neighborhood_councils": [
+      "Los Feliz NC"
+    ],
+    "scope": "The Proposition K line item scope of work is to make \"improvements to roads, trails, water system, restrooms, picnic areas, [and] pave live steamers parking lot.\" The Phase III work focuses on improvements to the water system, walking trails and picnic areas. The improvements to the water system will be the replacement of the Cedar Grove irrigation system, which will be constructed by RAP Forces. Refer to K236 for Phase I and K252 for Phase II.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

@@ -1,0 +1,37 @@
+{
+  "id": "uprs-8184",
+  "title": "Tregnan Golf Academy Road Repair - RAP",
+  "work_orders": [
+    "E1909256"
+  ],
+  "council_districts": [
+    4
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 8184,
+    "title": "Tregnan Golf Academy Road Repair - RAP",
+    "project_number": "M1227",
+    "program": "Bridges, Sidewalks and Streets",
+    "phase": "Right of Way/Approvals",
+    "cost": "$1,627,880.00",
+    "funding": "Recreation and Parks Fund 302",
+    "council_districts": [
+      4
+    ],
+    "construction_start": "2027-08-16",
+    "construction_end": "2028-04-13",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=8184",
+    "listed": true,
+    "work_order": "E1909256",
+    "work_order_status": "Active",
+    "contractor": null,
+    "address": "4151 Griffith Park Drive",
+    "neighborhood_councils": [
+      "Atwater Village NC"
+    ],
+    "scope": "This project will remove and reconstruct a failed retaining wall leading to Tregnan Golf Academy at the request of RAP (L=130-ft, H=6-ft)",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

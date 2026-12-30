@@ -1,0 +1,26 @@
+{
+  "id": "wo-S33WFIGU",
+  "title": "STANTEC CONSULTING SERVICES, INC. (STANTEC)",
+  "work_orders": [
+    "S33WFIGU",
+    "S33WMARI",
+    "S33WMISS",
+    "S33WROSE",
+    "S33WPALM"
+  ],
+  "council_districts": [
+    1,
+    14
+  ],
+  "first_seen": "2026-12-30",
+  "events": [
+    {
+      "id": "bpw-2026-12-09-2905-4",
+      "date": "2026-12-09",
+      "stage": "consultant task order",
+      "text": "REVISED TASK ORDER SOLICITATION NO.14 – STANTEC CONSULTING SERVICES, INC. (STANTEC): AUTHORIZE the City Engineer to issue a third revision of the task for TOS No.14 to Stantec, increasing the budget authority from $2,200,000 to $2,870,000, for design support services for the Los Angeles River and Arroyo Seco Low Flow Diversion Projects.",
+      "source": "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=25686",
+      "seen": "2026-12-30"
+    }
+  ]
+}

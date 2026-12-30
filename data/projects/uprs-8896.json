@@ -1,0 +1,35 @@
+{
+  "id": "uprs-8896",
+  "title": "ESDR - 3715 N Valley Meadow Road-Bypass",
+  "work_orders": [
+    "SZS12155"
+  ],
+  "council_districts": [
+    4
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 8896,
+    "title": "ESDR - 3715 N Valley Meadow Road-Bypass",
+    "project_number": "J1187",
+    "program": "Water Quality and Storm Water",
+    "phase": "Construction",
+    "cost": "$300,000.00",
+    "funding": "Stormwater Pollution Abatement Fund",
+    "council_districts": [
+      4
+    ],
+    "construction_start": "2026-09-04",
+    "construction_end": "2027-04-15",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=8896",
+    "listed": true,
+    "work_order": "SZS12155",
+    "work_order_status": "Active",
+    "contractor": null,
+    "address": "3715 N Valley Meadow Road 91436",
+    "neighborhood_councils": [],
+    "scope": "This project will perform bypass operations during significant wet weather events throughout the FY26/27 wet weather season (Oct 15, 2026 - Apr 15, 2027)",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

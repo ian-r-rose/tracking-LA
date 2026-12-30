@@ -1,0 +1,35 @@
+{
+  "id": "uprs-8537",
+  "title": "483 N San Fernando Rd",
+  "work_orders": [
+    "E1909424"
+  ],
+  "council_districts": [
+    1
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 8537,
+    "title": "483 N San Fernando Rd",
+    "project_number": "H84",
+    "program": "Municipal and Recreational Facilities",
+    "phase": "Design",
+    "cost": "$10,000,000.00",
+    "funding": "Prop HHH",
+    "council_districts": [
+      1
+    ],
+    "construction_start": "2027-10-14",
+    "construction_end": "2028-06-14",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=8537",
+    "listed": true,
+    "work_order": "E1909424",
+    "work_order_status": "Active",
+    "contractor": null,
+    "address": "483 N San Fernando Rd",
+    "neighborhood_councils": [],
+    "scope": "Provide new homeless medical services and parking for the THV for the existing Caltrans property, located adjacent to this project. Scope of work would include new paving with parking striping and bumpers, regrading to meet accessibility requirements, replacing fence and vehicular gate, providing new pedestrian gate, providing new service from LADWP, and providing lighting and security for the entire lot.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

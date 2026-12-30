@@ -1,0 +1,37 @@
+{
+  "id": "uprs-7456",
+  "title": "LAGWRP Substation US-AWPDF",
+  "work_orders": [
+    "SZL11241"
+  ],
+  "council_districts": [
+    13
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 7456,
+    "title": "LAGWRP Substation US-AWPDF",
+    "project_number": "4202",
+    "program": "Water Reclamation Plants",
+    "phase": "Design",
+    "cost": "$7,571,000.00",
+    "funding": "Sewer Construction and Maintenance Fund",
+    "council_districts": [
+      13
+    ],
+    "construction_start": "2030-11-11",
+    "construction_end": "2033-05-18",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=7456",
+    "listed": true,
+    "work_order": "SZL11241",
+    "work_order_status": "Active",
+    "contractor": null,
+    "address": "4600 Colorado Blvd, Los Angeles, CA 90039",
+    "neighborhood_councils": [
+      "Atwater Village NC"
+    ],
+    "scope": "New project LAGWRP SUBSTATION US-AWPDF Project will provide for procurement and installation of: (1) Designated substation for the LAGWRP AWPDF Project (CIP 4210) (2) Underground concrete encased ductbank with PVC schedule 40 conduits from existing main switchgear MS-2 (3) Service transformers (4) Switching/controlling equipment (5) Power metering, power monitoring Project will provide power for the following systems: (1) AWPF consisting of O3/BAC, MF, RO and UV/AOP; (2) Water Features, Non-interactive water features (Flow-through), Interactive water features, non-flow-through splash pad “spring” for public recreation and other water features (spring, stream, wetland, confluence and reservoir and landscaping and lighting.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

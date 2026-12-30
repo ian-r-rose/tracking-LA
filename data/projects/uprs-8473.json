@@ -1,0 +1,35 @@
+{
+  "id": "uprs-8473",
+  "title": "ESDR - 3911 W Adams Blvd-SD",
+  "work_orders": [
+    "SZS12043"
+  ],
+  "council_districts": [
+    10
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 8473,
+    "title": "ESDR - 3911 W Adams Blvd-SD",
+    "project_number": "J1076",
+    "program": "Water Quality and Storm Water",
+    "phase": "Construction",
+    "cost": "$225,000.00",
+    "funding": "Stormwater Pollution Abatement Fund",
+    "council_districts": [
+      10
+    ],
+    "construction_start": "2024-11-22",
+    "construction_end": "2026-03-21",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=8473",
+    "listed": true,
+    "work_order": "SZS12043",
+    "work_order_status": "Active",
+    "contractor": "Clarke Contracting Corp.",
+    "address": "3911 W Adams Blvd",
+    "neighborhood_councils": [],
+    "scope": "This Emergency Storm Drain Repair (ESDR) project will perform an initial investigation of the three storm drain reaches and make repairs or replacement as necessary. This is needed to prevent any possible personal injury.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

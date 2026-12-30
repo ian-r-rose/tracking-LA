@@ -1,0 +1,21 @@
+{
+  "id": "wo-E1909302",
+  "title": "REVISED CONSTRUCTION BUDGET AND ORDER – CLARKE CONTRACTING CORPORATION (CLARKE)",
+  "work_orders": [
+    "E1909302"
+  ],
+  "council_districts": [
+    13
+  ],
+  "first_seen": "2026-12-30",
+  "events": [
+    {
+      "id": "bpw-2026-05-04-2717-2",
+      "date": "2026-05-04",
+      "stage": "budget or contract change",
+      "text": "REVISED CONSTRUCTION BUDGET AND ORDER – CLARKE CONTRACTING CORPORATION (CLARKE): AUTHORIZE a revised construction budget of $635,442.82, including contingency, for the Avon Street (1923) Bulkhead Project;",
+      "source": "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=23822",
+      "seen": "2026-12-30"
+    }
+  ]
+}

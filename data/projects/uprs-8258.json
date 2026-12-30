@@ -1,0 +1,35 @@
+{
+  "id": "uprs-8258",
+  "title": "ESDR - 2300 N Chelan Dr - Debris Basin",
+  "work_orders": [
+    "SZS11954"
+  ],
+  "council_districts": [
+    4
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 8258,
+    "title": "ESDR - 2300 N Chelan Dr - Debris Basin",
+    "project_number": "J983",
+    "program": "Water Quality and Storm Water",
+    "phase": "Construction",
+    "cost": "$88,525.00",
+    "funding": "Stormwater Pollution Abatement Fund",
+    "council_districts": [
+      4
+    ],
+    "construction_start": "2024-01-23",
+    "construction_end": "2025-01-22",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=8258",
+    "listed": true,
+    "work_order": "SZS11954",
+    "work_order_status": "Active",
+    "contractor": "PPC Construction, Inc.",
+    "address": "2300 N Chelan Drive",
+    "neighborhood_councils": [],
+    "scope": "This Emergency Storm Drain Repair (ESDR) project will perform an initial investigation to assess the debris catch basin and make repairs or replacement as necessary. This is needed to prevent any possible personal injury.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

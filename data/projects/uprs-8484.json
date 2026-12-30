@@ -1,0 +1,35 @@
+{
+  "id": "uprs-8484",
+  "title": "ESDR - 1016 S Kenmore Avenue",
+  "work_orders": [
+    "SZS12057"
+  ],
+  "council_districts": [
+    10
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 8484,
+    "title": "ESDR - 1016 S Kenmore Avenue",
+    "project_number": "J1090",
+    "program": "Water Quality and Storm Water",
+    "phase": "Construction",
+    "cost": "$25,000.00",
+    "funding": "Stormwater Pollution Abatement Fund",
+    "council_districts": [
+      10
+    ],
+    "construction_start": "2025-01-31",
+    "construction_end": "2026-06-29",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=8484",
+    "listed": true,
+    "work_order": "SZS12057",
+    "work_order_status": "Active",
+    "contractor": "Spiniello Companies",
+    "address": "1016 Kenmore Ave",
+    "neighborhood_councils": [],
+    "scope": "This Emergency Storm Drain Repair (ESDR) project will perform an initial investigation to assess the cover and opening of the catch basin (CLAMMS ID 51708461111064) and make repairs or replacement as necessary. This is needed to prevent any possible personal injury.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

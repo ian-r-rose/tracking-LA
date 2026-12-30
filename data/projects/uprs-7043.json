@@ -1,0 +1,72 @@
+{
+  "id": "uprs-7043",
+  "title": "MacArthur Lake Stormwater Capture Project",
+  "work_orders": [
+    "S343MSWC"
+  ],
+  "council_districts": [
+    1
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 7043,
+    "title": "MacArthur Lake Stormwater Capture Project",
+    "project_number": "1920R004",
+    "program": "Water Quality and Storm Water",
+    "phase": "Bid & Award",
+    "cost": "$26,691,000.00",
+    "funding": "Measure W",
+    "council_districts": [
+      1
+    ],
+    "construction_start": "2027-01-02",
+    "construction_end": "2029-12-31",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=7043",
+    "listed": true,
+    "work_order": "S343MSWC",
+    "work_order_status": "Active",
+    "contractor": null,
+    "address": "2230 West 6th St, Los Angeles 90057",
+    "neighborhood_councils": [
+      "MacArthur Park NC"
+    ],
+    "scope": "The MacArthur Lake Stormwater Capture Project is designed to capture, store, and treat stormwater to sustainably replenish the lake, directly offsetting current potable water use. Beyond local park benefits, the project will improve water quality for both MacArthur Lake and the downstream Ballona Creek Watershed. Furthermore, the project will deliver targeted benefits to the Westlake neighborhood, a disadvantaged community in Council District 1. These community enhancements include landscaping, nature-based solutions, school greening, and land use improvements that preserve and elevate this vital Los Angeles Historic-Cultural Monument.",
+    "page_read": "2026-12-30"
+  },
+  "events": [
+    {
+      "id": "bpw-2026-07-22-2785-3",
+      "date": "2026-07-22",
+      "stage": "advertised",
+      "text": "Specifications adopted; bids invited for MacArthur Lake Stormwater Capture Project, estimate $26,690,660; bids due Wednesday, August 26, 2026",
+      "source": "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=24455",
+      "amount": "$26,690,660",
+      "seen": "2026-12-30"
+    },
+    {
+      "id": "bpw-2026-08-19-2812-3",
+      "date": "2026-08-19",
+      "stage": "bid date changed",
+      "text": "BID EXTENSION – MACARTHUR LAKE STORMWATER CAPTURE PROJECT: GRANT an extension of the bid date from August 26, 2026 to September 2, 2026",
+      "source": "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=24684",
+      "seen": "2026-12-30"
+    },
+    {
+      "id": "bpw-2026-09-02-2823-2",
+      "date": "2026-09-02",
+      "stage": "bids received",
+      "text": "Bids received for MacArthur Lake Stormwater Capture Project, estimate $26,690,660",
+      "source": "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=24762",
+      "amount": "$26,690,660",
+      "seen": "2026-12-30"
+    },
+    {
+      "id": "bpw-2026-09-25-2833-3",
+      "date": "2026-09-25",
+      "stage": "bids withdrawn",
+      "text": "REQUEST TO WITHDRAW BIDS – MACARTHUR LAKE STORMWATER CAPTURE PROJECT: APPROVE the request to withdraw Bids for Mehta Mechanical Company, Inc., DBA MMC, Inc. and Environmental Construction, Inc. for the MacArthur Lake Stormwater Capture Project.",
+      "source": "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=24951",
+      "seen": "2026-12-30"
+    }
+  ]
+}

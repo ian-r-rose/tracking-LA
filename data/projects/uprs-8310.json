@@ -1,0 +1,35 @@
+{
+  "id": "uprs-8310",
+  "title": "Ventura Boulevard and Woodman Avenue Mobility Safety",
+  "work_orders": [
+    "E1909580"
+  ],
+  "council_districts": [
+    4
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 8310,
+    "title": "Ventura Boulevard and Woodman Avenue Mobility Safety",
+    "project_number": "M2405",
+    "program": "Bridges, Sidewalks and Streets",
+    "phase": "Pre-Design",
+    "cost": "$1,274,387.00",
+    "funding": "Private or other agency",
+    "council_districts": [
+      4
+    ],
+    "construction_start": "2028-04-02",
+    "construction_end": "2029-03-31",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=8310",
+    "listed": true,
+    "work_order": "E1909580",
+    "work_order_status": "Active",
+    "contractor": null,
+    "address": "Ventura Boulevard at Woodman Avenue",
+    "neighborhood_councils": [],
+    "scope": "The original project to widen the roadway, Woodman Ave at Ventura Blvd Improvement (WO. E1908174), was instructed to be terminated and re-scoped to prioritize safety and accessibility for walking, bicycling, and taking transit, and for persons with mobility disabilities per Council File 16-0518-S1. This new project will improve Ventura Blvd and Woodman Ave intersection by constructing a curb extension at the northwest corner, reconstructing curb ramps to the current ADA standards at all intersection corners and reconstructing the catch basins and curb and gutter at the southeast intersection corner.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

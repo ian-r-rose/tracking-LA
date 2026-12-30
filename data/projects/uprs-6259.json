@@ -1,0 +1,49 @@
+{
+  "id": "uprs-6259",
+  "title": "NOS Rehab Unit 20 & 21 - Zoo Dr. Right-of-Way to Doran St.",
+  "work_orders": [
+    "SZC13947"
+  ],
+  "council_districts": [
+    4,
+    13
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 6259,
+    "title": "NOS Rehab Unit 20 & 21 - Zoo Dr. Right-of-Way to Doran St.",
+    "project_number": "C960",
+    "program": "Sewers",
+    "phase": "Construction",
+    "cost": "$21,852,765.00",
+    "funding": "Sewer Construction and Maintenance Fund",
+    "council_districts": [
+      4,
+      13
+    ],
+    "construction_start": "2025-05-23",
+    "construction_end": "2027-06-30",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=6259",
+    "listed": true,
+    "work_order": "SZC13947",
+    "work_order_status": "Active",
+    "contractor": "Spiniello Companies",
+    "address": null,
+    "neighborhood_councils": [
+      "Atwater Village NC",
+      "Los Feliz NC"
+    ],
+    "scope": "This project will rehabilitate portions of the existing North Outfall Sewer from Zoo Dr. Right-of-Way through the Interstate 5 Freeway and 134 Ventura Freeway to Doran St. These portions of the existing North Outfall Sewer are approximately 6,090 Lineal Foot from comprising approximately: 3,615 feet of 48-inch (Semi-Elliptical) Concrete clay tile-lined pipe 825 feet of 42-inch (Circular) Concrete pipe 825 feet of 24-inch (Circular) Vitrified Clay Pipe 825 feet of 21-inch (Circular) Vitrified Clay Pipe The work includes cleaning the pipe by removing the fallen tiles, debris and other obstructions and rehabilitation. Existing siphons will be cleaned and rehabilitated. Existing maintenance holes will be replaced and rehabilitated to restore the structural integrity. Additionally, sewer bypassing along with traffic and odor control will be required. The work on the 134 Ventura Freeway shall be performed using a 24/7 work duration, subject to Caltrans approval.",
+    "page_read": "2026-12-30"
+  },
+  "events": [
+    {
+      "id": "bpw-2026-04-20-2696-4",
+      "date": "2026-04-20",
+      "stage": "change order",
+      "text": "REVISED BUDGET AND ISSUE CHANGE ORDER NO. 2 – SPINIELLO INFRASTRUCTURE WEST, INC.: AUTHORIZE $1,500,000 in additional contingency and APPROVE a revised construction budget of $21,852,765.30 for the North Outfall Sewer Rehabilitation Units 20 and 21 - Zoo Drive Right-of-way to Doran Street Project",
+      "source": "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=23681",
+      "seen": "2026-12-30"
+    }
+  ]
+}

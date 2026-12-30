@@ -1,0 +1,37 @@
+{
+  "id": "uprs-8820",
+  "title": "Cypress Park Branch Library Decarbonization Phase 2",
+  "work_orders": [
+    "E1909565"
+  ],
+  "council_districts": [
+    1
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 8820,
+    "title": "Cypress Park Branch Library Decarbonization Phase 2",
+    "project_number": "BD10",
+    "program": "Municipal and Recreational Facilities",
+    "phase": "Pre-Design",
+    "cost": "$2,400,000.00",
+    "funding": "Engineering Special Services Fund Number 682",
+    "council_districts": [
+      1
+    ],
+    "construction_start": "2027-08-17",
+    "construction_end": "2028-11-15",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=8820",
+    "listed": true,
+    "work_order": "E1909565",
+    "work_order_status": "Active",
+    "contractor": null,
+    "address": "1150 Cypress Ave, Los Angeles, CA 90065",
+    "neighborhood_councils": [
+      "Greater Cypress Park NC"
+    ],
+    "scope": "The scope of work includes installing a new 72.6 kW (approx.) roof-mounted photovoltaic (PV) system on the existing sloped clay tile roof with a net-energy meter (NEM). Construct a new exterior CMU enclosure for two outdoor-rated DC-coupled battery energy storage system (BESS) cabinets. Carefully removed and preserved existing clay tile to replace the existing underlayment with new underlayment and reinstall the existing clay tile along with the PV roof-mounted bracket anchor. Retrofit/modifications to the existing service switchboard to install a new 600A circuit breaker.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

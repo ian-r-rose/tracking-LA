@@ -1,0 +1,37 @@
+{
+  "id": "uprs-7782",
+  "title": "Safety Railing near 1780 Rotary Drive",
+  "work_orders": [
+    "E1909018"
+  ],
+  "council_districts": [
+    13
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 7782,
+    "title": "Safety Railing near 1780 Rotary Drive",
+    "project_number": "M1162",
+    "program": "Bridges, Sidewalks and Streets",
+    "phase": "Pre-Design",
+    "cost": "$75,000.00",
+    "funding": "Capital and Technology Improvement Expenditure Pro",
+    "council_districts": [
+      13
+    ],
+    "construction_start": "2028-08-02",
+    "construction_end": "2029-07-31",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=7782",
+    "listed": true,
+    "work_order": "E1909018",
+    "work_order_status": "Active",
+    "contractor": null,
+    "address": "Stairway connecting Rotary Dr to Redesdale Ave in",
+    "neighborhood_councils": [
+      "Silver Lake NC"
+    ],
+    "scope": "This project will install a handrail onto the curbing wall along the stairway currently connecting Rotary Drive to Redesdale Ave in a hillside area. The public stairway is built on top of an existing easement and the handrail will provide additional safety for users of this public facility.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

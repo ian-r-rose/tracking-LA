@@ -1,0 +1,37 @@
+{
+  "id": "uprs-8399",
+  "title": "Benner Street (5966) Pipe and Board",
+  "work_orders": [
+    "E1909498"
+  ],
+  "council_districts": [
+    1
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 8399,
+    "title": "Benner Street (5966) Pipe and Board",
+    "project_number": "M1250",
+    "program": "Bridges, Sidewalks and Streets",
+    "phase": "Construction",
+    "cost": "$309,980.00",
+    "funding": "Road Rehabilitation and Maintenance Fund",
+    "council_districts": [
+      1
+    ],
+    "construction_start": "2026-12-04",
+    "construction_end": "2027-05-31",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=8399",
+    "listed": true,
+    "work_order": "E1909498",
+    "work_order_status": "Active",
+    "contractor": null,
+    "address": "5966 Benner Street, 90042",
+    "neighborhood_councils": [
+      "Historic Highland Park NC"
+    ],
+    "scope": "This project installs a new pipe and board structure (approx. L=56-ft, H=4-ft), and removes and reinstalls the sidewalk, curb and gutter.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

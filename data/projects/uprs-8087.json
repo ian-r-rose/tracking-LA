@@ -1,0 +1,37 @@
+{
+  "id": "uprs-8087",
+  "title": "Mayfair Hotel Phase 2: Soft story Seismic Retrofit & MEP Replacement",
+  "work_orders": [
+    "E1909202"
+  ],
+  "council_districts": [
+    1
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 8087,
+    "title": "Mayfair Hotel Phase 2: Soft story Seismic Retrofit & MEP Replacement",
+    "project_number": "H61",
+    "program": "Municipal and Recreational Facilities",
+    "phase": "Design",
+    "cost": "$18,500,000.00",
+    "funding": "Prop HHH, General Purpose City Purposes Fund",
+    "council_districts": [
+      1
+    ],
+    "construction_start": "2027-10-31",
+    "construction_end": "2029-04-30",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=8087",
+    "listed": true,
+    "work_order": "E1909202",
+    "work_order_status": "Active",
+    "contractor": null,
+    "address": "1256 W 7th St, Los Angeles, CA 90017",
+    "neighborhood_councils": [
+      "Westlake South"
+    ],
+    "scope": "Soft story Seismic Retrofit & MEP Replacement for Design and Construction.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

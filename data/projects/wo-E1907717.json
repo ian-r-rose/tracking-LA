@@ -1,0 +1,22 @@
+{
+  "id": "wo-E1907717",
+  "title": "Los Angeles Neighborhood Initiative Koreatown, Federal ID No. HPLUL-5006(642)",
+  "work_orders": [
+    "E1907717"
+  ],
+  "council_districts": [
+    10
+  ],
+  "first_seen": "2026-12-30",
+  "events": [
+    {
+      "id": "bpw-2026-01-14-2621-6",
+      "date": "2026-01-14",
+      "stage": "awarded",
+      "text": "CONTRACT AWARD – GERONIMO CONCRETE, INC. – LOS ANGELES NEIGHBORHOOD INITIATIVE KOREATOWN: AUTHORIZE the President or two members of the Board to execute the contract after approval as to form has been obtained from the City Attorney.",
+      "source": "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=22756",
+      "amount": "$285,322",
+      "seen": "2026-12-30"
+    }
+  ]
+}

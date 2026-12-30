@@ -1,0 +1,39 @@
+{
+  "id": "uprs-8313",
+  "title": "Bridge Repair Maintenance Group 2",
+  "work_orders": [
+    "E1909307"
+  ],
+  "council_districts": [
+    2,
+    3,
+    4
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 8313,
+    "title": "Bridge Repair Maintenance Group 2",
+    "project_number": "X180",
+    "program": "Bridges, Sidewalks and Streets",
+    "phase": "Bid & Award",
+    "cost": "$451,000.00",
+    "funding": "Capital and Technology Improvement Expenditure Pro",
+    "council_districts": [
+      2,
+      3,
+      4
+    ],
+    "construction_start": "2027-02-02",
+    "construction_end": "2027-08-01",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=8313",
+    "listed": true,
+    "work_order": "E1909307",
+    "work_order_status": "Active",
+    "contractor": null,
+    "address": "Various sites",
+    "neighborhood_councils": [],
+    "scope": "The project involves emergency repairs at the following three bridge locations: Sunnyslope Pedestrian Bridge (Council District 4) Coldwater Canyon/Burbank Blvd over Tujunga Wash (Council Districts 2 & 4) Doman Avenue Pedestrian Bridge (Council District 3) The scope of work include crack and spall repairs, patching, resurfacing, bridge railing restoration, and any additional work necessary to restore structural integrity and complete reconstruction.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

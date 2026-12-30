@@ -1,0 +1,35 @@
+{
+  "id": "uprs-7922",
+  "title": "ESDR - 301 S New Hampshire Ave - VCP",
+  "work_orders": [
+    "SZS11907"
+  ],
+  "council_districts": [
+    10
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 7922,
+    "title": "ESDR - 301 S New Hampshire Ave - VCP",
+    "project_number": "J933",
+    "program": "Water Quality and Storm Water",
+    "phase": "Construction",
+    "cost": "$25,000.00",
+    "funding": "Stormwater Pollution Abatement Fund",
+    "council_districts": [
+      10
+    ],
+    "construction_start": "2023-03-09",
+    "construction_end": "2024-06-08",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=7922",
+    "listed": true,
+    "work_order": "SZS11907",
+    "work_order_status": "Active",
+    "contractor": "Vido Artukovich & Son",
+    "address": "301 S New Hampshire Ave",
+    "neighborhood_councils": [],
+    "scope": "This Emergency Storm Drain Repair (ESDR) project perform an initial investigation to assess the 12-inch VCP storm drain pipe near storm drain structure CLAMMS ID 49316467171004 which was broken by Department of Water and Power during water main repair. The contractor was directed to repair the damaged storm drain pipe to allow runoff to drain properly.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

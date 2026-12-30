@@ -1,0 +1,46 @@
+{
+  "id": "uprs-8016",
+  "title": "PP605 San Pascual Rehabilitation",
+  "work_orders": [
+    "SZC14386"
+  ],
+  "council_districts": [
+    14
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 8016,
+    "title": "PP605 San Pascual Rehabilitation",
+    "project_number": "C1075",
+    "program": "Sewers",
+    "phase": "Design",
+    "cost": "$5,561,640.00",
+    "funding": "Sewer Construction and Maintenance Fund",
+    "council_districts": [
+      14
+    ],
+    "construction_start": "2027-09-08",
+    "construction_end": "2029-02-07",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=8016",
+    "listed": true,
+    "work_order": "SZC14386",
+    "work_order_status": "Active",
+    "contractor": null,
+    "address": "1051 San Pascual Avenue, Los Angeles",
+    "neighborhood_councils": [
+      "Historic Highland Park NC"
+    ],
+    "scope": "The project will rehabilitate the San Pascual Pumping Plant PP#605,located at 1051 San Pascual Avenue, Highlnad Park, Ca 90042. The San Pascual pumping Plant receives its flow from a secondary sewer system through an 8 in diameter pipe, meaning the flow is much smaller. The work includes replacing the pneumatic ejector pump with 2 submersible pumps, replace pump room ventilation, replacing the sump pump and sump pump grates, and the sump pump wet well, conduits, the uninterruptable Power Source (UPS) and replacing the motor control center(MCC). Updating the programmable Logic Controller(PLC) and replacing lighting, piping, the entry way with spring loaded hatch cover, reconfiguring the stairway and applying waterproof coating and paint on the pump control rooms and a bypass system.",
+    "page_read": "2026-12-30"
+  },
+  "events": [
+    {
+      "id": "bpw-2026-11-04-2875-6",
+      "date": "2026-11-04",
+      "stage": "consultant task order",
+      "text": "REVISED TASK ORDER SOLICITATION (TOS) NO. 84 – ARCADIS U.S., INC. (ARCADIS): AUTHORIZE the City Engineer to issue a revision of the task for TOS No. 84 to Arcadis, increasing the budget authority from $849,342 to $1,054,000 for pre-design, design, and design support services during construction for the San Pascual Pumping Plant No. 605 Rehabilitation Project.",
+      "source": "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=25301",
+      "seen": "2026-12-30"
+    }
+  ]
+}

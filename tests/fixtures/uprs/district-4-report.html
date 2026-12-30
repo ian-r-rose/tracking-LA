@@ -1,0 +1,1974 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Council District Report | Bureau of Engineering</title>
+    <style>
+        :root { --la-blue: #003366; --text-dark: #1a1a1a; --section-bg: #d9e4f0; --subsection-bg: #eaf1f8; --table-header-bg: #e8f0fe; --table-header-text: #1a3c6e; --border-color: #5a7da8; --row-alt-bg: #f7f9fc; --badge-border: #85a8db; }
+        body { font-family: "Segoe UI", Tahoma, Geneva, sans-serif; font-size: 1rem; line-height: 1.6; color: var(--text-dark); margin: 0; padding: 2rem; background: #fff; }
+        .container { max-width: 1200px; margin: 0 auto; }
+        header[role="banner"] { border-bottom: 2px solid var(--la-blue); padding-bottom: 1rem; margin-bottom: 1.5rem; }
+        .header-flex { display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.5rem; }
+        h1 { text-align: center; color: var(--la-blue); font-size: 1.75rem; margin: 0.5rem 0 0.25rem 0; }
+        .report-subtitle { text-align: center; font-size: 0.95rem; color: var(--text-dark); margin: 0; }
+        h2 { background: var(--section-bg); padding: 0.6rem 0.75rem; border-left: 5px solid var(--la-blue); color: var(--la-blue); font-size: 1.3rem; margin: 2rem 0 0.25rem 0; }
+        .council-person { font-size: 0.95rem; color: var(--text-dark); margin: 0 0 0.75rem 0.75rem; font-style: italic; }
+        h3 { background: var(--subsection-bg); padding: 0.4rem 0.75rem; border-left: 4px solid #6a9fd8; color: var(--la-blue); font-size: 1.1rem; margin: 1.25rem 0 0.5rem 0; }
+        .cd-table { width: 100%; border-collapse: collapse; margin-bottom: 1.25rem; border: 1px solid var(--border-color); }
+        .cd-table caption { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+        .cd-table thead th { background: var(--table-header-bg); color: var(--table-header-text); font-weight: bold; text-align: left; padding: 0.6rem 0.5rem; border: 1px solid var(--border-color); vertical-align: bottom; font-size: 0.9rem; }
+        .cd-table tbody td { padding: 0.5rem; border: 1px solid #c0c8d4; vertical-align: top; font-size: 0.9rem; }
+        .cd-table tbody tr:nth-child(even) { background: var(--row-alt-bg); }
+        .cd-table .col-no { width: 3%; text-align: center; } .cd-table .col-title { width: 28%; } .cd-table .col-cost { width: 18%; text-align: right; } .cd-table .col-pm { width: 18%; } .cd-table .col-status { width: 15%; text-align: center; } .cd-table .col-dates { width: 18%; text-align: center; }
+        .project-number, .funding-source, .pm-phone, .council-district { display: block; font-size: 0.85rem; color: #444; }
+        .badge { background: var(--table-header-bg); color: var(--table-header-text); padding: 0.15rem 0.5rem; border: 1px solid var(--badge-border); font-weight: bold; border-radius: 4px; font-size: 0.85rem; }
+        .project-link { color: var(--la-blue); text-decoration: underline; font-weight: bold; }
+        .project-link:hover, .project-link:focus { outline: 2px solid var(--la-blue); outline-offset: 2px; }
+        .district-summary { font-size: 0.9rem; color: var(--text-dark); margin: 0.5rem 0 0.25rem 0.75rem; font-weight: bold; }
+        footer { margin-top: 2rem; border-top: 2px solid var(--la-blue); padding-top: 1rem; }
+        .no-results { padding: 2rem; text-align: center; font-style: italic; color: #555; }
+        .skip-link { position: absolute; top: -40px; left: 0; background: var(--la-blue); color: #fff; padding: 0.5rem 1rem; z-index: 100; text-decoration: none; font-weight: bold; }
+        .skip-link:focus { top: 0; }
+        .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+
+        /* =====================================================================
+           COVER PAGE  (page 1)
+           ===================================================================== */
+        .cover-page {
+            max-width: 1200px;
+            margin: 0 auto 2rem auto;
+            padding: 0;
+            box-sizing: border-box;
+            }
+        .cover-top-bar {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            border-bottom: 3px solid var(--la-blue);
+            padding-bottom: 0.35rem;
+            margin-bottom: 1.25rem;
+            }
+        .cover-district-heading {
+            font-size: 1.75rem;
+            font-weight: bold;
+            color: var(--la-blue);
+            margin: 0;
+            }
+        .cover-as-of {
+            font-size: 0.9rem;
+            color: var(--text-dark);
+            white-space: nowrap;
+            margin-left: 1rem;
+            }
+        .cover-body {
+            display: flex;
+            gap: 2rem;
+            align-items: flex-start;
+            margin-bottom: 1.5rem;
+            width:100%;
+            }
+        .cover-map-col {
+            flex: 0 0 289px;
+            }
+        .cover-map-col img {
+            display: block;
+            width: 289px;
+            height: 372px;
+            object-fit: contain;
+            }
+        .cover-logo {
+            display: block;
+            width: 206px;
+            height: 124px;
+            object-fit: contain;
+            margin-bottom: 0.75rem;
+            }
+        .cover-engineer-name {
+            font-size: 0.85rem;
+            font-style: italic;
+            color: var(--text-dark);
+            margin: 0 0 0.15rem 0;
+            line-height: 1.3;
+            }
+        .cover-engineer-title {
+            font-size: 0.85rem;
+            font-style: italic;
+            color: var(--text-dark);
+            margin: 0 0 1.5rem 0;
+            line-height: 1.3;
+            }
+        .cover-report-title {
+            font-size: 1.15rem;
+            font-weight: bold;
+            color: var(--la-blue);
+            text-align: right;
+            margin: 0 0 1.25rem 0;
+            line-height: 1.4;
+            }
+        .cover-councilmember-name {
+            font-size: 1rem;
+            font-weight: bold;
+            color: var(--text-dark);
+            margin: 0 0 0.1rem 0;
+            }
+        .cover-councilmember-label {
+            font-size: 0.9rem;
+            color: var(--text-dark);
+            margin: 0;
+            }
+
+
+        .cover-program-groups {
+            border-top: 0px solid #ccc;
+            padding: 5px;
+            width: 274px; 
+            border: 1px solid grey;
+            margin-top: 10px;
+            background-color: #EEEEEE;
+            border-radius: 6px;
+            }
+
+        .cover-program-groups-heading {
+            font-size: 1rem;
+            font-weight: bold;
+            color: var(--text-dark);
+            margin: 0 0 0 0;
+            }
+
+        .cover-program-groups ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            }
+
+        .cover-program-groups ul li {
+            font-size: .85rem;
+            color: var(--text-dark);
+            padding: 0.1rem 0 0.1rem 1rem;
+            }
+
+        /* =====================================================================
+           MAP PAGE  (page 2)
+           ===================================================================== */
+        .map-page {/*
+            page-break-after: always;
+            break-after: page; */
+            max-width: 1200px;
+            margin: 0 auto .1rem auto;
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            padding: 0;
+            }
+        .map-page img {
+            display: block;
+            width: 888px;
+            height: 681px;
+            object-fit: contain;
+            }
+
+        /* =====================================================================
+           PRINT OVERRIDES
+           ===================================================================== */
+        @media print {
+            .no-print { display: none; }
+            body { padding: 0.5rem; font-size: 0.85rem; }
+            h2, h3 { page-break-after: avoid; }
+            .cd-table { page-break-inside: auto; }
+            .cd-table tr { page-break-inside: avoid; }
+            .cover-page, .map-page { margin: 0; }
+            /* Ensure cover and map pages each fill exactly one printed page */
+            .cover-page { min-height: 100vh; }
+            .map-page { min-height: 100vh; align-items: center; }
+            }
+
+        @media (max-width: 768px) {
+            .cd-table { font-size: 0.8rem; }
+            .cd-table thead th, .cd-table tbody td { padding: 0.35rem; }
+            .cover-body { flex-direction: column; }
+            .cover-info-col { align-items: flex-start; text-align: left; }
+            .cover-report-title { text-align: left; }
+            .map-page img { width: 100%; height: auto; }
+            }
+    </style>
+
+                                <script>!function(e){var n="https://s.go-mpulse.net/boomerang/";if("False"=="True")e.BOOMR_config=e.BOOMR_config||{},e.BOOMR_config.PageParams=e.BOOMR_config.PageParams||{},e.BOOMR_config.PageParams.pci=!0,n="https://s2.go-mpulse.net/boomerang/";if(window.BOOMR_API_key="9BDSS-NULXQ-HZ46B-3AMMQ-ZJCGE",function(){function e(){if(!i){var e=document.createElement("script");e.id="boomr-scr-as",e.src=window.BOOMR.url,e.async=!0,o.parentNode.appendChild(e),i=!0}}function t(e){i=!0;var n,t,a,r,d=document,O=window;if(window.BOOMR.snippetMethod=e?"if":"i",t=function(e,n){var t=d.createElement("script");t.id=n||"boomr-if-as",t.src=window.BOOMR.url,BOOMR_lstart=(new Date).getTime(),e=e||d.body,e.appendChild(t)},!window.addEventListener&&window.attachEvent&&navigator.userAgent.match(/MSIE [67]\./))return window.BOOMR.snippetMethod="s",void t(o.parentNode,"boomr-async");a=document.createElement("IFRAME"),a.src="about:blank",a.title="",a.role="presentation",a.loading="eager",r=(a.frameElement||a).style,r.width=0,r.height=0,r.border=0,r.display="none",o.parentNode.appendChild(a);try{O=a.contentWindow,d=O.document.open()}catch(_){n=document.domain,a.src="javascript:var d=document.open();d.domain='"+n+"';void(0);",O=a.contentWindow,d=O.document.open()}if(n)d._boomrl=function(){this.domain=n,t()},d.write("<bo"+"dy onload='document._boomrl();'>");else if(O._boomrl=function(){t()},O.addEventListener)O.addEventListener("load",O._boomrl,!1);else if(O.attachEvent)O.attachEvent("onload",O._boomrl);d.close()}function a(e){window.BOOMR_onload=e&&e.timeStamp||(new Date).getTime()}if(!window.BOOMR||!window.BOOMR.version&&!window.BOOMR.snippetExecuted){window.BOOMR=window.BOOMR||{},window.BOOMR.snippetStart=(new Date).getTime(),window.BOOMR.snippetExecuted=!0,window.BOOMR.snippetVersion=12,window.BOOMR.url=n+"9BDSS-NULXQ-HZ46B-3AMMQ-ZJCGE";var o=document.currentScript||document.getElementsByTagName("script")[0],i=!1,r=document.createElement("link");if(r.relList&&"function"==typeof r.relList.supports&&r.relList.supports("preload")&&"as"in r)window.BOOMR.snippetMethod="p",r.href=window.BOOMR.url,r.rel="preload",r.as="script",r.addEventListener("load",e),r.addEventListener("error",function(){t(!0)}),setTimeout(function(){if(!i)t(!0)},3e3),BOOMR_lstart=(new Date).getTime(),o.parentNode.appendChild(r);else t(!1);if(window.addEventListener)window.addEventListener("load",a,!1);else if(window.attachEvent)window.attachEvent("onload",a)}}(),"".length>0)if(e&&"performance"in e&&e.performance&&"function"==typeof e.performance.setResourceTimingBufferSize)e.performance.setResourceTimingBufferSize();!function(){if(BOOMR=e.BOOMR||{},BOOMR.plugins=BOOMR.plugins||{},!BOOMR.plugins.AK){var n=""=="true"?1:0,t="",a="jsxc2gfn37vjy2zvf6gq-f-55f3f44cd-clientnsv4-s.akamaihd.net",o="false"=="true"?2:1,i={"ak.v":"41","ak.cp":"1510821","ak.ai":parseInt("959690",10),"ak.ol":"0","ak.cr":15,"ak.ipv":4,"ak.proto":"h2","ak.rid":"517fdbbe","ak.r":40287,"ak.a2":n,"ak.m":"dscb","ak.n":"essl","ak.cport":40528,"ak.gh":"23.220.165.141","ak.quicv":"","ak.tlsv":"tls1.3","ak.0rtt":"","ak.0rtt.ed":"","ak.csrc":"-","ak.acc":"","ak.t":"1798647693","ak.ak":"hOBiQwZUYzCg5VSAfCLimQ==gYbj0p/btYNbRjHrg7E56vo3m6L1pYIuj376itDUru5Et2Ipe7urnSAuB/0BufhkXaxMwQjKzrH07lTKqfolSmTz1XkRG73o76TbrCbg5qmw802JVnbEoDb/R2AcGJdbGWf76MVvuw6bB034LVuTHscyXM+8gDYWMe2LMP+ZLWu7fb3XoaWT+21bvUzsCo7wEW9eJaWNcu9m4tSusIan390Q+FOivZAEAZdkI7dWjVviU/J3QVTgz9xinlm9mDuq3HxleiYQlR+wk+of7ICRIyvgOGRBrkSMMLG7ByOjRnmO/zKbIjnq66fYmfjwAed5K2tcfE0Vl1RWXePrTgv6er7L0YQJUdH/xlNAOAv47fDo6+BNMYhsyqwV1VvQxDZsHc50lQHZBftHtIy0LQ8047rY7fH2xzuI5gy/Dkln0Nc=","ak.pv":"6","ak.dpoabenc":"","ak.tf":o};if(""!==t)i["ak.ruds"]=t;var r={i:!1,av:function(n){var t="http.initiator";if(n&&(!n[t]||"spa_hard"===n[t]))i["ak.feo"]=void 0!==e.aFeoApplied?1:0,BOOMR.addVar(i)},rv:function(){var e=["ak.cport","ak.cr","ak.csrc","ak.gh","ak.ipv","ak.m","ak.n","ak.ol","ak.proto","ak.quicv","ak.tlsv","ak.0rtt","ak.0rtt.ed","ak.r","ak.acc","ak.t","ak.tf"];BOOMR.removeVar(e)}};BOOMR.plugins.AK={akVars:i,akDNSPreFetchDomain:a,init:function(){if(!r.i){var e=BOOMR.subscribe;e("before_beacon",r.av,null,null),e("onbeacon",r.rv,null,null),r.i=!0}return this},is_complete:function(){return!0}}}}()}(window);</script></head>
+<body>
+
+<div class="container">
+    <header role="banner">
+        <div class="header-flex">
+            <span><img src="/uprs/images/boe.jpg" alt="City of Los Angeles, Department of Public Works, Bureau of Engineering seal" style="display: block; max-height: 80px;" /></span>
+            <div class="no-print">
+                <button onclick="window.print()" style="padding: 0.5rem 1rem; cursor: pointer; font-size: 0.95rem;" aria-label="Print this report or save as PDF">Download <abbr title="Portable Document Format">PDF</abbr> / Print</button>
+            </div>
+        </div>
+
+        <h1>
+        Council District  4  Report</h1>
+        <p class="report-subtitle">
+            Capital Improvement Programs Report of Projects in Design or Construction Phases
+
+        </p>
+    </header>
+    
+    <section class="map-page" aria-label="District map for Council District  4">
+        <div class="cover-map-col">
+
+            <div class="cover-body">
+
+                <div class="cover-info-col">
+                    
+                        <img src="/UPRS/maps/cd4.jpg"
+                            alt="Map of Council District  4"
+                            width="289" height="372" 
+                            style="width:289px !important;height: 372px;border-radius:6px;"
+                            />
+                    
+                        <div class="cover-program-groups"> 
+                                <p class="cover-councilmember-name">Nithya Raman</p>
+                                <p class="cover-councilmember-label">Councilmember</p>
+                            
+                            <p class="cover-program-groups-heading">Program Groups</p>
+                            <ul>
+                                
+                                <li>Bridges</li>
+                                
+                                <li>Sidewalks and Streets</li>
+                                
+                                <li>Municipal and Recreational Facilities</li>
+                                
+                                <li>Sewers</li>
+                                
+                                <li>Water Quality and Storm Water</li>
+                                
+                                <li>Water Reclamation Plants</li>
+                                
+                            </ul>
+                        </div>
+                    
+                </div>
+            </div>
+
+        </div>
+        
+            <img src="/UPRS/maps/cd4.L.jpg"
+                alt="Detailed map of Council District  4 showing project locations"
+                width="725" height="560" style="position:relative;top:-20px;" />
+        
+    </section>
+    
+
+    
+    <main id="main-content">
+    
+                <h3>Bridges, Sidewalks and Streets</h3>
+                <table class="cd-table" aria-label="Bridges, Sidewalks and Streets projects in Council District  4">
+                    <caption>Bridges, Sidewalks and Streets projects within Council District  4</caption>
+                    <thead><tr>
+                        <th scope="col" class="col-no">No.</th>
+                        <th scope="col" class="col-title">Project Title<br><span style="font-weight:normal;">Project Number</span></th>
+                        <th scope="col" class="col-cost"><abbr title="Estimated Construction Cost">Est Construction Cost</abbr><br><span style="font-weight:normal;">Funding Source(s)</span></th>
+                        <th scope="col" class="col-pm">Project Manager<br><span style="font-weight:normal;">Name / Phone</span></th>
+                        <th scope="col" class="col-status">Project<br/>Status</th>
+                        <th scope="col" class="col-status"><span>Council<br> District(s)</span></th>
+                        <th scope="col" class="col-dates">Expected<br><span>Construction</span></th>
+                    </tr></thead>
+                    <tbody>
+                
+            <tr>
+                <td class="col-no">1</td>
+                <td class="col-title">
+                    <a class="project-link" href="/uprs/report/ProjectInfoReport.cfm?k=8780" title="View full project information report for Blue Canyon Drive (3751) Bulkhead" target="_blank">Blue Canyon Drive (3751) Bulkhead</a>
+                    <span class="project-number">M1262</span>
+                </td>
+                <td class="col-cost" style="text-align:right;">
+                    $576,000.00
+                    <span class="funding-source">Road Rehabilitation and Maintenance Fund</span>
+                </td>
+                <td class="col-pm">
+                    Daniel Orris
+                    <span class="pm-phone">213-847-0488</span>
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <br>Design
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <span class="council-district"> 4</span>
+                </td>
+                <td class="col-dates" style="text-align:center;">
+                    07/16/2027<br>to<br>02/13/2028
+                </td>
+            </tr>
+        
+            <tr>
+                <td class="col-no">2</td>
+                <td class="col-title">
+                    <a class="project-link" href="/uprs/report/ProjectInfoReport.cfm?k=8161" title="View full project information report for Bridge Preventative Maintenance Program (BPMPL-5006 (838))" target="_blank">Bridge Preventative Maintenance Program (BPMPL-5006 (838))</a>
+                    <span class="project-number">5006-838</span>
+                </td>
+                <td class="col-cost" style="text-align:right;">
+                    $931,295.00
+                    <span class="funding-source">Other</span>
+                </td>
+                <td class="col-pm">
+                    Marilyn Galeano
+                    <span class="pm-phone">213-485-5208</span>
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <br>Bid &amp; Award
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <span class="council-district"> 3,  4, 12</span>
+                </td>
+                <td class="col-dates" style="text-align:center;">
+                    03/02/2027<br>to<br>07/31/2027
+                </td>
+            </tr>
+        
+            <tr>
+                <td class="col-no">3</td>
+                <td class="col-title">
+                    <a class="project-link" href="/uprs/report/ProjectInfoReport.cfm?k=8313" title="View full project information report for Bridge Repair Maintenance Group 2" target="_blank">Bridge Repair Maintenance Group 2</a>
+                    <span class="project-number">X180</span>
+                </td>
+                <td class="col-cost" style="text-align:right;">
+                    $451,000.00
+                    <span class="funding-source">Capital and Technology Improvement Expenditure Pro</span>
+                </td>
+                <td class="col-pm">
+                    Marilyn Galeano
+                    <span class="pm-phone">213-485-5208</span>
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <br>Bid &amp; Award
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <span class="council-district"> 2,  3,  4</span>
+                </td>
+                <td class="col-dates" style="text-align:center;">
+                    02/02/2027<br>to<br>08/01/2027
+                </td>
+            </tr>
+        
+            <tr>
+                <td class="col-no">4</td>
+                <td class="col-title">
+                    <a class="project-link" href="/uprs/report/ProjectInfoReport.cfm?k=8105" title="View full project information report for Bronson Canyon Entry and Retaining Wall - RAP" target="_blank">Bronson Canyon Entry and Retaining Wall - RAP</a>
+                    <span class="project-number">M1212</span>
+                </td>
+                <td class="col-cost" style="text-align:right;">
+                    $566,000.00
+                    <span class="funding-source">Recreation and Parks Fund 302</span>
+                </td>
+                <td class="col-pm">
+                    Kristen Wong
+                    <span class="pm-phone">213-847-0492</span>
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <br>Pre-Design
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <span class="council-district"> 4</span>
+                </td>
+                <td class="col-dates" style="text-align:center;">
+                    02/13/2028<br>to<br>08/14/2028
+                </td>
+            </tr>
+        
+            <tr>
+                <td class="col-no">5</td>
+                <td class="col-title">
+                    <a class="project-link" href="/uprs/report/ProjectInfoReport.cfm?k=6929" title="View full project information report for Chandler Cycletrack Gap Closure" target="_blank">Chandler Cycletrack Gap Closure</a>
+                    <span class="project-number">M1072</span>
+                </td>
+                <td class="col-cost" style="text-align:right;">
+                    $7,504,884.00
+                    <span class="funding-source">Local Transportation Fund, State Fund, Congestion Mitigation and Air Quality</span>
+                </td>
+                <td class="col-pm">
+                    FERNANDO VELASCO
+                    <span class="pm-phone">(213)972-8622</span>
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <br>Construction
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <span class="council-district"> 2,  4</span>
+                </td>
+                <td class="col-dates" style="text-align:center;">
+                    01/07/2026<br>to<br>08/31/2027
+                </td>
+            </tr>
+        
+            <tr>
+                <td class="col-no">6</td>
+                <td class="col-title">
+                    <a class="project-link" href="/uprs/report/ProjectInfoReport.cfm?k=8395" title="View full project information report for Crescent Drive (8979) Bulkhead" target="_blank">Crescent Drive (8979) Bulkhead</a>
+                    <span class="project-number">M1246</span>
+                </td>
+                <td class="col-cost" style="text-align:right;">
+                    $1,501,000.00
+                    <span class="funding-source">Road Rehabilitation and Maintenance Fund</span>
+                </td>
+                <td class="col-pm">
+                    Daniel Orris
+                    <span class="pm-phone">213-847-0488</span>
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <br>Design
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <span class="council-district"> 4</span>
+                </td>
+                <td class="col-dates" style="text-align:center;">
+                    05/03/2027<br>to<br>10/31/2027
+                </td>
+            </tr>
+        
+            <tr>
+                <td class="col-no">7</td>
+                <td class="col-title">
+                    <a class="project-link" href="/uprs/report/ProjectInfoReport.cfm?k=1355" title="View full project information report for Glendale-Hyperion Bridge/LA River S-1881-82-83-84" target="_blank">Glendale-Hyperion Bridge/LA River S-1881-82-83-84</a>
+                    <span class="project-number">X145</span>
+                </td>
+                <td class="col-cost" style="text-align:right;">
+                    $208,824,888.00
+                    <span class="funding-source">Seismic Bond, Highway Bridge Replacement and Rehab. Program, Capital and Technology Improvement Expenditure Pro</span>
+                </td>
+                <td class="col-pm">
+                    Sylvia Dhimdis
+                    <span class="pm-phone">213-485-5196</span>
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <br>Construction
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <span class="council-district"> 4, 13</span>
+                </td>
+                <td class="col-dates" style="text-align:center;">
+                    11/28/2025<br>to<br>07/22/2031
+                </td>
+            </tr>
+        
+            <tr>
+                <td class="col-no">8</td>
+                <td class="col-title">
+                    <a class="project-link" href="/uprs/report/ProjectInfoReport.cfm?k=6147" title="View full project information report for HSIP-Cycle 7: 23 RRFB and 1 HAWK Citywide Formerly (28 RRFB Citywide)" target="_blank">HSIP-Cycle 7: 23 RRFB and 1 HAWK Citywide Formerly (28 RRFB Citywide)</a>
+                    <span class="project-number">M891</span>
+                </td>
+                <td class="col-cost" style="text-align:right;">
+                    $6,500,385.00
+                    <span class="funding-source">Highway Safety Improvement Program, Capital and Technology Improvement Expenditure Pro</span>
+                </td>
+                <td class="col-pm">
+                    Fadi Abboud
+                    <span class="pm-phone">213-485-2057</span>
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <br>Construction
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <span class="council-district"> 1,  2,  4,  6,  8,  9, 11, 13, 14, 15, VR</span>
+                </td>
+                <td class="col-dates" style="text-align:center;">
+                    04/30/2022<br>to<br>03/31/2027
+                </td>
+            </tr>
+        
+            <tr>
+                <td class="col-no">9</td>
+                <td class="col-title">
+                    <a class="project-link" href="/uprs/report/ProjectInfoReport.cfm?k=6713" title="View full project information report for Intersection Improvements on Hyperion Avenue and Glendale Boulevard" target="_blank">Intersection Improvements on Hyperion Avenue and Glendale Boulevard</a>
+                    <span class="project-number">XXX8</span>
+                </td>
+                <td class="col-cost" style="text-align:right;">
+                    $3,500,000.00
+                    <span class="funding-source">Proposition C, Transportation Grant Fund</span>
+                </td>
+                <td class="col-pm">
+                    Andrew Asfour
+                    <span class="pm-phone">213 485 5096</span>
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <br>Bid &amp; Award
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <span class="council-district"> 4, 13</span>
+                </td>
+                <td class="col-dates" style="text-align:center;">
+                    07/03/2026<br>to<br>03/30/2029
+                </td>
+            </tr>
+        
+            <tr>
+                <td class="col-no">10</td>
+                <td class="col-title">
+                    <a class="project-link" href="/uprs/report/ProjectInfoReport.cfm?k=8833" title="View full project information report for Los Feliz Boulevard Parkway Improvements Project" target="_blank">Los Feliz Boulevard Parkway Improvements Project</a>
+                    <span class="project-number">M1267</span>
+                </td>
+                <td class="col-cost" style="text-align:right;">
+                    $4,800,000.00
+                    <span class="funding-source">Capital and Technology Improvement Expenditure Pro</span>
+                </td>
+                <td class="col-pm">
+                    Joshua Garrido
+                    <span class="pm-phone">(213) 577-5049</span>
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <br>Pre-Design
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <span class="council-district"> 4</span>
+                </td>
+                <td class="col-dates" style="text-align:center;">
+                    08/02/2029<br>to<br>07/31/2031
+                </td>
+            </tr>
+        
+            <tr>
+                <td class="col-no">11</td>
+                <td class="col-title">
+                    <a class="project-link" href="/uprs/report/ProjectInfoReport.cfm?k=8782" title="View full project information report for Mt. Lee Drive (1000-ft from Mulholland Hwy) Bulkhead" target="_blank">Mt. Lee Drive (1000-ft from Mulholland Hwy) Bulkhead</a>
+                    <span class="project-number">M1264</span>
+                </td>
+                <td class="col-cost" style="text-align:right;">
+                    $473,000.00
+                    <span class="funding-source">Road Rehabilitation and Maintenance Fund</span>
+                </td>
+                <td class="col-pm">
+                    Michael Womack
+                    <span class="pm-phone">(213) 847-0494</span>
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <br>Pre-Design
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <span class="council-district"> 4</span>
+                </td>
+                <td class="col-dates" style="text-align:center;">
+                    12/02/2027<br>to<br>06/01/2028
+                </td>
+            </tr>
+        
+            <tr>
+                <td class="col-no">12</td>
+                <td class="col-title">
+                    <a class="project-link" href="/uprs/report/ProjectInfoReport.cfm?k=7470" title="View full project information report for Mulholland Drive (15253) Slope Repair - LADWP" target="_blank">Mulholland Drive (15253) Slope Repair - LADWP</a>
+                    <span class="project-number">M1117</span>
+                </td>
+                <td class="col-cost" style="text-align:right;">
+                    $347,862.00
+                    <span class="funding-source">Department  of Water and Power</span>
+                </td>
+                <td class="col-pm">
+                    Walter Carrera
+                    <span class="pm-phone">(213) 847-052</span>
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <br>Bid &amp; Award
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <span class="council-district"> 4</span>
+                </td>
+                <td class="col-dates" style="text-align:center;">
+                    02/02/2027<br>to<br>07/15/2027
+                </td>
+            </tr>
+        
+            <tr>
+                <td class="col-no">13</td>
+                <td class="col-title">
+                    <a class="project-link" href="/uprs/report/ProjectInfoReport.cfm?k=8398" title="View full project information report for Mulholland Drive near Stone Oak Drive (3123) Bulkhead" target="_blank">Mulholland Drive near Stone Oak Drive (3123) Bulkhead</a>
+                    <span class="project-number">M1249</span>
+                </td>
+                <td class="col-cost" style="text-align:right;">
+                    $738,000.00
+                    <span class="funding-source">Road Rehabilitation and Maintenance Fund</span>
+                </td>
+                <td class="col-pm">
+                    Elaine Lei
+                    <span class="pm-phone">213-847-0567</span>
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <br>Design
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <span class="council-district"> 4, 11</span>
+                </td>
+                <td class="col-dates" style="text-align:center;">
+                    04/03/2027<br>to<br>10/01/2027
+                </td>
+            </tr>
+        
+            <tr>
+                <td class="col-no">14</td>
+                <td class="col-title">
+                    <a class="project-link" href="/uprs/report/ProjectInfoReport.cfm?k=7948" title="View full project information report for Radford Avenue Bridge Over The Los Angeles River Repairs" target="_blank">Radford Avenue Bridge Over The Los Angeles River Repairs</a>
+                    <span class="project-number">XX14</span>
+                </td>
+                <td class="col-cost" style="text-align:right;">
+                    $1,900,000.00
+                    <span class="funding-source">Gas Tax Fund</span>
+                </td>
+                <td class="col-pm">
+                    Sylvia Dhimdis
+                    <span class="pm-phone">213-485-5196</span>
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <br>Design
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <span class="council-district"> 4</span>
+                </td>
+                <td class="col-dates" style="text-align:center;">
+                    04/02/2028<br>to<br>11/30/2028
+                </td>
+            </tr>
+        
+            <tr>
+                <td class="col-no">15</td>
+                <td class="col-title">
+                    <a class="project-link" href="/uprs/report/ProjectInfoReport.cfm?k=8781" title="View full project information report for Roxbury Road (8210) Bulkhead" target="_blank">Roxbury Road (8210) Bulkhead</a>
+                    <span class="project-number">M1263</span>
+                </td>
+                <td class="col-cost" style="text-align:right;">
+                    $362,000.00
+                    <span class="funding-source">Road Rehabilitation and Maintenance Fund</span>
+                </td>
+                <td class="col-pm">
+                    Eric Dunham
+                    <span class="pm-phone"></span>
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <br>Pre-Design
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <span class="council-district"> 4</span>
+                </td>
+                <td class="col-dates" style="text-align:center;">
+                    11/02/2027<br>to<br>05/01/2028
+                </td>
+            </tr>
+        
+            <tr>
+                <td class="col-no">16</td>
+                <td class="col-title">
+                    <a class="project-link" href="/uprs/report/ProjectInfoReport.cfm?k=7983" title="View full project information report for San Marco Drive (2404 and 2433) Bulkhead" target="_blank">San Marco Drive (2404 and 2433) Bulkhead</a>
+                    <span class="project-number">M1193</span>
+                </td>
+                <td class="col-cost" style="text-align:right;">
+                    $1,175,000.00
+                    <span class="funding-source">Road Rehabilitation and Maintenance Fund</span>
+                </td>
+                <td class="col-pm">
+                    Rene Ramirez
+                    <span class="pm-phone">(213) 847-0474</span>
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <br>Design
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <span class="council-district"> 4</span>
+                </td>
+                <td class="col-dates" style="text-align:center;">
+                    05/05/2027<br>to<br>01/01/2028
+                </td>
+            </tr>
+        
+            <tr>
+                <td class="col-no">17</td>
+                <td class="col-title">
+                    <a class="project-link" href="/uprs/report/ProjectInfoReport.cfm?k=8409" title="View full project information report for Sepulveda Blvd/Mulholland Dr Tunnel Repair Phase 1" target="_blank">Sepulveda Blvd/Mulholland Dr Tunnel Repair Phase 1</a>
+                    <span class="project-number">x185</span>
+                </td>
+                <td class="col-cost" style="text-align:right;">
+                    $1,700,000.00
+                    <span class="funding-source">Capital and Technology Improvement Expenditure Pro</span>
+                </td>
+                <td class="col-pm">
+                    Kevin Avila
+                    <span class="pm-phone">(213) 485-1169</span>
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <br>Pre-Design
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <span class="council-district"> 4,  5, 11</span>
+                </td>
+                <td class="col-dates" style="text-align:center;">
+                    06/02/2028<br>to<br>12/01/2028
+                </td>
+            </tr>
+        
+            <tr>
+                <td class="col-no">18</td>
+                <td class="col-title">
+                    <a class="project-link" href="/uprs/report/ProjectInfoReport.cfm?k=7683" title="View full project information report for Sidewalk Repair Program - Package No. 62:  Design/Build Access Request Acceleration Sites" target="_blank">Sidewalk Repair Program - Package No. 62:  Design/Build Access Request Acceleration Sites</a>
+                    <span class="project-number">SP89</span>
+                </td>
+                <td class="col-cost" style="text-align:right;">
+                    $6,792,231.00
+                    <span class="funding-source">Road Rehabilitation and Maintenance Fund</span>
+                </td>
+                <td class="col-pm">
+                    Omar Braish
+                    <span class="pm-phone">213-847-4752</span>
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <br>Construction
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <span class="council-district"> 1,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15</span>
+                </td>
+                <td class="col-dates" style="text-align:center;">
+                    05/12/2023<br>to<br>02/28/2027
+                </td>
+            </tr>
+        
+            <tr>
+                <td class="col-no">19</td>
+                <td class="col-title">
+                    <a class="project-link" href="/uprs/report/ProjectInfoReport.cfm?k=8176" title="View full project information report for Sunnydip Trail (7200) Bulkhead" target="_blank">Sunnydip Trail (7200) Bulkhead</a>
+                    <span class="project-number">M1219</span>
+                </td>
+                <td class="col-cost" style="text-align:right;">
+                    $1,047,000.00
+                    <span class="funding-source">Road Rehabilitation and Maintenance Fund</span>
+                </td>
+                <td class="col-pm">
+                    Walter Carrera
+                    <span class="pm-phone">(213) 847-052</span>
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <br>Design
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <span class="council-district"> 4</span>
+                </td>
+                <td class="col-dates" style="text-align:center;">
+                    05/01/2027<br>to<br>11/14/2027
+                </td>
+            </tr>
+        
+            <tr>
+                <td class="col-no">20</td>
+                <td class="col-title">
+                    <a class="project-link" href="/uprs/report/ProjectInfoReport.cfm?k=8062" title="View full project information report for Sunnynook Pedestrian Bridge Repairs" target="_blank">Sunnynook Pedestrian Bridge Repairs</a>
+                    <span class="project-number">XX15</span>
+                </td>
+                <td class="col-cost" style="text-align:right;">
+                    $608,000.00
+                    <span class="funding-source">Measure M Local Return Fund, Road Rehabilitation and Maintenance Fund</span>
+                </td>
+                <td class="col-pm">
+                    Erik Munoz
+                    <span class="pm-phone">213-485-1601</span>
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <br>Pre-Design
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <span class="council-district"> 4, 13</span>
+                </td>
+                <td class="col-dates" style="text-align:center;">
+                    10/02/2027<br>to<br>09/30/2028
+                </td>
+            </tr>
+        
+            <tr>
+                <td class="col-no">21</td>
+                <td class="col-title">
+                    <a class="project-link" href="/uprs/report/ProjectInfoReport.cfm?k=8401" title="View full project information report for Sunset Plaza Drive (1816) Bulkhead - DWP" target="_blank">Sunset Plaza Drive (1816) Bulkhead - DWP</a>
+                    <span class="project-number">M1251</span>
+                </td>
+                <td class="col-cost" style="text-align:right;">
+                    $756,000.00
+                    <span class="funding-source">Department  of Water and Power</span>
+                </td>
+                <td class="col-pm">
+                    Elaine Lei
+                    <span class="pm-phone">213-847-0567</span>
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <br>Design
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <span class="council-district"> 4</span>
+                </td>
+                <td class="col-dates" style="text-align:center;">
+                    09/15/2027<br>to<br>02/12/2028
+                </td>
+            </tr>
+        
+            <tr>
+                <td class="col-no">22</td>
+                <td class="col-title">
+                    <a class="project-link" href="/uprs/report/ProjectInfoReport.cfm?k=8178" title="View full project information report for Sunswept Drive (3615) Bulkhead" target="_blank">Sunswept Drive (3615) Bulkhead</a>
+                    <span class="project-number">M1221</span>
+                </td>
+                <td class="col-cost" style="text-align:right;">
+                    $629,000.00
+                    <span class="funding-source">Road Rehabilitation and Maintenance Fund</span>
+                </td>
+                <td class="col-pm">
+                    Rene Ramirez
+                    <span class="pm-phone">(213) 847-0474</span>
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <br>Design
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <span class="council-district"> 4</span>
+                </td>
+                <td class="col-dates" style="text-align:center;">
+                    05/18/2027<br>to<br>12/15/2027
+                </td>
+            </tr>
+        
+            <tr>
+                <td class="col-no">23</td>
+                <td class="col-title">
+                    <a class="project-link" href="/uprs/report/ProjectInfoReport.cfm?k=8184" title="View full project information report for Tregnan Golf Academy Road Repair - RAP" target="_blank">Tregnan Golf Academy Road Repair - RAP</a>
+                    <span class="project-number">M1227</span>
+                </td>
+                <td class="col-cost" style="text-align:right;">
+                    $1,627,880.00
+                    <span class="funding-source">Recreation and Parks Fund 302</span>
+                </td>
+                <td class="col-pm">
+                    Karynna Dominguez
+                    <span class="pm-phone">(213) 485-4904</span>
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <br>Right of Way/Approvals
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <span class="council-district"> 4</span>
+                </td>
+                <td class="col-dates" style="text-align:center;">
+                    08/16/2027<br>to<br>04/13/2028
+                </td>
+            </tr>
+        
+            <tr>
+                <td class="col-no">24</td>
+                <td class="col-title">
+                    <a class="project-link" href="/uprs/report/ProjectInfoReport.cfm?k=8181" title="View full project information report for Tuxedo Terrace (5761) Bulkhead" target="_blank">Tuxedo Terrace (5761) Bulkhead</a>
+                    <span class="project-number">M1224</span>
+                </td>
+                <td class="col-cost" style="text-align:right;">
+                    $449,000.00
+                    <span class="funding-source">Road Rehabilitation and Maintenance Fund</span>
+                </td>
+                <td class="col-pm">
+                    Walter Carrera
+                    <span class="pm-phone">(213) 847-052</span>
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <br>Construction
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <span class="council-district"> 4</span>
+                </td>
+                <td class="col-dates" style="text-align:center;">
+                    09/03/2026<br>to<br>06/01/2027
+                </td>
+            </tr>
+        
+            <tr>
+                <td class="col-no">25</td>
+                <td class="col-title">
+                    <a class="project-link" href="/uprs/report/ProjectInfoReport.cfm?k=7980" title="View full project information report for Utica Drive (8400) Bulkhead" target="_blank">Utica Drive (8400) Bulkhead</a>
+                    <span class="project-number">M1190</span>
+                </td>
+                <td class="col-cost" style="text-align:right;">
+                    $372,000.00
+                    <span class="funding-source">Road Rehabilitation and Maintenance Fund</span>
+                </td>
+                <td class="col-pm">
+                    Walter Carrera
+                    <span class="pm-phone">(213) 847-052</span>
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <br>Construction
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <span class="council-district"> 4</span>
+                </td>
+                <td class="col-dates" style="text-align:center;">
+                    08/08/2025<br>to<br>01/01/2027
+                </td>
+            </tr>
+        
+            <tr>
+                <td class="col-no">26</td>
+                <td class="col-title">
+                    <a class="project-link" href="/uprs/report/ProjectInfoReport.cfm?k=8310" title="View full project information report for Ventura Boulevard and Woodman Avenue Mobility Safety" target="_blank">Ventura Boulevard and Woodman Avenue Mobility Safety</a>
+                    <span class="project-number">M2405</span>
+                </td>
+                <td class="col-cost" style="text-align:right;">
+                    $1,274,387.00
+                    <span class="funding-source">Private or other agency</span>
+                </td>
+                <td class="col-pm">
+                    Kayla Peji
+                    <span class="pm-phone">(213) 485-1629</span>
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <br>Pre-Design
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <span class="council-district"> 4</span>
+                </td>
+                <td class="col-dates" style="text-align:center;">
+                    04/02/2028<br>to<br>03/31/2029
+                </td>
+            </tr>
+        </tbody></table> 
+                <h3>Municipal and Recreational Facilities</h3>
+                <table class="cd-table" aria-label="Municipal and Recreational Facilities projects in Council District  4">
+                    <caption>Municipal and Recreational Facilities projects within Council District  4</caption>
+                    <thead><tr>
+                        <th scope="col" class="col-no">No.</th>
+                        <th scope="col" class="col-title">Project Title<br><span style="font-weight:normal;">Project Number</span></th>
+                        <th scope="col" class="col-cost"><abbr title="Estimated Construction Cost">Est Construction Cost</abbr><br><span style="font-weight:normal;">Funding Source(s)</span></th>
+                        <th scope="col" class="col-pm">Project Manager<br><span style="font-weight:normal;">Name / Phone</span></th>
+                        <th scope="col" class="col-status">Project<br/>Status</th>
+                        <th scope="col" class="col-status"><span>Council<br> District(s)</span></th>
+                        <th scope="col" class="col-dates">Expected<br><span>Construction</span></th>
+                    </tr></thead>
+                    <tbody>
+                
+            <tr>
+                <td class="col-no">1</td>
+                <td class="col-title">
+                    <a class="project-link" href="/uprs/report/ProjectInfoReport.cfm?k=7947" title="View full project information report for Griffith Park &quot;Plunge&quot; Pool and Bathhouse Facility Rehabilitation" target="_blank">Griffith Park &quot;Plunge&quot; Pool and Bathhouse Facility Rehabilitation</a>
+                    <span class="project-number">G1214</span>
+                </td>
+                <td class="col-cost" style="text-align:right;">
+                    $36,000,000.00
+                    <span class="funding-source">Quimby</span>
+                </td>
+                <td class="col-pm">
+                    Alex Ngo
+                    <span class="pm-phone">(213) 485-4821</span>
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <br>Design
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <span class="council-district"> 4</span>
+                </td>
+                <td class="col-dates" style="text-align:center;">
+                    03/01/2028<br>to<br>08/31/2029
+                </td>
+            </tr>
+        
+            <tr>
+                <td class="col-no">2</td>
+                <td class="col-title">
+                    <a class="project-link" href="/uprs/report/ProjectInfoReport.cfm?k=5179" title="View full project information report for Griffith Park Performing Arts Center" target="_blank">Griffith Park Performing Arts Center</a>
+                    <span class="project-number">K290</span>
+                </td>
+                <td class="col-cost" style="text-align:right;">
+                    $6,439,800.00
+                    <span class="funding-source">Proposition K</span>
+                </td>
+                <td class="col-pm">
+                    Richard Campbell
+                    <span class="pm-phone">310-869-7981</span>
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <br>Construction
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <span class="council-district"> 4</span>
+                </td>
+                <td class="col-dates" style="text-align:center;">
+                    03/16/2024<br>to<br>07/30/2028
+                </td>
+            </tr>
+        
+            <tr>
+                <td class="col-no">3</td>
+                <td class="col-title">
+                    <a class="project-link" href="/uprs/report/ProjectInfoReport.cfm?k=5549" title="View full project information report for Griffith Park Phase III - Water System, Trails and Picnic Areas" target="_blank">Griffith Park Phase III - Water System, Trails and Picnic Areas</a>
+                    <span class="project-number">K330</span>
+                </td>
+                <td class="col-cost" style="text-align:right;">
+                    $756,294.00
+                    <span class="funding-source">Proposition K</span>
+                </td>
+                <td class="col-pm">
+                    Richard Campbell
+                    <span class="pm-phone">310-869-7981</span>
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <br>Design
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <span class="council-district"> 4</span>
+                </td>
+                <td class="col-dates" style="text-align:center;">
+                    07/02/2027<br>to<br>12/31/2028
+                </td>
+            </tr>
+        
+            <tr>
+                <td class="col-no">4</td>
+                <td class="col-title">
+                    <a class="project-link" href="/uprs/report/ProjectInfoReport.cfm?k=6401" title="View full project information report for Griffith Park Phase IV - Restroom Improvements" target="_blank">Griffith Park Phase IV - Restroom Improvements</a>
+                    <span class="project-number">K365</span>
+                </td>
+                <td class="col-cost" style="text-align:right;">
+                    $900,000.00
+                    <span class="funding-source">Proposition K</span>
+                </td>
+                <td class="col-pm">
+                    Richard Campbell
+                    <span class="pm-phone">310-869-7981</span>
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <br>Design
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <span class="council-district"> 4</span>
+                </td>
+                <td class="col-dates" style="text-align:center;">
+                    07/02/2027<br>to<br>12/01/2028
+                </td>
+            </tr>
+        
+            <tr>
+                <td class="col-no">5</td>
+                <td class="col-title">
+                    <a class="project-link" href="/uprs/report/ProjectInfoReport.cfm?k=8609" title="View full project information report for LA Zoo Animal Health Center Decarbonization" target="_blank">LA Zoo Animal Health Center Decarbonization</a>
+                    <span class="project-number">BD9</span>
+                </td>
+                <td class="col-cost" style="text-align:right;">
+                    $3,000,000.00
+                    <span class="funding-source"></span>
+                </td>
+                <td class="col-pm">
+                    Zohra Akhter
+                    <span class="pm-phone">(213) 485-4789</span>
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <br>Pre-Design
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <span class="council-district"> 4</span>
+                </td>
+                <td class="col-dates" style="text-align:center;">
+                    12/27/2027<br>to<br>07/11/2028
+                </td>
+            </tr>
+        
+            <tr>
+                <td class="col-no">6</td>
+                <td class="col-title">
+                    <a class="project-link" href="/uprs/report/ProjectInfoReport.cfm?k=6465" title="View full project information report for Library Turf Reduction Program - Los Feliz Branch" target="_blank">Library Turf Reduction Program - Los Feliz Branch</a>
+                    <span class="project-number">G1048</span>
+                </td>
+                <td class="col-cost" style="text-align:right;">
+                    $30,674.00
+                    <span class="funding-source">Other</span>
+                </td>
+                <td class="col-pm">
+                    Guillermo Barragan
+                    <span class="pm-phone">(213) 485-4834</span>
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <br>Construction
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <span class="council-district"> 4</span>
+                </td>
+                <td class="col-dates" style="text-align:center;">
+                    07/02/2021<br>to<br>07/31/2027
+                </td>
+            </tr>
+        
+            <tr>
+                <td class="col-no">7</td>
+                <td class="col-title">
+                    <a class="project-link" href="/uprs/report/ProjectInfoReport.cfm?k=8613" title="View full project information report for Middle Zoo Adaptive Reuse" target="_blank">Middle Zoo Adaptive Reuse</a>
+                    <span class="project-number">G1280</span>
+                </td>
+                <td class="col-cost" style="text-align:right;">
+                    $12,750,450.00
+                    <span class="funding-source">Municipal Improvement Corp of Los Angeles</span>
+                </td>
+                <td class="col-pm">
+                    Chris Pilikyan
+                    <span class="pm-phone">2134855083</span>
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <br>Design
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <span class="council-district"> 4</span>
+                </td>
+                <td class="col-dates" style="text-align:center;">
+                    11/06/2027<br>to<br>09/23/2028
+                </td>
+            </tr>
+        
+            <tr>
+                <td class="col-no">8</td>
+                <td class="col-title">
+                    <a class="project-link" href="/uprs/report/ProjectInfoReport.cfm?k=8239" title="View full project information report for Mulholland Highway Fencing Project" target="_blank">Mulholland Highway Fencing Project</a>
+                    <span class="project-number">G1301</span>
+                </td>
+                <td class="col-cost" style="text-align:right;">
+                    $500,000.00
+                    <span class="funding-source"></span>
+                </td>
+                <td class="col-pm">
+                    Guillermo Barragan
+                    <span class="pm-phone">(213) 485-4834</span>
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <br>Design
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <span class="council-district"> 4</span>
+                </td>
+                <td class="col-dates" style="text-align:center;">
+                    08/04/2027<br>to<br>08/30/2028
+                </td>
+            </tr>
+        
+            <tr>
+                <td class="col-no">9</td>
+                <td class="col-title">
+                    <a class="project-link" href="/uprs/report/ProjectInfoReport.cfm?k=8198" title="View full project information report for Rim of the Valley: Griffith Park Equine Crossings and Tunnel" target="_blank">Rim of the Valley: Griffith Park Equine Crossings and Tunnel</a>
+                    <span class="project-number">K376</span>
+                </td>
+                <td class="col-cost" style="text-align:right;">
+                    $370,000.00
+                    <span class="funding-source">Proposition K, Proposition K GAP Funds</span>
+                </td>
+                <td class="col-pm">
+                    Amy Lin
+                    <span class="pm-phone">213-485-1646</span>
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <br>Design
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <span class="council-district"> 4</span>
+                </td>
+                <td class="col-dates" style="text-align:center;">
+                    05/10/2027<br>to<br>09/23/2028
+                </td>
+            </tr>
+        
+            <tr>
+                <td class="col-no">10</td>
+                <td class="col-title">
+                    <a class="project-link" href="/uprs/report/ProjectInfoReport.cfm?k=4675" title="View full project information report for Studio City Recreation Center - Gymnasium" target="_blank">Studio City Recreation Center - Gymnasium</a>
+                    <span class="project-number">K260</span>
+                </td>
+                <td class="col-cost" style="text-align:right;">
+                    $26,000,000.00
+                    <span class="funding-source">Proposition K, Municipal Improvement Corp of Los Angeles, Quimby, U.S. Housing and Urban Development</span>
+                </td>
+                <td class="col-pm">
+                    Raymundo Araujo
+                    <span class="pm-phone">(213) 847-4728</span>
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <br>Construction
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <span class="council-district"> 4</span>
+                </td>
+                <td class="col-dates" style="text-align:center;">
+                    07/20/2024<br>to<br>01/16/2027
+                </td>
+            </tr>
+        </tbody></table> 
+                <h3>Sewers</h3>
+                <table class="cd-table" aria-label="Sewers projects in Council District  4">
+                    <caption>Sewers projects within Council District  4</caption>
+                    <thead><tr>
+                        <th scope="col" class="col-no">No.</th>
+                        <th scope="col" class="col-title">Project Title<br><span style="font-weight:normal;">Project Number</span></th>
+                        <th scope="col" class="col-cost"><abbr title="Estimated Construction Cost">Est Construction Cost</abbr><br><span style="font-weight:normal;">Funding Source(s)</span></th>
+                        <th scope="col" class="col-pm">Project Manager<br><span style="font-weight:normal;">Name / Phone</span></th>
+                        <th scope="col" class="col-status">Project<br/>Status</th>
+                        <th scope="col" class="col-status"><span>Council<br> District(s)</span></th>
+                        <th scope="col" class="col-dates">Expected<br><span>Construction</span></th>
+                    </tr></thead>
+                    <tbody>
+                
+            <tr>
+                <td class="col-no">1</td>
+                <td class="col-title">
+                    <a class="project-link" href="/uprs/report/ProjectInfoReport.cfm?k=6259" title="View full project information report for NOS Rehab Unit 20 &amp; 21 - Zoo Dr. Right-of-Way to Doran St." target="_blank">NOS Rehab Unit 20 &amp; 21 - Zoo Dr. Right-of-Way to Doran St.</a>
+                    <span class="project-number">C960</span>
+                </td>
+                <td class="col-cost" style="text-align:right;">
+                    $21,852,765.00
+                    <span class="funding-source">Sewer Construction and Maintenance Fund</span>
+                </td>
+                <td class="col-pm">
+                    Alyssa Reyes
+                    <span class="pm-phone">213-485-4592</span>
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <br>Construction
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <span class="council-district"> 4, 13</span>
+                </td>
+                <td class="col-dates" style="text-align:center;">
+                    05/23/2025<br>to<br>06/30/2027
+                </td>
+            </tr>
+        
+            <tr>
+                <td class="col-no">2</td>
+                <td class="col-title">
+                    <a class="project-link" href="/uprs/report/ProjectInfoReport.cfm?k=6262" title="View full project information report for NOS Rehab Unit 23 - Keystone St &amp; Forest Lawn" target="_blank">NOS Rehab Unit 23 - Keystone St &amp; Forest Lawn</a>
+                    <span class="project-number">C963</span>
+                </td>
+                <td class="col-cost" style="text-align:right;">
+                    $15,617,000.00
+                    <span class="funding-source">Sewer Construction and Maintenance Fund</span>
+                </td>
+                <td class="col-pm">
+                    Jin Wen
+                    <span class="pm-phone">213-485-4594</span>
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <br>Pre-Design
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <span class="council-district"> 4</span>
+                </td>
+                <td class="col-dates" style="text-align:center;">
+                    06/04/2030<br>to<br>05/31/2032
+                </td>
+            </tr>
+        
+            <tr>
+                <td class="col-no">3</td>
+                <td class="col-title">
+                    <a class="project-link" href="/uprs/report/ProjectInfoReport.cfm?k=6266" title="View full project information report for NOS Rehab Unit 24 - Gaylord Dr to Keystone St" target="_blank">NOS Rehab Unit 24 - Gaylord Dr to Keystone St</a>
+                    <span class="project-number">C967</span>
+                </td>
+                <td class="col-cost" style="text-align:right;">
+                    $14,250,881.00
+                    <span class="funding-source">Sewer Construction and Maintenance Fund</span>
+                </td>
+                <td class="col-pm">
+                    Amado Carino
+                    <span class="pm-phone">(213) 847-0398</span>
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <br>Design
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <span class="council-district"> 4</span>
+                </td>
+                <td class="col-dates" style="text-align:center;">
+                    01/01/2028<br>to<br>12/31/2029
+                </td>
+            </tr>
+        
+            <tr>
+                <td class="col-no">4</td>
+                <td class="col-title">
+                    <a class="project-link" href="/uprs/report/ProjectInfoReport.cfm?k=6263" title="View full project information report for NOS Rehab Unit 25 - Olive Ave &amp; Lakeside Dr to Gaylord Dr" target="_blank">NOS Rehab Unit 25 - Olive Ave &amp; Lakeside Dr to Gaylord Dr</a>
+                    <span class="project-number">C964</span>
+                </td>
+                <td class="col-cost" style="text-align:right;">
+                    $27,455,010.00
+                    <span class="funding-source">Sewer Construction and Maintenance Fund</span>
+                </td>
+                <td class="col-pm">
+                    Alyssa Reyes
+                    <span class="pm-phone">213-485-4592</span>
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <br>Pre-Design
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <span class="council-district"> 4</span>
+                </td>
+                <td class="col-dates" style="text-align:center;">
+                    02/02/2030<br>to<br>07/30/2032
+                </td>
+            </tr>
+        
+            <tr>
+                <td class="col-no">5</td>
+                <td class="col-title">
+                    <a class="project-link" href="/uprs/report/ProjectInfoReport.cfm?k=6265" title="View full project information report for NOS Rehab Unit 31 -   Whitsett Ave to Fulton Ave" target="_blank">NOS Rehab Unit 31 -   Whitsett Ave to Fulton Ave</a>
+                    <span class="project-number">C966</span>
+                </td>
+                <td class="col-cost" style="text-align:right;">
+                    $48,205,000.00
+                    <span class="funding-source">Sewer Construction and Maintenance Fund</span>
+                </td>
+                <td class="col-pm">
+                    Matias Farfan
+                    <span class="pm-phone">213-485-5705</span>
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <br>Design
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <span class="council-district"> 4</span>
+                </td>
+                <td class="col-dates" style="text-align:center;">
+                    11/02/2028<br>to<br>10/31/2030
+                </td>
+            </tr>
+        
+            <tr>
+                <td class="col-no">6</td>
+                <td class="col-title">
+                    <a class="project-link" href="/uprs/report/ProjectInfoReport.cfm?k=6942" title="View full project information report for NOS Rehab Unit 33 - Magnolia Blvd and Woodman Ave" target="_blank">NOS Rehab Unit 33 - Magnolia Blvd and Woodman Ave</a>
+                    <span class="project-number">C1028</span>
+                </td>
+                <td class="col-cost" style="text-align:right;">
+                    $32,880,220.00
+                    <span class="funding-source">Sewer Construction and Maintenance Fund</span>
+                </td>
+                <td class="col-pm">
+                    Alyssa Reyes
+                    <span class="pm-phone">213-485-4592</span>
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <br>Construction
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <span class="council-district"> 4</span>
+                </td>
+                <td class="col-dates" style="text-align:center;">
+                    09/30/2026<br>to<br>05/25/2029
+                </td>
+            </tr>
+        
+            <tr>
+                <td class="col-no">7</td>
+                <td class="col-title">
+                    <a class="project-link" href="/uprs/report/ProjectInfoReport.cfm?k=7667" title="View full project information report for NOS Rehab Unit 34 - Cedros Ave to Costello Ave" target="_blank">NOS Rehab Unit 34 - Cedros Ave to Costello Ave</a>
+                    <span class="project-number">C1055</span>
+                </td>
+                <td class="col-cost" style="text-align:right;">
+                    $36,843,000.00
+                    <span class="funding-source"></span>
+                </td>
+                <td class="col-pm">
+                    Joe Linn
+                    <span class="pm-phone">(213) 485-5825</span>
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <br>Pre-Design
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <span class="council-district"> 4</span>
+                </td>
+                <td class="col-dates" style="text-align:center;">
+                    11/09/2029<br>to<br>11/10/2031
+                </td>
+            </tr>
+        
+            <tr>
+                <td class="col-no">8</td>
+                <td class="col-title">
+                    <a class="project-link" href="/uprs/report/ProjectInfoReport.cfm?k=6346" title="View full project information report for NOS Rehab Unit 35 - Noble to Cedros" target="_blank">NOS Rehab Unit 35 - Noble to Cedros</a>
+                    <span class="project-number">C982</span>
+                </td>
+                <td class="col-cost" style="text-align:right;">
+                    $31,276,852.00
+                    <span class="funding-source">Sewer Construction and Maintenance Fund</span>
+                </td>
+                <td class="col-pm">
+                    Daniel Siow
+                    <span class="pm-phone">213-485-1624</span>
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <br>Construction
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <span class="council-district"> 4</span>
+                </td>
+                <td class="col-dates" style="text-align:center;">
+                    10/02/2023<br>to<br>09/30/2027
+                </td>
+            </tr>
+        
+            <tr>
+                <td class="col-no">9</td>
+                <td class="col-title">
+                    <a class="project-link" href="/uprs/report/ProjectInfoReport.cfm?k=8354" title="View full project information report for NOS Rehab Unit 35-Transportation Project" target="_blank">NOS Rehab Unit 35-Transportation Project</a>
+                    <span class="project-number">C1080</span>
+                </td>
+                <td class="col-cost" style="text-align:right;">
+                    $367,791.00
+                    <span class="funding-source"></span>
+                </td>
+                <td class="col-pm">
+                    Daniel Siow
+                    <span class="pm-phone">213-485-1624</span>
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <br>Construction
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <span class="council-district"> 4</span>
+                </td>
+                <td class="col-dates" style="text-align:center;">
+                    07/29/2023<br>to<br>09/30/2027
+                </td>
+            </tr>
+        </tbody></table> 
+                <h3>Water Quality and Storm Water</h3>
+                <table class="cd-table" aria-label="Water Quality and Storm Water projects in Council District  4">
+                    <caption>Water Quality and Storm Water projects within Council District  4</caption>
+                    <thead><tr>
+                        <th scope="col" class="col-no">No.</th>
+                        <th scope="col" class="col-title">Project Title<br><span style="font-weight:normal;">Project Number</span></th>
+                        <th scope="col" class="col-cost"><abbr title="Estimated Construction Cost">Est Construction Cost</abbr><br><span style="font-weight:normal;">Funding Source(s)</span></th>
+                        <th scope="col" class="col-pm">Project Manager<br><span style="font-weight:normal;">Name / Phone</span></th>
+                        <th scope="col" class="col-status">Project<br/>Status</th>
+                        <th scope="col" class="col-status"><span>Council<br> District(s)</span></th>
+                        <th scope="col" class="col-dates">Expected<br><span>Construction</span></th>
+                    </tr></thead>
+                    <tbody>
+                
+            <tr>
+                <td class="col-no">1</td>
+                <td class="col-title">
+                    <a class="project-link" href="/uprs/report/ProjectInfoReport.cfm?k=8497" title="View full project information report for ESDR - 15739 Ventura Blvd-SD" target="_blank">ESDR - 15739 Ventura Blvd-SD</a>
+                    <span class="project-number">J1118</span>
+                </td>
+                <td class="col-cost" style="text-align:right;">
+                    $25,000.00
+                    <span class="funding-source">Stormwater Pollution Abatement Fund</span>
+                </td>
+                <td class="col-pm">
+                    Matthew Quintanilla
+                    <span class="pm-phone">213-485-1665</span>
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <br>Construction
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <span class="council-district"> 4</span>
+                </td>
+                <td class="col-dates" style="text-align:center;">
+                    06/10/2025<br>to<br>06/09/2026
+                </td>
+            </tr>
+        
+            <tr>
+                <td class="col-no">2</td>
+                <td class="col-title">
+                    <a class="project-link" href="/uprs/report/ProjectInfoReport.cfm?k=8704" title="View full project information report for ESDR - 1810 N CRESCENT HEIGHTS BLVD" target="_blank">ESDR - 1810 N CRESCENT HEIGHTS BLVD</a>
+                    <span class="project-number">J1009</span>
+                </td>
+                <td class="col-cost" style="text-align:right;">
+                    $25,000.00
+                    <span class="funding-source">Stormwater Pollution Abatement Fund</span>
+                </td>
+                <td class="col-pm">
+                    Matthew Quintanilla
+                    <span class="pm-phone">213-485-1665</span>
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <br>Construction
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <span class="council-district"> 4</span>
+                </td>
+                <td class="col-dates" style="text-align:center;">
+                    03/22/2024<br>to<br>05/26/2028
+                </td>
+            </tr>
+        
+            <tr>
+                <td class="col-no">3</td>
+                <td class="col-title">
+                    <a class="project-link" href="/uprs/report/ProjectInfoReport.cfm?k=7911" title="View full project information report for ESDR - 2020 N Beachwood Dr - F&amp;C" target="_blank">ESDR - 2020 N Beachwood Dr - F&amp;C</a>
+                    <span class="project-number">J932</span>
+                </td>
+                <td class="col-cost" style="text-align:right;">
+                    $25,000.00
+                    <span class="funding-source">Stormwater Pollution Abatement Fund</span>
+                </td>
+                <td class="col-pm">
+                    Matthew Quintanilla
+                    <span class="pm-phone">213-485-1665</span>
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <br>Construction
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <span class="council-district"> 4</span>
+                </td>
+                <td class="col-dates" style="text-align:center;">
+                    03/10/2023<br>to<br>06/22/2024
+                </td>
+            </tr>
+        
+            <tr>
+                <td class="col-no">4</td>
+                <td class="col-title">
+                    <a class="project-link" href="/uprs/report/ProjectInfoReport.cfm?k=8258" title="View full project information report for ESDR - 2300 N Chelan Dr - Debris Basin" target="_blank">ESDR - 2300 N Chelan Dr - Debris Basin</a>
+                    <span class="project-number">J983</span>
+                </td>
+                <td class="col-cost" style="text-align:right;">
+                    $88,525.00
+                    <span class="funding-source">Stormwater Pollution Abatement Fund</span>
+                </td>
+                <td class="col-pm">
+                    Matthew Quintanilla
+                    <span class="pm-phone">213-485-1665</span>
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <br>Construction
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <span class="council-district"> 4</span>
+                </td>
+                <td class="col-dates" style="text-align:center;">
+                    01/23/2024<br>to<br>01/22/2025
+                </td>
+            </tr>
+        
+            <tr>
+                <td class="col-no">5</td>
+                <td class="col-title">
+                    <a class="project-link" href="/uprs/report/ProjectInfoReport.cfm?k=8900" title="View full project information report for ESDR - 2901 N La Castana Drive-CMP" target="_blank">ESDR - 2901 N La Castana Drive-CMP</a>
+                    <span class="project-number">J1153</span>
+                </td>
+                <td class="col-cost" style="text-align:right;">
+                    $175,000.00
+                    <span class="funding-source">Stormwater Pollution Abatement Fund</span>
+                </td>
+                <td class="col-pm">
+                    Matthew Quintanilla
+                    <span class="pm-phone">213-485-1665</span>
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <br>Construction
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <span class="council-district"> 4</span>
+                </td>
+                <td class="col-dates" style="text-align:center;">
+                    12/30/2025<br>to<br>12/29/2026
+                </td>
+            </tr>
+        
+            <tr>
+                <td class="col-no">6</td>
+                <td class="col-title">
+                    <a class="project-link" href="/uprs/report/ProjectInfoReport.cfm?k=8901" title="View full project information report for ESDR - 3610 Griffith Park Blvd - CMP" target="_blank">ESDR - 3610 Griffith Park Blvd - CMP</a>
+                    <span class="project-number">J1188</span>
+                </td>
+                <td class="col-cost" style="text-align:right;">
+                    $25,000.00
+                    <span class="funding-source">Stormwater Pollution Abatement Fund</span>
+                </td>
+                <td class="col-pm">
+                    Matthew Quintanilla
+                    <span class="pm-phone">213-485-1665</span>
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <br>Construction
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <span class="council-district"> 4</span>
+                </td>
+                <td class="col-dates" style="text-align:center;">
+                    09/15/2026<br>to<br>09/14/2027
+                </td>
+            </tr>
+        
+            <tr>
+                <td class="col-no">7</td>
+                <td class="col-title">
+                    <a class="project-link" href="/uprs/report/ProjectInfoReport.cfm?k=8456" title="View full project information report for ESDR - 3715 N Valley Meadow Road" target="_blank">ESDR - 3715 N Valley Meadow Road</a>
+                    <span class="project-number">J1057</span>
+                </td>
+                <td class="col-cost" style="text-align:right;">
+                    $152,000.00
+                    <span class="funding-source">Stormwater Pollution Abatement Fund</span>
+                </td>
+                <td class="col-pm">
+                    Matthew Quintanilla
+                    <span class="pm-phone">213-485-1665</span>
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <br>Construction
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <span class="council-district"> 4</span>
+                </td>
+                <td class="col-dates" style="text-align:center;">
+                    10/17/2024<br>to<br>07/29/2026
+                </td>
+            </tr>
+        
+            <tr>
+                <td class="col-no">8</td>
+                <td class="col-title">
+                    <a class="project-link" href="/uprs/report/ProjectInfoReport.cfm?k=8896" title="View full project information report for ESDR - 3715 N Valley Meadow Road-Bypass" target="_blank">ESDR - 3715 N Valley Meadow Road-Bypass</a>
+                    <span class="project-number">J1187</span>
+                </td>
+                <td class="col-cost" style="text-align:right;">
+                    $300,000.00
+                    <span class="funding-source">Stormwater Pollution Abatement Fund</span>
+                </td>
+                <td class="col-pm">
+                    Matthew Quintanilla
+                    <span class="pm-phone">213-485-1665</span>
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <br>Construction
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <span class="council-district"> 4</span>
+                </td>
+                <td class="col-dates" style="text-align:center;">
+                    09/04/2026<br>to<br>04/15/2027
+                </td>
+            </tr>
+        
+            <tr>
+                <td class="col-no">9</td>
+                <td class="col-title">
+                    <a class="project-link" href="/uprs/report/ProjectInfoReport.cfm?k=8884" title="View full project information report for ESDR - 3800 N Royal Woods" target="_blank">ESDR - 3800 N Royal Woods</a>
+                    <span class="project-number">J1184</span>
+                </td>
+                <td class="col-cost" style="text-align:right;">
+                    $500,000.00
+                    <span class="funding-source">Stormwater Pollution Abatement Fund</span>
+                </td>
+                <td class="col-pm">
+                    Matthew Quintanilla
+                    <span class="pm-phone">213-485-1665</span>
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <br>Pre-Design
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <span class="council-district"> 4</span>
+                </td>
+                <td class="col-dates" style="text-align:center;">
+                    02/11/2027<br>to<br>02/11/2028
+                </td>
+            </tr>
+        
+            <tr>
+                <td class="col-no">10</td>
+                <td class="col-title">
+                    <a class="project-link" href="/uprs/report/ProjectInfoReport.cfm?k=8899" title="View full project information report for ESDR - 3851 Clayton Avenue-CB" target="_blank">ESDR - 3851 Clayton Avenue-CB</a>
+                    <span class="project-number">J1142</span>
+                </td>
+                <td class="col-cost" style="text-align:right;">
+                    $25,000.00
+                    <span class="funding-source">Stormwater Pollution Abatement Fund</span>
+                </td>
+                <td class="col-pm">
+                    Matthew Quintanilla
+                    <span class="pm-phone">213-485-1665</span>
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <br>Bid &amp; Award
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <span class="council-district"> 4</span>
+                </td>
+                <td class="col-dates" style="text-align:center;">
+                    01/05/2027<br>to<br>01/03/2028
+                </td>
+            </tr>
+        
+            <tr>
+                <td class="col-no">11</td>
+                <td class="col-title">
+                    <a class="project-link" href="/uprs/report/ProjectInfoReport.cfm?k=8455" title="View full project information report for ESDR - 3852 N Royal Woods Dr" target="_blank">ESDR - 3852 N Royal Woods Dr</a>
+                    <span class="project-number">J1056</span>
+                </td>
+                <td class="col-cost" style="text-align:right;">
+                    $54,000.00
+                    <span class="funding-source">Stormwater Pollution Abatement Fund</span>
+                </td>
+                <td class="col-pm">
+                    Matthew Quintanilla
+                    <span class="pm-phone">213-485-1665</span>
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <br>Construction
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <span class="council-district"> 4</span>
+                </td>
+                <td class="col-dates" style="text-align:center;">
+                    11/15/2024<br>to<br>12/31/2025
+                </td>
+            </tr>
+        
+            <tr>
+                <td class="col-no">12</td>
+                <td class="col-title">
+                    <a class="project-link" href="/uprs/report/ProjectInfoReport.cfm?k=8445" title="View full project information report for ESDR - 4600 Woodley Ave-Culvert" target="_blank">ESDR - 4600 Woodley Ave-Culvert</a>
+                    <span class="project-number">J1047</span>
+                </td>
+                <td class="col-cost" style="text-align:right;">
+                    $180,000.00
+                    <span class="funding-source">Stormwater Pollution Abatement Fund</span>
+                </td>
+                <td class="col-pm">
+                    Matthew Quintanilla
+                    <span class="pm-phone">213-485-1665</span>
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <br>Construction
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <span class="council-district"> 4</span>
+                </td>
+                <td class="col-dates" style="text-align:center;">
+                    09/13/2025<br>to<br>10/31/2025
+                </td>
+            </tr>
+        
+            <tr>
+                <td class="col-no">13</td>
+                <td class="col-title">
+                    <a class="project-link" href="/uprs/report/ProjectInfoReport.cfm?k=8869" title="View full project information report for ESDR - 4799 BRYN MAWR RD-CB" target="_blank">ESDR - 4799 BRYN MAWR RD-CB</a>
+                    <span class="project-number">J1113</span>
+                </td>
+                <td class="col-cost" style="text-align:right;">
+                    $25,000.00
+                    <span class="funding-source">Stormwater Pollution Abatement Fund</span>
+                </td>
+                <td class="col-pm">
+                    Matthew Quintanilla
+                    <span class="pm-phone">213-485-1665</span>
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <br>Construction
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <span class="council-district"> 4</span>
+                </td>
+                <td class="col-dates" style="text-align:center;">
+                    08/13/2026<br>to<br>08/05/2027
+                </td>
+            </tr>
+        
+            <tr>
+                <td class="col-no">14</td>
+                <td class="col-title">
+                    <a class="project-link" href="/uprs/report/ProjectInfoReport.cfm?k=8895" title="View full project information report for ESDR - Ballina Dr &amp; Hayvenhurst Dr" target="_blank">ESDR - Ballina Dr &amp; Hayvenhurst Dr</a>
+                    <span class="project-number">J1165</span>
+                </td>
+                <td class="col-cost" style="text-align:right;">
+                    $25,000.00
+                    <span class="funding-source">Stormwater Pollution Abatement Fund</span>
+                </td>
+                <td class="col-pm">
+                    Matthew Quintanilla
+                    <span class="pm-phone">213-485-1665</span>
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <br>Construction
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <span class="council-district"> 4</span>
+                </td>
+                <td class="col-dates" style="text-align:center;">
+                    03/06/2026<br>to<br>02/20/2027
+                </td>
+            </tr>
+        
+            <tr>
+                <td class="col-no">15</td>
+                <td class="col-title">
+                    <a class="project-link" href="/uprs/report/ProjectInfoReport.cfm?k=7929" title="View full project information report for LA River Way - San Fernando Valley Completion Project (Whitsett to Lankershim)" target="_blank">LA River Way - San Fernando Valley Completion Project (Whitsett to Lankershim)</a>
+                    <span class="project-number">G1211</span>
+                </td>
+                <td class="col-cost" style="text-align:right;">
+                    $42,001,898.00
+                    <span class="funding-source">Active Transportation Program</span>
+                </td>
+                <td class="col-pm">
+                    Marcelino Ascensio
+                    <span class="pm-phone">(213) 485-4787</span>
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <br>Pre-Design
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <span class="council-district"> 4</span>
+                </td>
+                <td class="col-dates" style="text-align:center;">
+                    06/02/2031<br>to<br>06/01/2034
+                </td>
+            </tr>
+        
+            <tr>
+                <td class="col-no">16</td>
+                <td class="col-title">
+                    <a class="project-link" href="/uprs/report/ProjectInfoReport.cfm?k=8947" title="View full project information report for LARER Reach 1 Phase A LARER (Pollywog Park)" target="_blank">LARER Reach 1 Phase A LARER (Pollywog Park)</a>
+                    <span class="project-number">LAR11</span>
+                </td>
+                <td class="col-cost" style="text-align:right;">
+                    $20,000,000.00
+                    <span class="funding-source"></span>
+                </td>
+                <td class="col-pm">
+                    Edward Belden
+                    <span class="pm-phone">8052582500</span>
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <br>Design
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <span class="council-district"> 4</span>
+                </td>
+                <td class="col-dates" style="text-align:center;">
+                    07/02/2029<br>to<br>12/30/2030
+                </td>
+            </tr>
+        </tbody></table> 
+                <h3>Water Reclamation Plants</h3>
+                <table class="cd-table" aria-label="Water Reclamation Plants projects in Council District  4">
+                    <caption>Water Reclamation Plants projects within Council District  4</caption>
+                    <thead><tr>
+                        <th scope="col" class="col-no">No.</th>
+                        <th scope="col" class="col-title">Project Title<br><span style="font-weight:normal;">Project Number</span></th>
+                        <th scope="col" class="col-cost"><abbr title="Estimated Construction Cost">Est Construction Cost</abbr><br><span style="font-weight:normal;">Funding Source(s)</span></th>
+                        <th scope="col" class="col-pm">Project Manager<br><span style="font-weight:normal;">Name / Phone</span></th>
+                        <th scope="col" class="col-status">Project<br/>Status</th>
+                        <th scope="col" class="col-status"><span>Council<br> District(s)</span></th>
+                        <th scope="col" class="col-dates">Expected<br><span>Construction</span></th>
+                    </tr></thead>
+                    <tbody>
+                
+            <tr>
+                <td class="col-no">1</td>
+                <td class="col-title">
+                    <a class="project-link" href="/uprs/report/ProjectInfoReport.cfm?k=8422" title="View full project information report for LAGWRP MCC-E Replacement" target="_blank">LAGWRP MCC-E Replacement</a>
+                    <span class="project-number">4204</span>
+                </td>
+                <td class="col-cost" style="text-align:right;">
+                    $1,907,000.00
+                    <span class="funding-source">Sewer Construction and Maintenance Fund</span>
+                </td>
+                <td class="col-pm">
+                    Aline Miller
+                    <span class="pm-phone">310-648-6216</span>
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <br>Pre-Design
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <span class="council-district"> 4</span>
+                </td>
+                <td class="col-dates" style="text-align:center;">
+                    07/02/2028<br>to<br>08/02/2029
+                </td>
+            </tr>
+        
+            <tr>
+                <td class="col-no">2</td>
+                <td class="col-title">
+                    <a class="project-link" href="/uprs/report/ProjectInfoReport.cfm?k=8705" title="View full project information report for LAGWRP Urgent Minor Repairs and Construction" target="_blank">LAGWRP Urgent Minor Repairs and Construction</a>
+                    <span class="project-number">8439</span>
+                </td>
+                <td class="col-cost" style="text-align:right;">
+                    $149,900.00
+                    <span class="funding-source"></span>
+                </td>
+                <td class="col-pm">
+                    Aline Miller
+                    <span class="pm-phone">310-648-6216</span>
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <br>Construction
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <span class="council-district"> 4</span>
+                </td>
+                <td class="col-dates" style="text-align:center;">
+                    07/25/2026<br>to<br>04/22/2027
+                </td>
+            </tr>
+        
+            <tr>
+                <td class="col-no">3</td>
+                <td class="col-title">
+                    <a class="project-link" href="/uprs/report/ProjectInfoReport.cfm?k=5533" title="View full project information report for LAGWRP- Storm Water Interim Treatment System" target="_blank">LAGWRP- Storm Water Interim Treatment System</a>
+                    <span class="project-number">4177</span>
+                </td>
+                <td class="col-cost" style="text-align:right;">
+                    $1,100,000.00
+                    <span class="funding-source">Sewer Construction and Maintenance Fund</span>
+                </td>
+                <td class="col-pm">
+                    Aline Miller
+                    <span class="pm-phone">310-648-6216</span>
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <br>Pre-Design
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <span class="council-district"> 4</span>
+                </td>
+                <td class="col-dates" style="text-align:center;">
+                    12/30/2028<br>to<br>12/29/2029
+                </td>
+            </tr>
+        
+            <tr>
+                <td class="col-no">4</td>
+                <td class="col-title">
+                    <a class="project-link" href="/uprs/report/ProjectInfoReport.cfm?k=5918" title="View full project information report for LAGWRP- Tertiary Filter Upgrade" target="_blank">LAGWRP- Tertiary Filter Upgrade</a>
+                    <span class="project-number">4199</span>
+                </td>
+                <td class="col-cost" style="text-align:right;">
+                    $14,702,000.00
+                    <span class="funding-source">Sewer Construction and Maintenance Fund</span>
+                </td>
+                <td class="col-pm">
+                    Aline Miller
+                    <span class="pm-phone">310-648-6216</span>
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <br>Pre-Design
+                </td>
+                <td class="col-status" style="text-align:center;">
+                    <span class="council-district"> 4</span>
+                </td>
+                <td class="col-dates" style="text-align:center;">
+                    02/01/2029<br>to<br>01/31/2031
+                </td>
+            </tr>
+        </tbody></table> 
+            <p class="district-summary">Total projects in Council District  4: 65 &mdash; Combined estimated cost: $652,387,872.00</p>
+        
+    </main>
+
+    <footer>
+        <p><strong>Crystal Lee, PE</strong><br>City Engineer</p>
+        <p style="font-size: 0.85rem; color: #555;">Report generated December 30, 2026. Data sourced from the Bureau of Engineering Uniform Project Reporting System (<abbr title="Uniform Project Reporting System">UPRS</abbr>).</p>
+    </footer>
+</div>
+
+</body>
+</html>
+

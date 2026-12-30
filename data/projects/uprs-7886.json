@@ -1,0 +1,35 @@
+{
+  "id": "uprs-7886",
+  "title": "ESDR - 1000 N Coronado St",
+  "work_orders": [
+    "SZS11905"
+  ],
+  "council_districts": [
+    13
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 7886,
+    "title": "ESDR - 1000 N Coronado St",
+    "project_number": "J931",
+    "program": "Water Quality and Storm Water",
+    "phase": "Construction",
+    "cost": "$25,000.00",
+    "funding": "Stormwater Pollution Abatement Fund",
+    "council_districts": [
+      13
+    ],
+    "construction_start": "2023-03-07",
+    "construction_end": "2024-06-06",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=7886",
+    "listed": true,
+    "work_order": "SZS11905",
+    "work_order_status": "Active",
+    "contractor": "Blois Construction, Inc.",
+    "address": "1000 N Coronado St",
+    "neighborhood_councils": [],
+    "scope": "This Emergency Storm Drain Repair (ESDR) project will perform an initial investigation to assess the damaged curb face of catch basin inlet and make repairs or replacement as necessary. This is needed to prevent any possible personal injury and safety hazard for pedestrians. The project is located at 1000 N Coronado St.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

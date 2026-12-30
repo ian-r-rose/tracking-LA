@@ -1,0 +1,35 @@
+{
+  "id": "uprs-8476",
+  "title": "ESDR - 600 S Hill St-CB",
+  "work_orders": [
+    "SZS12046"
+  ],
+  "council_districts": [
+    14
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 8476,
+    "title": "ESDR - 600 S Hill St-CB",
+    "project_number": "J1079",
+    "program": "Water Quality and Storm Water",
+    "phase": "Construction",
+    "cost": "$37,000.00",
+    "funding": "Stormwater Pollution Abatement Fund",
+    "council_districts": [
+      14
+    ],
+    "construction_start": "2025-05-09",
+    "construction_end": "2025-12-11",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=8476",
+    "listed": true,
+    "work_order": "SZS12046",
+    "work_order_status": "Active",
+    "contractor": "Ferreira Construction, Co., Inc",
+    "address": "600 S Hill Street",
+    "neighborhood_councils": [],
+    "scope": "LASAN had reported that the lateral of the catch basin (CLAMMS ID 51607461111375) in front of 600 S Hill St has multiple fractures, which may be causing damage to the adjacent property. The contractor is directed to remove 11 linear feet of concrete pipe and replace with SDR-35 or equivalent, starting from the upstream catch basin (CLAMMS ID 51607461111375)",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

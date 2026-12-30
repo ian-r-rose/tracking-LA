@@ -1,0 +1,35 @@
+{
+  "id": "uprs-8901",
+  "title": "ESDR - 3610 Griffith Park Blvd - CMP",
+  "work_orders": [
+    "SZS12156"
+  ],
+  "council_districts": [
+    4
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 8901,
+    "title": "ESDR - 3610 Griffith Park Blvd - CMP",
+    "project_number": "J1188",
+    "program": "Water Quality and Storm Water",
+    "phase": "Construction",
+    "cost": "$25,000.00",
+    "funding": "Stormwater Pollution Abatement Fund",
+    "council_districts": [
+      4
+    ],
+    "construction_start": "2026-09-15",
+    "construction_end": "2027-09-14",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=8901",
+    "listed": true,
+    "work_order": "SZS12156",
+    "work_order_status": "Active",
+    "contractor": "Lee Construction Co.",
+    "address": "3610 N Griffith Park Blvd 90027",
+    "neighborhood_councils": [],
+    "scope": "To assess the damage to the storm drain and the hillside erosion and make repairs or replacement as necessary",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

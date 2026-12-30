@@ -1,0 +1,37 @@
+{
+  "id": "uprs-8317",
+  "title": "ESDR - 929 2nd Street-VCP",
+  "work_orders": [
+    "SZS11977"
+  ],
+  "council_districts": [
+    14
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 8317,
+    "title": "ESDR - 929 2nd Street-VCP",
+    "project_number": "J1006",
+    "program": "Water Quality and Storm Water",
+    "phase": "Construction",
+    "cost": "$498,000.00",
+    "funding": "Stormwater Pollution Abatement Fund",
+    "council_districts": [
+      14
+    ],
+    "construction_start": "2024-05-30",
+    "construction_end": "2025-10-31",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=8317",
+    "listed": true,
+    "work_order": "SZS11977",
+    "work_order_status": "Active",
+    "contractor": "Vido Artukovich & Son",
+    "address": "929 2nd Street",
+    "neighborhood_councils": [
+      "Arts District Little Tokyo"
+    ],
+    "scope": "This Emergency Storm Drain Repair (ESDR) project will perform removal and replacement of the damaged storm drain reach. This is needed to prevent any possible personal injury.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

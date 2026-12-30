@@ -1,0 +1,37 @@
+{
+  "id": "uprs-6138",
+  "title": "Engine Company 23 Arts Center Phase II",
+  "work_orders": [
+    "E170305C"
+  ],
+  "council_districts": [
+    14
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 6138,
+    "title": "Engine Company 23 Arts Center Phase II",
+    "project_number": "K359",
+    "program": "Municipal and Recreational Facilities",
+    "phase": "Pre-Design",
+    "cost": "$3,391,600.00",
+    "funding": "Proposition K",
+    "council_districts": [
+      14
+    ],
+    "construction_start": "2028-07-02",
+    "construction_end": "2029-12-15",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=6138",
+    "listed": true,
+    "work_order": "E170305C",
+    "work_order_status": "Active",
+    "contractor": null,
+    "address": "225 E. 5th Street, Los Angeles, CA 90013",
+    "neighborhood_councils": [
+      "Downtown Los Angeles NC"
+    ],
+    "scope": "The Engine Co. 23 Arts Center project involves converting an existing 3-story, decommissioned fire station into a youth arts center. The building has not been occupied nor maintained for several years. The building contains lead paint and asbestos. It also does not have water and electrical power and the roof is damaged beyond repair. The project is planned to be completed in two phases. Refer to K102 for Phase I. Phase II consists of interior remodel to convert the building's use into a youth arts center.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

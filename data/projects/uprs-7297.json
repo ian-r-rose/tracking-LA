@@ -1,0 +1,37 @@
+{
+  "id": "uprs-7297",
+  "title": "VALENCIA TRIANGLE LANDSCAPE BEAUTIFICATION PLAZA",
+  "work_orders": [
+    "E1908825"
+  ],
+  "council_districts": [
+    1
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 7297,
+    "title": "VALENCIA TRIANGLE LANDSCAPE BEAUTIFICATION PLAZA",
+    "project_number": "M1099",
+    "program": "Bridges, Sidewalks and Streets",
+    "phase": "Design",
+    "cost": "$1,482,007.00",
+    "funding": "Proposition C, Regional Surface Transportation Project",
+    "council_districts": [
+      1
+    ],
+    "construction_start": "2027-09-02",
+    "construction_end": "2028-08-31",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=7297",
+    "listed": true,
+    "work_order": "E1908825",
+    "work_order_status": "Active",
+    "contractor": null,
+    "address": "1425 W 8th St, Los Angeles, CA 90017",
+    "neighborhood_councils": [
+      "Westlake South"
+    ],
+    "scope": "The Valencia Triangle Streetscape Improvement Project a is a Federal Grant Project located on 8th Street between Valencia Street and Green Street. The improvements consist of replacing 6,000 SFT of frontage street into an enhanced pedestrian friendly oasis, streetscape improvements, and enhanced sidewalks/curb ramps.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

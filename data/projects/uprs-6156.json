@@ -1,0 +1,46 @@
+{
+  "id": "uprs-6156",
+  "title": "2nd St. Tunnel Permanent Rehab",
+  "work_orders": [
+    "E1908056"
+  ],
+  "council_districts": [
+    14
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 6156,
+    "title": "2nd St. Tunnel Permanent Rehab",
+    "project_number": "M900",
+    "program": "Bridges, Sidewalks and Streets",
+    "phase": "Design",
+    "cost": "$5,000,000.00",
+    "funding": "Gas Tax Fund, Capital and Technology Improvement Expenditure Pro",
+    "council_districts": [
+      14
+    ],
+    "construction_start": "2028-05-11",
+    "construction_end": "2030-05-10",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=6156",
+    "listed": true,
+    "work_order": "E1908056",
+    "work_order_status": "Active",
+    "contractor": null,
+    "address": "2nd St. Tunnel between Hill St. and Figueroa St.",
+    "neighborhood_councils": [
+      "Downtown Los Angeles NC"
+    ],
+    "scope": "This project will study how to remediate the 2nd street tunnel deficiencies that has experienced loose and falling ceramic tiles throughout and poses a threat to public safety.",
+    "page_read": "2026-12-30"
+  },
+  "events": [
+    {
+      "id": "bpw-2026-05-04-2717-4",
+      "date": "2026-05-04",
+      "stage": "consultant task order",
+      "text": "TASK ORDER SOLICITATION (TOS) NO. 111 – KLEINFELDER, INC.: AUTHORIZE the City Engineer to issue the task to Kleinfelder, Inc. from the Pre-Qualified On-Call Bridge/Civil Engineering and Other Design and Support Services Consultants List to provide plans, specifications, and estimates, and environmental documentation for the 2nd Street Tunnel Rehabilitation and Reconstruction Project, as stated in TOS No. 111, with a budget authority of $2,200,410.76, including contingency.",
+      "source": "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=23822",
+      "seen": "2026-12-30"
+    }
+  ]
+}

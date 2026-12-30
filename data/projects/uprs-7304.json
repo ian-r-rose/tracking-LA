@@ -1,0 +1,37 @@
+{
+  "id": "uprs-7304",
+  "title": "Las Palmas Senior Citizen Center - Renovation/Decarb",
+  "work_orders": [
+    "E1908358"
+  ],
+  "council_districts": [
+    13
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 7304,
+    "title": "Las Palmas Senior Citizen Center - Renovation/Decarb",
+    "project_number": "G1163",
+    "program": "Municipal and Recreational Facilities",
+    "phase": "Construction",
+    "cost": "$4,223,831.00",
+    "funding": "Quimby, Recreation and Parks Fund 302",
+    "council_districts": [
+      13
+    ],
+    "construction_start": "2026-10-10",
+    "construction_end": "2028-03-16",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=7304",
+    "listed": true,
+    "work_order": "E1908358",
+    "work_order_status": "Active",
+    "contractor": null,
+    "address": "1820 N. Las Palmas Avenue, Los Angeles, CA 90028",
+    "neighborhood_councils": [
+      "Hollywood Hills West NC"
+    ],
+    "scope": "Renovate the existing senior citizen center. Majority of work to focus on updates to existing building infrastructure including roofing, HVAC, and electrical systems. Unused outdoor space renovated to new multi-use exercise area. Uneven outdoor surfaces to be repaired. Limited landscape and irrigation improvements to be provided. Interior space to be reconfigured for more efficient utilization of space and the addition of new restroom facilities. Interior and exterior finishes to be updated.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

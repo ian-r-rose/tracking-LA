@@ -1,0 +1,37 @@
+{
+  "id": "uprs-8285",
+  "title": "LAPD PAB EV Charging Stations",
+  "work_orders": [
+    "E1909297"
+  ],
+  "council_districts": [
+    14
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 8285,
+    "title": "LAPD PAB EV Charging Stations",
+    "project_number": "G1304",
+    "program": "Municipal and Recreational Facilities",
+    "phase": "Construction",
+    "cost": "$1,318,579.00",
+    "funding": "Municipal Improvement Corp of Los Angeles",
+    "council_districts": [
+      14
+    ],
+    "construction_start": "2025-06-11",
+    "construction_end": "2027-01-16",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=8285",
+    "listed": true,
+    "work_order": "E1909297",
+    "work_order_status": "Active",
+    "contractor": "Department of General Services",
+    "address": "100 W. 1st St., Los Angeles, CA 90012",
+    "neighborhood_councils": [
+      "Downtown Los Angeles NC"
+    ],
+    "scope": "The project is initiated by LAPD. The LAPD PAB EV Chargin Station project will construct (24) Level 2 Electric Vehicle (EV) Charging Stations in the LAPD Police Administration Building.BOE’s role for this project will be to provide engineering design and technical support.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

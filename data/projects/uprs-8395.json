@@ -1,0 +1,37 @@
+{
+  "id": "uprs-8395",
+  "title": "Crescent Drive (8979) Bulkhead",
+  "work_orders": [
+    "E1909452"
+  ],
+  "council_districts": [
+    4
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 8395,
+    "title": "Crescent Drive (8979) Bulkhead",
+    "project_number": "M1246",
+    "program": "Bridges, Sidewalks and Streets",
+    "phase": "Design",
+    "cost": "$1,501,000.00",
+    "funding": "Road Rehabilitation and Maintenance Fund",
+    "council_districts": [
+      4
+    ],
+    "construction_start": "2027-05-03",
+    "construction_end": "2027-10-31",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=8395",
+    "listed": true,
+    "work_order": "E1909452",
+    "work_order_status": "Active",
+    "contractor": null,
+    "address": "8979 Crescent Drive, 90046",
+    "neighborhood_councils": [
+      "Bel Air-Beverly Crest NC"
+    ],
+    "scope": "This project will install a new steel beam and pre-cast concrete lagging bulkhead, (Approx. L=200-ft, H=4.5-ft).",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

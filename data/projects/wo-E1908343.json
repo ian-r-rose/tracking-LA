@@ -1,0 +1,36 @@
+{
+  "id": "wo-E1908343",
+  "title": "HIGHWAY SAFETY IMPROVEMENT PROGRAM 8 LEFT TURN SIGNAL MODIFICATION AND MEDIAN ISLANDS",
+  "work_orders": [
+    "E1908343"
+  ],
+  "council_districts": [
+    3,
+    4,
+    7,
+    8,
+    9,
+    11,
+    12,
+    15
+  ],
+  "first_seen": "2026-12-30",
+  "events": [
+    {
+      "id": "bpw-2026-04-20-2696-2",
+      "date": "2026-04-20",
+      "stage": "budget or contract change",
+      "text": "REVISED FUNDING TABLE – HIGHWAY SAFETY IMPROVEMENT PROGRAM 8 LEFT TURN SIGNAL MODIFICATION AND MEDIAN ISLANDS: APPROVE amended Funding Table No. 2 in lieu of the approved Funding Table No. 1.",
+      "source": "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=23681",
+      "seen": "2026-12-30"
+    },
+    {
+      "id": "bpw-2026-08-17-2810-1",
+      "date": "2026-08-17",
+      "stage": "other",
+      "text": "STOP NOTICE – HER-CON CONSTRUCTION SERVICES, INC.",
+      "source": "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=24658",
+      "seen": "2026-12-30"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "uprs-8895",
+  "title": "ESDR - Ballina Dr & Hayvenhurst Dr",
+  "work_orders": [
+    "SZS12133"
+  ],
+  "council_districts": [
+    4
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 8895,
+    "title": "ESDR - Ballina Dr & Hayvenhurst Dr",
+    "project_number": "J1165",
+    "program": "Water Quality and Storm Water",
+    "phase": "Construction",
+    "cost": "$25,000.00",
+    "funding": "Stormwater Pollution Abatement Fund",
+    "council_districts": [
+      4
+    ],
+    "construction_start": "2026-03-06",
+    "construction_end": "2027-02-20",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=8895",
+    "listed": true,
+    "work_order": "SZS12133",
+    "work_order_status": "Active",
+    "contractor": "Mladen Buntich Construction Co., Inc.",
+    "address": "4074 N BALLINA DR 91436",
+    "neighborhood_councils": [],
+    "scope": "LASAN reported a catch basin (CLAMMS ID# 44105461111038) with hardened material clogging the outlet. The contractor is directed to clean and breakout hardened material inside a catch basin.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

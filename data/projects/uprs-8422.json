@@ -1,0 +1,35 @@
+{
+  "id": "uprs-8422",
+  "title": "LAGWRP MCC-E Replacement",
+  "work_orders": [
+    "SZL11263"
+  ],
+  "council_districts": [
+    4
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 8422,
+    "title": "LAGWRP MCC-E Replacement",
+    "project_number": "4204",
+    "program": "Water Reclamation Plants",
+    "phase": "Pre-Design",
+    "cost": "$1,907,000.00",
+    "funding": "Sewer Construction and Maintenance Fund",
+    "council_districts": [
+      4
+    ],
+    "construction_start": "2028-07-02",
+    "construction_end": "2029-08-02",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=8422",
+    "listed": true,
+    "work_order": "SZL11263",
+    "work_order_status": "Active",
+    "contractor": null,
+    "address": "4600 Colorado Blvd. Los Angeles, CA 90039",
+    "neighborhood_councils": [],
+    "scope": "LAGWRP MCC-E, E-1 and associated conduit replacement.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

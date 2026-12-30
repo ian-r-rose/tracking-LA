@@ -1,0 +1,37 @@
+{
+  "id": "uprs-6873",
+  "title": "ATP Cycle 4: Liechty Middle and Neighborhood Elementary Schools Safety Improvement Project",
+  "work_orders": [
+    "E1908535"
+  ],
+  "council_districts": [
+    1
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 6873,
+    "title": "ATP Cycle 4: Liechty Middle and Neighborhood Elementary Schools Safety Improvement Project",
+    "project_number": "M1066",
+    "program": "Bridges, Sidewalks and Streets",
+    "phase": "Design",
+    "cost": "$23,021,375.00",
+    "funding": "Proposition C, Active Transportation Program",
+    "council_districts": [
+      1
+    ],
+    "construction_start": "2027-08-02",
+    "construction_end": "2029-07-31",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=6873",
+    "listed": true,
+    "work_order": "E1908535",
+    "work_order_status": "Active",
+    "contractor": null,
+    "address": "Various Locations",
+    "neighborhood_councils": [
+      "Westlake South"
+    ],
+    "scope": "This project will implement complete street treatments which includes bicycle facilities, curb extensions, upgrade curb ramps to ADA standards, pedestrian refuge islands, landscaped median island, pedestrian lighting, continental crosswalks, signal and striping modifications, and tree planting/landscaping.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

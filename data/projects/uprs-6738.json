@@ -1,0 +1,37 @@
+{
+  "id": "uprs-6738",
+  "title": "Elysian Valley Shared Path Improvement",
+  "work_orders": [
+    "E1908510"
+  ],
+  "council_districts": [
+    13
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 6738,
+    "title": "Elysian Valley Shared Path Improvement",
+    "project_number": "LAR03",
+    "program": "Water Quality and Storm Water",
+    "phase": "Design",
+    "cost": "$1,965,701.00",
+    "funding": "",
+    "council_districts": [
+      13
+    ],
+    "construction_start": "2028-01-02",
+    "construction_end": "2029-03-31",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=6738",
+    "listed": true,
+    "work_order": "E1908510",
+    "work_order_status": "Active",
+    "contractor": null,
+    "address": "Dallas Street to Barclay Street",
+    "neighborhood_councils": [
+      "Elysian Valley Riverside NC"
+    ],
+    "scope": "The Project will provide pedestrian safety measures to a portion of the existing Los Angeles River shared path that is used by cyclists and pedestrians in the Elysian Valley neighborhood from Dallas Street to Barclay Street, an approximately 0.25-mile length. The Project scope includes installing landing areas at street ends for cyclists and pedestrians to transition to and from the pathway; additional signage emphasizing the shared uses of the path; striping; and other methods to increase the safety of cyclists and pedestrians (such as colored asphalt/concrete). The Project will improve several street ends connecting to the Los Angeles River shared path, which include Dallas Street, Riverdale Avenue, Meadowvale Avenue, Shoredale Avenue, Harwood Street, Gatewood Street, and Fernleaf Street, and increase ADA access by increasing path accessibility.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

@@ -1,0 +1,39 @@
+{
+  "id": "uprs-8062",
+  "title": "Sunnynook Pedestrian Bridge Repairs",
+  "work_orders": [
+    "E1909181"
+  ],
+  "council_districts": [
+    4,
+    13
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 8062,
+    "title": "Sunnynook Pedestrian Bridge Repairs",
+    "project_number": "XX15",
+    "program": "Bridges, Sidewalks and Streets",
+    "phase": "Pre-Design",
+    "cost": "$608,000.00",
+    "funding": "Measure M Local Return Fund, Road Rehabilitation and Maintenance Fund",
+    "council_districts": [
+      4,
+      13
+    ],
+    "construction_start": "2027-10-02",
+    "construction_end": "2028-09-30",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=8062",
+    "listed": true,
+    "work_order": "E1909181",
+    "work_order_status": "Active",
+    "contractor": null,
+    "address": "2901 Glendale Blvd, Los Angeles, CA 90039",
+    "neighborhood_councils": [
+      "Atwater Village NC"
+    ],
+    "scope": "The Bureau of Engineering (BOE), Bridge Improvement Division (BID) plans to utilize the Pre-Qualified On-Call Geotechnical-Structural List to perform urgent repairs to the Sunnynook Pedestrian Bridge. The existing condition of the pedestrian bridge at this location poses a safety hazard to pedestrians and bicyclists. Temporary repairs of the bridge are necessary and urgent until a permanent solution can be implemented.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

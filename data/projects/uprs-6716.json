@@ -1,0 +1,73 @@
+{
+  "id": "uprs-6716",
+  "title": "CBD Sewer Rehab Unit 12 - Alameda St to 18th St",
+  "work_orders": [
+    "SZC13940"
+  ],
+  "council_districts": [
+    14
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 6716,
+    "title": "CBD Sewer Rehab Unit 12 - Alameda St to 18th St",
+    "project_number": "C1013",
+    "program": "Sewers",
+    "phase": "Bid & Award",
+    "cost": "$22,007,000.00",
+    "funding": "Sewer Construction and Maintenance Fund",
+    "council_districts": [
+      14
+    ],
+    "construction_start": "2027-03-02",
+    "construction_end": "2029-02-28",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=6716",
+    "listed": true,
+    "work_order": "SZC13940",
+    "work_order_status": "Active",
+    "contractor": null,
+    "address": null,
+    "neighborhood_councils": [
+      "Downtown Los Angeles NC"
+    ],
+    "scope": "Central Business District (CBD) Sewer Rehabilitation Unit 12 will rehabilitate approximately 6,273 feet of 40-inch, circular brick sewer from S Alameda St and Bay St to Griffith Ave and E 18th St. The sewer alignment is located in Downtown Los Angeles and traverses under the Wholesale Produce Market through 60 and 30 foot easements and under the Coca Cola Bottling Company through a 60 foot easement. Rehabilitation of the sewer will be completed with ultra violet cured in place piping (UV-CIPP) approved by the City of Los Angeles. This section of the CBD was built in 1890 and 1891 and was ranked D-2, very poor condition. The project entails the cleaning, removal and disposal of the fallen bricks, debris and any contaminated material within the sewer, lining, re-establishing any main line sewers and house connections, rehabilitation of maintenance holes, temporary odor control, sewer bypass and traffic control. Temporary construction easements will be needed on private property. Extensive community outreach will be required and will be coordinated with LASAN’s Community Outreach Team.",
+    "page_read": "2026-12-30"
+  },
+  "events": [
+    {
+      "id": "bpw-2026-01-14-2621-1",
+      "date": "2026-01-14",
+      "stage": "bids received",
+      "text": "Bids received for Central Business District Sewer Rehabilitation Unit 12 - Alameda Street to 18th Street, estimate $19,693,140",
+      "source": "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=22756",
+      "amount": "$19,693,140",
+      "seen": "2026-12-30"
+    },
+    {
+      "id": "bpw-2026-04-22-2697-3",
+      "date": "2026-04-22",
+      "stage": "bids rejected",
+      "text": "BID REJECTION – CENTRAL BUSINESS DISTRICT SEWER REHABILITATION UNIT 12 - ALAMEDA STREET TO 18TH STREET: REJECT all bids for the project and that the City Engineer return to the Board to re-advertise the project at a later date.",
+      "source": "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=23699",
+      "seen": "2026-12-30"
+    },
+    {
+      "id": "bpw-2026-07-22-2785-5",
+      "date": "2026-07-22",
+      "stage": "advertised",
+      "text": "Specifications adopted; bids invited for Central Business District (CBD) Sewer Rehabilitation Unit 12 – Alameda Street to 18th Street (Re-Bid), estimate $19,693,140; bids due Wednesday, September 2, 2026",
+      "source": "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=24455",
+      "amount": "$19,693,140",
+      "seen": "2026-12-30"
+    },
+    {
+      "id": "bpw-2026-09-02-2823-3",
+      "date": "2026-09-02",
+      "stage": "bids received",
+      "text": "Bids received for Central Business District Sewer Rehabilitation Unit 12 - Alameda Street to 18th Street (RE-BID), estimate $19,693,140",
+      "source": "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=24762",
+      "amount": "$19,693,140",
+      "seen": "2026-12-30"
+    }
+  ]
+}

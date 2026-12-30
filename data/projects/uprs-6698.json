@@ -1,0 +1,65 @@
+{
+  "id": "uprs-6698",
+  "title": "CBD Sewer Rehab Unit 2 - 12th & Flower to Pico & Santee",
+  "work_orders": [
+    "SZC14157"
+  ],
+  "council_districts": [
+    14
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 6698,
+    "title": "CBD Sewer Rehab Unit 2 - 12th & Flower to Pico & Santee",
+    "project_number": "C1011",
+    "program": "Sewers",
+    "phase": "Bid & Award",
+    "cost": "$12,506,750.00",
+    "funding": "Sewer Construction and Maintenance Fund",
+    "council_districts": [
+      14
+    ],
+    "construction_start": "2027-01-11",
+    "construction_end": "2029-01-02",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=6698",
+    "listed": true,
+    "work_order": "SZC14157",
+    "work_order_status": "Active",
+    "contractor": "J. R. Pipeline Co., Inc.",
+    "address": null,
+    "neighborhood_councils": [
+      "Downtown Los Angeles NC"
+    ],
+    "scope": "The scope of work consists of rehabilitating approximately 3,679 linear feet of existing 39-inch semi-elliptical brick sewer with Cured-in-Place Pipe (CIPP) liner, rehabilitating three (3) existing sewer maintenance holes, partially remove & reconstruct two (2) MHs for bypass sewer, constructing three (3) new 48-inch maintenance holes, reconnecting a 10-inch lateral, a 15-inch stub and four (4) existing house connections. A sewer bypass will be required.",
+    "page_read": "2026-12-30"
+  },
+  "events": [
+    {
+      "id": "bpw-2026-07-01-2778-2",
+      "date": "2026-07-01",
+      "stage": "advertised",
+      "text": "Specifications adopted; bids invited for Central Business District (CBD) Sewer Rehabilitation Unit 2 - 12th & Flower to Pico & Santee, estimate $12,658,380; bids due Wednesday, August 12, 2026",
+      "source": "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=24355",
+      "amount": "$12,658,380",
+      "seen": "2026-12-30"
+    },
+    {
+      "id": "bpw-2026-08-12-2806-2",
+      "date": "2026-08-12",
+      "stage": "bids received",
+      "text": "Bids received for Central Business District Sewer Rehabilitation Unit 2 – 12th & Flower to Pico & Santee, estimate $12,658,380",
+      "source": "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=24618",
+      "amount": "$12,658,380",
+      "seen": "2026-12-30"
+    },
+    {
+      "id": "bpw-2026-12-18-2928-6",
+      "date": "2026-12-18",
+      "stage": "awarded",
+      "text": "CONTRACT AWARD – J.R. PIPELINE CO., INC. (J.R. PIPELINE): DECLARE J.R. Pipeline, the first low bidder, to be the lowest responsive, responsible bidder, and AWARD J.R. Pipeline a contract for the Central Business District Sewer Rehabilitation Unit 2 - 12th and Flower to Pico and Santee Project for $11,911,190",
+      "source": "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=25813",
+      "amount": "$11,911,190",
+      "seen": "2026-12-30"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "uprs-8105",
+  "title": "Bronson Canyon Entry and Retaining Wall - RAP",
+  "work_orders": [
+    "E1909208"
+  ],
+  "council_districts": [
+    4
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 8105,
+    "title": "Bronson Canyon Entry and Retaining Wall - RAP",
+    "project_number": "M1212",
+    "program": "Bridges, Sidewalks and Streets",
+    "phase": "Pre-Design",
+    "cost": "$566,000.00",
+    "funding": "Recreation and Parks Fund 302",
+    "council_districts": [
+      4
+    ],
+    "construction_start": "2028-02-13",
+    "construction_end": "2028-08-14",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=8105",
+    "listed": true,
+    "work_order": "E1909208",
+    "work_order_status": "Active",
+    "contractor": null,
+    "address": "2700 Canyon Drive",
+    "neighborhood_councils": [],
+    "scope": "This project will construct a retaining wall and install a new sidewalk leading into Bronson Canyon on Canyon Drive.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

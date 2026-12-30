@@ -1,0 +1,35 @@
+{
+  "id": "uprs-8933",
+  "title": "ESDR - 608 S SPRING ST",
+  "work_orders": [
+    "SZS12135"
+  ],
+  "council_districts": [
+    14
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 8933,
+    "title": "ESDR - 608 S SPRING ST",
+    "project_number": "J1167",
+    "program": "Water Quality and Storm Water",
+    "phase": "Bid & Award",
+    "cost": "$25,000.00",
+    "funding": "Stormwater Pollution Abatement Fund",
+    "council_districts": [
+      14
+    ],
+    "construction_start": "2027-03-07",
+    "construction_end": "2028-03-05",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=8933",
+    "listed": true,
+    "work_order": "SZS12135",
+    "work_order_status": "Active",
+    "contractor": null,
+    "address": "608 S SPRING ST",
+    "neighborhood_councils": [],
+    "scope": "Secure site, and perform repairs as necessary.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

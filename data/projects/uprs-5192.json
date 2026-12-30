@@ -1,0 +1,37 @@
+{
+  "id": "uprs-5192",
+  "title": "LAGWRP- Personnel Building",
+  "work_orders": [
+    "SZL11188"
+  ],
+  "council_districts": [
+    13
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 5192,
+    "title": "LAGWRP- Personnel Building",
+    "project_number": "4170",
+    "program": "Water Reclamation Plants",
+    "phase": "Design",
+    "cost": "$59,890,000.00",
+    "funding": "Sewer Construction and Maintenance Fund",
+    "council_districts": [
+      13
+    ],
+    "construction_start": "2030-11-12",
+    "construction_end": "2033-05-18",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=5192",
+    "listed": true,
+    "work_order": "SZL11188",
+    "work_order_status": "Active",
+    "contractor": null,
+    "address": "4600 Colorado Blvd. Los Angeles, CA 90039",
+    "neighborhood_councils": [
+      "Atwater Village NC"
+    ],
+    "scope": "This project will design and construct an estimated 15,000 sq ft of two story building for LAG personnel. The additional facility space will provide a permanent office space for HRDD staff, EMD staff, and additional laboratory space for EMD, and sufficient locker room and shower facilities for Operators.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

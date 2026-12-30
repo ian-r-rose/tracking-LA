@@ -1,0 +1,56 @@
+{
+  "id": "uprs-6938",
+  "title": "Bicycle Friendly Streets (4th Street at New Hampshire Avenue)",
+  "work_orders": [
+    "E1908667"
+  ],
+  "council_districts": [
+    10
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 6938,
+    "title": "Bicycle Friendly Streets (4th Street at New Hampshire Avenue)",
+    "project_number": "M1073",
+    "program": "Bridges, Sidewalks and Streets",
+    "phase": "Construction",
+    "cost": "$440,580.00",
+    "funding": "Transportation Grant Fund, Measure R",
+    "council_districts": [
+      10
+    ],
+    "construction_start": "2026-06-10",
+    "construction_end": "2027-09-30",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=6938",
+    "listed": true,
+    "work_order": "E1908667",
+    "work_order_status": "Active",
+    "contractor": "Ecology Construction",
+    "address": "4th at New Hampshire",
+    "neighborhood_councils": [
+      "Wilshire Center-KoreaTown NC"
+    ],
+    "scope": "This project will construct 8 ADA curb ramps and one mini-roundabout with irrigated landscaped area, mountable curbs. Project will also include street lighting and utility adjustments. This location of this project is in the intersection of 4th Street and New Hampshire Ave.",
+    "page_read": "2026-12-30"
+  },
+  "events": [
+    {
+      "id": "bpw-2026-01-14-2621-4",
+      "date": "2026-01-14",
+      "stage": "bids received",
+      "text": "Bids received for Bicycle Friendly Streets (4, estimate $435,389",
+      "source": "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=22756",
+      "amount": "$435,389",
+      "seen": "2026-12-30"
+    },
+    {
+      "id": "bpw-2026-06-08-2749-2",
+      "date": "2026-06-08",
+      "stage": "awarded",
+      "text": "CONTRACT AWARD – BICYCLE FRIENDLY STREETS (4TH STREET AT NEW HAMPSHIRE AVENUE): DECLARE E&M Constructors, Inc., first low bidder, to be the lowest responsive, responsible bidder, and AWARD E&M a contract for the Bicycle Friendly Streets (4th Street at New Hampshire Avenue), Federal No. CML-5006(863) for $400,527",
+      "source": "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=24170",
+      "amount": "$400,527",
+      "seen": "2026-12-30"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "uprs-6750",
+  "title": "Pershing Square Implementation - Phase 1b",
+  "work_orders": [
+    "E1908537"
+  ],
+  "council_districts": [
+    14
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 6750,
+    "title": "Pershing Square Implementation - Phase 1b",
+    "project_number": "G1111",
+    "program": "Municipal and Recreational Facilities",
+    "phase": "Bid & Award",
+    "cost": "$3,000,000.00",
+    "funding": "Quimby",
+    "council_districts": [
+      14
+    ],
+    "construction_start": "2027-05-03",
+    "construction_end": "2029-01-31",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=6750",
+    "listed": true,
+    "work_order": "E1908537",
+    "work_order_status": "Active",
+    "contractor": null,
+    "address": "532 S. Olive Street, Los Angeles, CA 80013",
+    "neighborhood_councils": [
+      "Downtown Los Angeles NC"
+    ],
+    "scope": "Phase 2 of the Pershing Square Renovation focuses on Improving of park edge conditions along Hill Street., The scope of work includes building new elevators to the underground parking garage, a new sidewalk promenade, new wayfinding signage, demolition of walls, and new landscaping.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

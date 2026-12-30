@@ -1,0 +1,37 @@
+{
+  "id": "uprs-6087",
+  "title": "Boyle Heights/Cesar Chavez Great Streets -Brittania St. to Evergreen Ave. (DOT Proj)",
+  "work_orders": [
+    "E1908099"
+  ],
+  "council_districts": [
+    14
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 6087,
+    "title": "Boyle Heights/Cesar Chavez Great Streets -Brittania St. to Evergreen Ave. (DOT Proj)",
+    "project_number": "M869",
+    "program": "Bridges, Sidewalks and Streets",
+    "phase": "Construction",
+    "cost": "$12,976,965.00",
+    "funding": "Proposition C, Active Transportation Program",
+    "council_districts": [
+      14
+    ],
+    "construction_start": "2025-01-24",
+    "construction_end": "2027-12-31",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=6087",
+    "listed": true,
+    "work_order": "E1908099",
+    "work_order_status": "Active",
+    "contractor": "Access Pacific, Inc.",
+    "address": "Cesar Chavez between Brittania St and Evergreen Av",
+    "neighborhood_councils": [
+      "Boyle Heights NC"
+    ],
+    "scope": "The project will include installing new traffic calming treatments along Cesar Chavez Avenue from Warren St to Evergreen which include curb ramps, bump-outs, sidewalk work, curb and gutter, pedestrian lighting, and street trees.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

@@ -1,0 +1,35 @@
+{
+  "id": "uprs-8709",
+  "title": "ESDR - 7th St & Berendo St - CB",
+  "work_orders": [
+    "SZS12001"
+  ],
+  "council_districts": [
+    10
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 8709,
+    "title": "ESDR - 7th St & Berendo St - CB",
+    "project_number": "J1030",
+    "program": "Water Quality and Storm Water",
+    "phase": "Construction",
+    "cost": "$25,000.00",
+    "funding": "Stormwater Pollution Abatement Fund",
+    "council_districts": [
+      10
+    ],
+    "construction_start": "2024-07-30",
+    "construction_end": "2027-01-25",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=8709",
+    "listed": true,
+    "work_order": "SZS12001",
+    "work_order_status": "Active",
+    "contractor": "Spiniello Companies",
+    "address": "700 S BERENDO ST 90005",
+    "neighborhood_councils": [],
+    "scope": "The curb face of the existing outlet structure is damaged, preliminary scope is to investigate site to determine necessary repairs.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

@@ -1,0 +1,39 @@
+{
+  "id": "uprs-4709",
+  "title": "NOS Rehab Unit 11 - Humboldt St to Cardinal St",
+  "work_orders": [
+    "SZC13729"
+  ],
+  "council_districts": [
+    1,
+    14
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 4709,
+    "title": "NOS Rehab Unit 11 - Humboldt St to Cardinal St",
+    "project_number": "C820",
+    "program": "Sewers",
+    "phase": "Construction",
+    "cost": "$22,880,772.00",
+    "funding": "Sewer Construction and Maintenance Fund",
+    "council_districts": [
+      1,
+      14
+    ],
+    "construction_start": "2025-06-27",
+    "construction_end": "2027-09-30",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=4709",
+    "listed": true,
+    "work_order": "SZC13729",
+    "work_order_status": "Active",
+    "contractor": "Spiniello Companies",
+    "address": null,
+    "neighborhood_councils": [
+      "Lincoln Heights NC"
+    ],
+    "scope": "This project will rehabilitate a total of 3,860 linear feet of the 54-inch Burns McDonnell semi-elliptical (BMSE) shaped North Outfall Sewer (NOS) from Diversion Structure 495-09-121 on Humboldt Street to an access pit on Gibbons Street north of Cardinal Street. Rehabilitation of the sewer will be completed with non-circular, fiberglass pipes approved by the City of Los Angeles, using the slipline construction method. This section of the NOS was built in the 1920s. The sewer reaches were ranked D-III (poor condition), D-II (very poor condition) and D-I (critical condition) at various locations. The project entails the cleaning, removal and disposal of all debris within the sewer, sliplining, grouting, re-establishing any main line sewers or house connections, removal and replacement of five maintenance holes, temporary odor control, sewer bypass and traffic control. Temporary construction easements will be needed on private property. The scope also includes obtaining permits from the Department of Recreation and Parks. Extensive community outreach will be required and will be coordinated with LASAN's Community Outreach Team.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

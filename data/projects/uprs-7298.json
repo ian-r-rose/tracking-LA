@@ -1,0 +1,37 @@
+{
+  "id": "uprs-7298",
+  "title": "Berenice Place (3933)",
+  "work_orders": [
+    "E1908798"
+  ],
+  "council_districts": [
+    1
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 7298,
+    "title": "Berenice Place (3933)",
+    "project_number": "M1100",
+    "program": "Bridges, Sidewalks and Streets",
+    "phase": "Design",
+    "cost": "$900,000.00",
+    "funding": "Gas Tax Fund, Street Damage Restoration Fund",
+    "council_districts": [
+      1
+    ],
+    "construction_start": "2028-01-02",
+    "construction_end": "2028-12-31",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=7298",
+    "listed": true,
+    "work_order": "E1908798",
+    "work_order_status": "Active",
+    "contractor": null,
+    "address": "3933 Berenice Place",
+    "neighborhood_councils": [
+      "Arroyo Seco NC"
+    ],
+    "scope": "The Berenice Place street repair project is located between East Avenue 39 and East Avenue 43. This project will reconstruct approximately 225 feet of the existing damaged street, and construct new concrete curb and gutter to provide proper drainage for the street.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

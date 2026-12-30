@@ -1,0 +1,37 @@
+{
+  "id": "uprs-6264",
+  "title": "NOS Rehab Unit 16 - Rigali Ave to Petite Ct.",
+  "work_orders": [
+    "SZC14105"
+  ],
+  "council_districts": [
+    13
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 6264,
+    "title": "NOS Rehab Unit 16 - Rigali Ave to Petite Ct.",
+    "project_number": "C965",
+    "program": "Sewers",
+    "phase": "Design",
+    "cost": "$34,433,941.00",
+    "funding": "Sewer Construction and Maintenance Fund",
+    "council_districts": [
+      13
+    ],
+    "construction_start": "2027-09-29",
+    "construction_end": "2030-09-27",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=6264",
+    "listed": true,
+    "work_order": "SZC14105",
+    "work_order_status": "Active",
+    "contractor": null,
+    "address": null,
+    "neighborhood_councils": [
+      "Atwater Village NC"
+    ],
+    "scope": "This project will rehabilitate portions of the existing North Outfall Sewer (NOS) between Rigali Ave/Garden Ave and Petite Ct./Hollydale Drive. These portions of the existing NOS are approximately 7,748 linear reach feet comprising of : 4,354 LF of 48-inch (Burns McDonnell) pipe between Rigali Ave ending at Ingledale Ter/Glenfeliz Blvd and 3,394 LF of 42-inch (Burns McDonnell) pipe between Ingledale Ter/Glenfeliz Blvd ending at Hollydale Dr/Petite Ct. Its a reinforced concrete pipe lined with clay tiles. Work includes the replacement or rehabilitation of pipe, construction of maintenance holes; cleaning the pipe by removing fallen tiles, debris and other obstructions; preparation of the NOS interior for the liner installation; sewer bypass; odor and traffic control; (and reinstatement of existing house connections).",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

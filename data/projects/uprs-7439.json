@@ -1,0 +1,37 @@
+{
+  "id": "uprs-7439",
+  "title": "SR 710 Huntington Drive Multi Modal Transportation Improvement Project",
+  "work_orders": [
+    "E700418A"
+  ],
+  "council_districts": [
+    14
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 7439,
+    "title": "SR 710 Huntington Drive Multi Modal Transportation Improvement Project",
+    "project_number": "XX12",
+    "program": "Bridges, Sidewalks and Streets",
+    "phase": "Design",
+    "cost": "$150,000,000.00",
+    "funding": "Regional Surface Transportation Project",
+    "council_districts": [
+      14
+    ],
+    "construction_start": "2029-07-24",
+    "construction_end": "2032-08-06",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=7439",
+    "listed": true,
+    "work_order": "E700418A",
+    "work_order_status": "Active",
+    "contractor": null,
+    "address": "Huntington Dr between Mission Rd and Kendall Ave",
+    "neighborhood_councils": [
+      "LA-32 NC"
+    ],
+    "scope": "The SR 710 Huntington Dr Multi-Modal Transportation Improvements (Project) lies along a 2.9-mile section of Huntington Drive between Mission Rd and Kendall Ave in the City of Los Angeles. The Project will provide corridor improvements such as mobility and access improvements, pedestrian access enhancements, transit infrastructure improvements, and potentially a dedicated Bus Rapid Transit (BRT) route to improve mobility in the corridor. This Project also aims to increase transit service, connectivity, transit ridership, and improve access to employment centers, educational facilities, healthcare facilities, parks and recreational centers",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

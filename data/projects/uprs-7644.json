@@ -1,0 +1,38 @@
+{
+  "id": "uprs-7644",
+  "title": "Barnsdall Park Residence A - Phase II",
+  "work_orders": [
+    "E1908971"
+  ],
+  "council_districts": [
+    13
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 7644,
+    "title": "Barnsdall Park Residence A - Phase II",
+    "project_number": "G1054",
+    "program": "Municipal and Recreational Facilities",
+    "phase": "Construction",
+    "cost": "$2,100,000.00",
+    "funding": "Municipal Improvement Corp of Los Angeles, Other, Engineering Special Services Fund Number 682",
+    "council_districts": [
+      13
+    ],
+    "construction_start": "2022-02-16",
+    "construction_end": "2027-06-30",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=7644",
+    "listed": true,
+    "work_order": "E1908971",
+    "work_order_status": "Active",
+    "contractor": "Department of General Services",
+    "address": "4800 Hollywood Blvd., Los Angeles, CA 90027",
+    "neighborhood_councils": [
+      "Hollywood Studio District NC",
+      "Hollywood United NC"
+    ],
+    "scope": "Phase II construction of Residence A includes the restoration of interior finishes (paint, flooring, and texture); the restoration and fabrication of interior millwork, cabinetry, trim, and decorative woodwork; the rehabilitation of doors, windows, and associated hardware; and the rehabilitation of the historic fireplace and surrounding millwork.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

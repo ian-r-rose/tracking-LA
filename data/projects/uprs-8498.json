@@ -1,0 +1,35 @@
+{
+  "id": "uprs-8498",
+  "title": "ESDR - 3444 W 1st Street-CB",
+  "work_orders": [
+    "SZS12087"
+  ],
+  "council_districts": [
+    13
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 8498,
+    "title": "ESDR - 3444 W 1st Street-CB",
+    "project_number": "j1119",
+    "program": "Water Quality and Storm Water",
+    "phase": "Construction",
+    "cost": "$5,000.00",
+    "funding": "Stormwater Pollution Abatement Fund",
+    "council_districts": [
+      13
+    ],
+    "construction_start": "2025-07-02",
+    "construction_end": "2026-06-11",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=8498",
+    "listed": true,
+    "work_order": "SZS12087",
+    "work_order_status": "Active",
+    "contractor": "Mike Prlich & Sons, Inc.",
+    "address": "3444 W 1st Street",
+    "neighborhood_councils": [],
+    "scope": "This Emergency Storm Drain Repair (ESDR) project will perform an initial investigation to assess the cover and opening of the catch basin and make repairs or replacement as necessary. This is needed to prevent any possible personal injury.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

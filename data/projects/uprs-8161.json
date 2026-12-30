@@ -1,0 +1,46 @@
+{
+  "id": "uprs-8161",
+  "title": "Bridge Preventative Maintenance Program (BPMPL-5006 (838))",
+  "work_orders": [
+    "E1909240"
+  ],
+  "council_districts": [
+    3,
+    4,
+    12
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 8161,
+    "title": "Bridge Preventative Maintenance Program (BPMPL-5006 (838))",
+    "project_number": "5006-838",
+    "program": "Bridges, Sidewalks and Streets",
+    "phase": "Bid & Award",
+    "cost": "$931,295.00",
+    "funding": "Other",
+    "council_districts": [
+      3,
+      4,
+      12
+    ],
+    "construction_start": "2027-03-02",
+    "construction_end": "2027-07-31",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=8161",
+    "listed": true,
+    "work_order": "E1909240",
+    "work_order_status": "Active",
+    "contractor": null,
+    "address": "Various Bridges",
+    "neighborhood_councils": [
+      "Granada Hills North NC",
+      "Granada Hills South NC",
+      "Reseda NC",
+      "Sherman Oaks NC",
+      "Winnetka NC",
+      "Woodland Hills-Warner Center NC"
+    ],
+    "scope": "The project is located in the City of Los Angeles across the San Fernando Valley, which consists of 10 bridges over various channels that requires bridge maintenance such as methacrylate coating application to bridge deck surfaces and deck joint seal replacements. All proposed work will take place within City Right of Way. No acquisition is required.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

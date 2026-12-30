@@ -1,0 +1,37 @@
+{
+  "id": "uprs-7031",
+  "title": "Alpine Recreation Center Extension Linkage",
+  "work_orders": [
+    "E1908556"
+  ],
+  "council_districts": [
+    1
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 7031,
+    "title": "Alpine Recreation Center Extension Linkage",
+    "project_number": "K368",
+    "program": "Municipal and Recreational Facilities",
+    "phase": "Construction",
+    "cost": "$338,029.00",
+    "funding": "Sites & Facilities",
+    "council_districts": [
+      1
+    ],
+    "construction_start": "2026-06-17",
+    "construction_end": "2027-10-20",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=7031",
+    "listed": true,
+    "work_order": "E1908556",
+    "work_order_status": "Active",
+    "contractor": "Department of General Services",
+    "address": "817 Yale St, Los Angeles, CA 90012",
+    "neighborhood_councils": [
+      "Downtown Los Angeles NC"
+    ],
+    "scope": "The project consists of creating a pedestrian linkage between the new Ord & Yale Park (formerly the Alpine Recreation Center Expansion Project) and the existing Alpine Recreation Center, located a few blocks away, in the Los Angeles Chinatown area. The scope of the LINKAGE project includes way-finding signage at each park that indicates the location of both parks and other community amenities. Two new wayfinding kiosks will be installed at Alpine Recreation Center. One new wayfinding sign will be installed at Ord & Yale Park.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

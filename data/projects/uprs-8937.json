@@ -1,0 +1,35 @@
+{
+  "id": "uprs-8937",
+  "title": "ESDR - Colorado Blvd (2600 Block)-SD",
+  "work_orders": [
+    "SZS12163"
+  ],
+  "council_districts": [
+    13
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 8937,
+    "title": "ESDR - Colorado Blvd (2600 Block)-SD",
+    "project_number": "J1195",
+    "program": "Water Quality and Storm Water",
+    "phase": "Construction",
+    "cost": "$25,000.00",
+    "funding": "Stormwater Pollution Abatement Fund",
+    "council_districts": [
+      13
+    ],
+    "construction_start": "2026-10-22",
+    "construction_end": "2027-10-20",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=8937",
+    "listed": true,
+    "work_order": "SZS12163",
+    "work_order_status": "Active",
+    "contractor": "Ramona, Inc.",
+    "address": "4675 Colorado Blvd 90039",
+    "neighborhood_councils": [],
+    "scope": "The contractor is directed to mobilize the necessary equipment, including a vac truck and storm drain cleaning equipment, to remove the ponding water and clear any obstructions within the affected storm drains. Additionally, the contractor shall bring CCTV inspection equipment to the site to assess the interior condition of the storm drain system, if necessary, and identify the cause of the backups.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

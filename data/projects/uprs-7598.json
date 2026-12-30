@@ -1,0 +1,37 @@
+{
+  "id": "uprs-7598",
+  "title": "E. 6th Street Green Infrastructure Corridor",
+  "work_orders": [
+    "S33WE6GC"
+  ],
+  "council_districts": [
+    14
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 7598,
+    "title": "E. 6th Street Green Infrastructure Corridor",
+    "project_number": "WPD000023",
+    "program": "Water Quality and Storm Water",
+    "phase": "Construction",
+    "cost": "$2,783,000.00",
+    "funding": "Sewer Construction and Maintenance Fund, Measure W",
+    "council_districts": [
+      14
+    ],
+    "construction_start": "2025-03-07",
+    "construction_end": "2026-12-30",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=7598",
+    "listed": true,
+    "work_order": "S33WE6GC",
+    "work_order_status": "Active",
+    "contractor": "Access Pacific, Inc.",
+    "address": "E. 6th St from Saint Louis St to Mathews St.",
+    "neighborhood_councils": [
+      "Boyle Heights NC"
+    ],
+    "scope": "The E 6th St Green Streets Project is a Project in the Boyle Heights Neighborhood of the City of Los Angeles within Council District 14 and the Upper Los Angeles River Watershed. The scope of work includes installing street trees, biofiltration planters, pilot curb extensions, and educational signage. The proposed biofiltration planters will include installing sub-drain connections from the biofiltration planters to connect to the existing storm drain system. The BMPs will improve water quality, reduce heat island effect, and incorporate new trees. The project's pilot curb extensions at the intersection of 6th and Soto consist of striping and bollards to increase pedestrian safety.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

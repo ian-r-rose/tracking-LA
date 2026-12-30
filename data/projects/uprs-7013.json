@@ -1,0 +1,37 @@
+{
+  "id": "uprs-7013",
+  "title": "North Atwater East Bank Riverway",
+  "work_orders": [
+    "E1908651"
+  ],
+  "council_districts": [
+    13
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 7013,
+    "title": "North Atwater East Bank Riverway",
+    "project_number": "LAR05",
+    "program": "Water Quality and Storm Water",
+    "phase": "Design",
+    "cost": "$6,065,265.00",
+    "funding": "Other",
+    "council_districts": [
+      13
+    ],
+    "construction_start": "2027-07-03",
+    "construction_end": "2028-12-29",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=7013",
+    "listed": true,
+    "work_order": "E1908651",
+    "work_order_status": "Active",
+    "contractor": null,
+    "address": "Los Feliz Boulevard to Doran Street",
+    "neighborhood_councils": [
+      "Atwater Village NC"
+    ],
+    "scope": "The North Atwater East Bank Riverway transforms a 2.2-mile asphalt maintenance road into a marked, multi-use, accessible riverway and trail. This independent initiative aims to connect disadvantaged communities to open space while improving stormwater management through bioswales and pervious surfaces. Ultimately, the project reduces greenhouse gas emissions and enhances the local riparian habitat along the east bank of the Los Angeles River.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

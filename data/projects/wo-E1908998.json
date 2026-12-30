@@ -1,0 +1,21 @@
+{
+  "id": "wo-E1908998",
+  "title": "DIXIE CANYON AVENUE (3601-3600) BULKHEAD AND SLOPE STABILIZATION PROJECT",
+  "work_orders": [
+    "E1908998"
+  ],
+  "council_districts": [
+    4
+  ],
+  "first_seen": "2026-12-30",
+  "events": [
+    {
+      "id": "bpw-2026-08-12-2806-15",
+      "date": "2026-08-12",
+      "stage": "completed",
+      "text": "CONTRACT ACCEPTANCE – DIXIE CANYON AVENUE (3601-3600) BULKHEAD AND SLOPE STABILIZATION PROJECT: ACCEPT this contract.",
+      "source": "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=24618",
+      "seen": "2026-12-30"
+    }
+  ]
+}

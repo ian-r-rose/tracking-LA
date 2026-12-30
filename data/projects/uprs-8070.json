@@ -1,0 +1,40 @@
+{
+  "id": "uprs-8070",
+  "title": "L.A. River Fish Habitat Pilot Project",
+  "work_orders": [
+    "E1908721"
+  ],
+  "council_districts": [
+    1,
+    14
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 8070,
+    "title": "L.A. River Fish Habitat Pilot Project",
+    "project_number": "LAR09",
+    "program": "Water Quality and Storm Water",
+    "phase": "Design",
+    "cost": "$6,140,800.00",
+    "funding": "Private or other agency, State Fund, Capital and Technology Improvement Expenditure Pro",
+    "council_districts": [
+      1,
+      14
+    ],
+    "construction_start": "2027-12-02",
+    "construction_end": "2028-12-23",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=8070",
+    "listed": true,
+    "work_order": "E1908721",
+    "work_order_status": "Active",
+    "contractor": null,
+    "address": "LA River downstream of Main Street Bridge",
+    "neighborhood_councils": [
+      "Historic Cultural North NC",
+      "Lincoln Heights NC"
+    ],
+    "scope": "The City of Los Angeles Bureau of Engineering proposes to develop habitat and a migratory corridor that will assist in the recovery of California native fish and wildlife, and the habitat upon which they depend by developing a pilot project specifically for the listed Southern California steelhead (Oncorhynchus mykiss). This project will advance one of the project alternatives of the Los Angeles River Fish Passage and Habitat Structures Design (LAR FPHS) that was supported by the WCB. The LAR FPHS project examined modifications to the Los Angeles River (LA River) flood control channel bed and banks to provide migration passage and habitat features for the Southern California steelhead (Oncorhynchus mykiss) (steelhead) within the urban downtown reach of the LA River. This project will focus specifically on the Los Angeles River Ecosystem Restoration and Recreation (LARERR) Reach 8A portion and lead to the final design, permitting, and construction phases for a 1/4 mile section to provide a replicable pilot of a successful riverine passage and migration corridor in the LA River.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

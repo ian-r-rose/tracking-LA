@@ -1,0 +1,37 @@
+{
+  "id": "uprs-4746",
+  "title": "Hollywood Recreation Center - Modern Gym.",
+  "work_orders": [
+    "E1908203"
+  ],
+  "council_districts": [
+    13
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 4746,
+    "title": "Hollywood Recreation Center - Modern Gym.",
+    "project_number": "K265",
+    "program": "Municipal and Recreational Facilities",
+    "phase": "Construction",
+    "cost": "$18,000,000.00",
+    "funding": "Proposition K",
+    "council_districts": [
+      13
+    ],
+    "construction_start": "2025-07-09",
+    "construction_end": "2027-05-09",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=4746",
+    "listed": true,
+    "work_order": "E1908203",
+    "work_order_status": "Active",
+    "contractor": "Royal Construction Corp.",
+    "address": "1122 Cole Avenue, Hollywood",
+    "neighborhood_councils": [
+      "Central Hollywood NC"
+    ],
+    "scope": "This is a partially future Proposition K funded project, with Quimby and CTIEP funds also allocated. The scope of work, as described in the Proposition K Bond measure is \"construct modern gym and pool building.\" This project will address \"construction of the modern gym.\" as the pool building and new pool were completed a number of years ago. The project is fully funded. currently short funded. We are finishing up the construction documents. BOE anticipates construction will start early summer 2024, assuming we receive good bids",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

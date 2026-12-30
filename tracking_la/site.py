@@ -1,5 +1,5 @@
-"""Build the static site: every digest, newest first, the guide to sources (docs/commissions.md), and the
-table of pending report backs.
+"""Build the static site: every digest, newest first, the guide to sources (docs/commissions.md), the
+table of pending report backs, and capital projects' timelines.
 
 Plain HTML with relative links, so it works on GitHub Pages under /<repo>/ and
 when opened from disk.
@@ -13,7 +13,7 @@ from pathlib import Path
 
 import markdown
 
-from tracking_la import reportbacks
+from tracking_la import projects, reportbacks
 from tracking_la.store import DATA
 
 ROOT = DATA.parent
@@ -41,6 +41,10 @@ th, td { text-align: left; vertical-align: top; padding: .35rem .5rem; border-bo
 .status { font-variant-numeric: tabular-nums; }
 .archive { list-style: none; padding: 0; }
 .archive li { display: flex; gap: 1rem; }
+details.project { border-bottom: 1px solid var(--line); padding: .4rem 0; }
+details.project summary { cursor: pointer; }
+.meta { color: var(--muted); font-size: .9rem; }
+.timeline { font-size: .9rem; margin: .25rem 0 .5rem; }
 .archive .date { color: var(--muted); font-variant-numeric: tabular-nums; min-width: 6.5rem; }
 footer { color: var(--muted); font-size: .85rem; padding-top: 2rem; padding-bottom: 2rem; }
 """
@@ -61,6 +65,7 @@ def page(title: str, body: str, prefix: str = "") -> str:
 <a href="{prefix}archive.html">Archive</a>
 <a href="{prefix}commissions.html">Sources</a>
 <a href="{prefix}report-backs.html">Report backs</a>
+<a href="{prefix}projects.html">Projects</a>
 </header>
 <main>
 {body}
@@ -108,6 +113,8 @@ def build(out: Path) -> int:
 
     (out / "report-backs.html").write_text(page(f"Report backs · {TITLE}", report_backs_page()))
 
+    (out / "projects.html").write_text(page(f"Projects · {TITLE}", projects_page()))
+
     guide = (ROOT / "docs" / "commissions.md").read_text()
     (out / "commissions.html").write_text(page(f"Sources · {TITLE}", render(guide)))
     return len(digests)
@@ -153,3 +160,45 @@ def report_backs_page(today: date | None = None) -> str:
         "<th>Status</th><th>Latest</th></tr>"
     )
     return intro + f"\n<table>\n{head}\n" + "\n".join(rows) + "\n</table>"
+
+
+def projects_page(root: Path = DATA) -> str:
+    """Capital projects in the watched districts, the most recent event first; projects
+    with no event yet (only listed in UPRS) after, by phase."""
+    esc = html.escape
+    records = list(projects.load_all(root).values())
+    latest = lambda r: max((e["date"] for e in r.get("events", [])), default="")
+    phase = lambda r: projects.PHASES.index(p) if (p := (r.get("uprs") or {}).get("phase")) in projects.PHASES else -1
+    records.sort(key=lambda r: (latest(r), phase(r), r["title"]), reverse=True)
+    blocks = []
+    for r in records:
+        u = r.get("uprs") or {}
+        link = u.get("url") or (r["events"][-1]["source"] if r.get("events") else None)
+        title = f'<a href="{esc(link)}">{esc(r["title"])}</a>' if link else esc(r["title"])
+        meta = [f"CD {', '.join(map(str, r['council_districts']))}", esc(projects.status(r))]
+        if u.get("cost"):
+            meta.append(f"est. {esc(u['cost'])}")
+        if u.get("construction_start"):
+            meta.append(f"construction {u['construction_start']} to {u.get('construction_end') or '?'}")
+        if u.get("contractor"):
+            meta.append(esc(u["contractor"]))
+        if r.get("work_orders"):
+            meta.append("W.O. " + esc(", ".join(r["work_orders"])))
+        events = "".join(
+            f'<li>{e["date"]} · {esc(e["stage"])}: {esc(e["text"])} · <a href="{esc(e["source"])}">source</a></li>'
+            for e in reversed(r.get("events", []))
+        )
+        where = u.get("address") or ", ".join(n for n in u.get("neighborhood_councils", []) if n != "Varies")
+        body = (f'<p class="meta">{esc(u["scope"])}' + (f" ({esc(where)})" if where else "") + "</p>") if u.get("scope") else ""
+        body += f'<ul class="timeline">{events}</ul>' if events else '<p class="meta">No events recorded yet.</p>'
+        blocks.append(
+            f'<details class="project"><summary>{title}<br><span class="meta">{" · ".join(meta)}</span></summary>{body}</details>'
+        )
+    intro = (
+        "<h1>Capital projects</h1>\n<p>Projects in the council districts around the watched neighborhoods, from the "
+        "Bureau of Engineering's <a href=\"https://apps.engineering.lacity.gov/iuprs/\">project reports</a> (phase, "
+        "estimated cost, construction dates, contractor) and the Board of Public Works items that name their Work Orders "
+        "(bids, awards, change orders, acceptance). Projects with the most recent events come first. Open one for its "
+        "timeline.</p>"
+    )
+    return intro + "\n" + ("\n".join(blocks) if blocks else "<p>None yet.</p>")

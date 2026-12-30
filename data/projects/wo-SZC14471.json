@@ -1,0 +1,22 @@
+{
+  "id": "wo-SZC14471",
+  "title": "CONSTRUCTION BUDGET AND AWARD – EMERGENCY SEWER REPAIR (ESR) ON-CALL CONTRACT FLETCHER DRIVE (2600 BLOCK) PROJECT",
+  "work_orders": [
+    "SZC14471"
+  ],
+  "council_districts": [
+    13
+  ],
+  "first_seen": "2026-12-30",
+  "events": [
+    {
+      "id": "bpw-2026-09-23-2832-10",
+      "date": "2026-09-23",
+      "stage": "awarded",
+      "text": "CONSTRUCTION BUDGET AND AWARD – EMERGENCY SEWER REPAIR (ESR) ON-CALL CONTRACT FLETCHER DRIVE (2600 BLOCK) PROJECT: AUTHORIZE a construction budget of $1,759,998.90, including contingency, for the ESR Fletcher Drive Project;",
+      "source": "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=24906",
+      "amount": "$1,759,998.90",
+      "seen": "2026-12-30"
+    }
+  ]
+}

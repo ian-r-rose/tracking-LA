@@ -1,0 +1,57 @@
+{
+  "id": "uprs-6719",
+  "title": "CBD Sewer Rehab Unit 15 - James M. Wood Blvd to 11th St",
+  "work_orders": [
+    "SZC13938"
+  ],
+  "council_districts": [
+    1
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 6719,
+    "title": "CBD Sewer Rehab Unit 15 - James M. Wood Blvd to 11th St",
+    "project_number": "C1016",
+    "program": "Sewers",
+    "phase": "Bid & Award",
+    "cost": "$6,686,040.00",
+    "funding": "Sewer Construction and Maintenance Fund",
+    "council_districts": [
+      1
+    ],
+    "construction_start": "2027-01-05",
+    "construction_end": "2028-12-29",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=6719",
+    "listed": true,
+    "work_order": "SZC13938",
+    "work_order_status": "Active",
+    "contractor": null,
+    "address": null,
+    "neighborhood_councils": [
+      "MacArthur Park NC",
+      "Pico-Union NC"
+    ],
+    "scope": "This project will rehabilitate approximately 2,698 linear reach feet of existing 24\" circular sewers in the Central Business District (CBD). The sewer alignment begins east of Hoover St along James M. Wood Blvd; south along Park View St; then east along 11th St ending at Lake St.",
+    "page_read": "2026-12-30"
+  },
+  "events": [
+    {
+      "id": "bpw-2026-08-07-2804-1",
+      "date": "2026-08-07",
+      "stage": "advertised",
+      "text": "Specifications adopted; bids invited for Central Business District (CBD) Sewer Rehabilitation Unit 15 - James M. Wood Boulevard to 11th Street, estimate $4,928,840; bids due Wednesday, September 23, 2026",
+      "source": "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=24584",
+      "amount": "$4,928,840",
+      "seen": "2026-12-30"
+    },
+    {
+      "id": "bpw-2026-09-23-2832-6",
+      "date": "2026-09-23",
+      "stage": "bids received",
+      "text": "Bids received for Central Business District Sewer Rehabilitation Unit 15 - James M. Wood Boulevard to 11th Street, estimate $4,928,840",
+      "source": "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=24906",
+      "amount": "$4,928,840",
+      "seen": "2026-12-30"
+    }
+  ]
+}

@@ -11,6 +11,7 @@ Tracking LA follows the City bodies that decide what gets built, paved, planted 
 - **Metro**'s Board ([below](#not-city-commissions-but-the-city-appoints-members)).
 - New City Planning [case filings](https://planning.lacity.gov/resources/case-reports/recent-case-filings): applications as they're filed, including those a Zoning Administrator or the Planning Director decides without a commission.
 - StreetsLA [tree removal postings](https://permits.streets.lacity.gov/treepostings/public/pending_postings.cfm), which lead to Public Works tree hearings.
+- **Capital projects** in the council districts covering the watched neighborhoods (see the [projects page](projects.html)). Each project is followed from design through bids, award and completion. The data comes from the Bureau of Engineering's [project reports](https://apps.engineering.lacity.gov/iuprs/) and from the Board of Public Works items that name the project's Work Order.
 
 The **Watched** columns say which bodies are followed, and whether for agendas only or for decisions too.
 
@@ -54,6 +55,7 @@ The Board is also unusual: its five commissioners are full-time and paid. The bu
 
 - **Public shade tree hearings:** special Board hearings on street-tree removals. StreetsLA publishes [tree removal postings](https://permits.streets.lacity.gov/treepostings/) with hearing dates.
 - **Community Forest Advisory Committee:** advisory; listed in Tier 3.
+- **Contracts:** a construction contract comes to the Board several times. The Board adopts the specifications and authorizes advertising for bids, opens the bids in public, then awards the contract. Later it approves change orders, revised budgets and, at the end, acceptance of the finished work. Each of these items names the project's Work Order (W.O.), so Tracking LA links them into one [project timeline](projects.html), alongside the Bureau of Engineering's own reports on the project's phase, estimated cost, construction dates and contractor. Bid documents themselves are on [RAMPLA](https://www.rampla.org), which isn't read: its pages need a browser.
 - **Board offices:** Petroleum & Natural Gas Administration, Community Beautification, Citywide Filming and the Capital Infrastructure Program. These are staff offices, not decision bodies ([list](https://dpw.lacity.gov/board-offices-and-programs)).
 
 ### Tier 2 — Decides cases or sets binding rules in a specific area
@@ -133,5 +135,6 @@ These are regional or joint agencies with their own governing boards. Metro is w
 - Roster from [lacity.gov/government/boards-commissions](https://lacity.gov/government/boards-commissions).
 - Council veto: [Charter §245](https://codelibrary.amlegal.com/codes/los_angeles/latest/laac/0-0-0-663). Department-controlling boards: [Charter §500](https://codelibrary.amlegal.com/codes/los_angeles/latest/laac/0-0-0-2130).
 - The 2016 guide lists the Commission on the Status of Women as "Head of Department." It has since been folded into the Civil + Human Rights and Equity Department, so it's listed as advisory here.
+- The Bureau of Engineering's project reports list only active projects, and only those it manages. Many Sidewalk Repair Program packages, and projects run by other bureaus, appear only through their Board items. A project that drops off the reports is marked "no longer listed": it was finished or dropped, and its Board items usually say which.
 - Tiers are a judgment call. A Tier 3 body that sets an agenda early can matter more than a Tier 1 board that rubber-stamps.
 - "Agendas posted at" links for watched bodies are the sources the scrapers read. Links for the others come from the original survey and haven't been checked closely.

@@ -1,0 +1,35 @@
+{
+  "id": "uprs-8884",
+  "title": "ESDR - 3800 N Royal Woods",
+  "work_orders": [
+    "SZS12152"
+  ],
+  "council_districts": [
+    4
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 8884,
+    "title": "ESDR - 3800 N Royal Woods",
+    "project_number": "J1184",
+    "program": "Water Quality and Storm Water",
+    "phase": "Pre-Design",
+    "cost": "$500,000.00",
+    "funding": "Stormwater Pollution Abatement Fund",
+    "council_districts": [
+      4
+    ],
+    "construction_start": "2027-02-11",
+    "construction_end": "2028-02-11",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=8884",
+    "listed": true,
+    "work_order": "SZS12152",
+    "work_order_status": "Active",
+    "contractor": null,
+    "address": "3800 N Royal Woods 91403",
+    "neighborhood_councils": [],
+    "scope": "Remove existing 10-inch-diameter asbestos cement pipe and replace with 30-inch diameter SDR-35 PVC pipe; including excavation and hual-away, shoring, pipe fittings, case 1 bedding, backfill with 1-slack slurry, temporary resurfacing",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

@@ -1,0 +1,39 @@
+{
+  "id": "uprs-8242",
+  "title": "ATP 6: SRTS Center City Schools Neighborhood Safety and Climate Resilience Project",
+  "work_orders": [
+    "E1909293"
+  ],
+  "council_districts": [
+    1,
+    10,
+    13
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 8242,
+    "title": "ATP 6: SRTS Center City Schools Neighborhood Safety and Climate Resilience Project",
+    "project_number": "M1230",
+    "program": "Bridges, Sidewalks and Streets",
+    "phase": "Pre-Design",
+    "cost": "$29,767,000.00",
+    "funding": "Proposition C, Active Transportation Program",
+    "council_districts": [
+      1,
+      10,
+      13
+    ],
+    "construction_start": "2029-04-02",
+    "construction_end": "2031-03-31",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=8242",
+    "listed": true,
+    "work_order": "E1909293",
+    "work_order_status": "Active",
+    "contractor": null,
+    "address": "Oxford Av, Beverly Blvd, Lafayette Park Pl, 7t St",
+    "neighborhood_councils": [],
+    "scope": "This project will create 5.9 miles of low-stress streets with pedestrian/bicycle improvements in the City's dense residential and commercial core, connecting DAC students/residents with schools, transit and local destinations through the implementation of safety improvements, bicycle infrastructure, and speed reduction measures.The project improvements include over 30,000 linear feet of new and upgraded bike facilities (Class II, III and IV), 5 roundabouts, 3 center medians, 4 traffic circles, 40 curb extensions, 20 speed tables or humps, 3 HAWK signals, 1 RRFB signal, 30 curb ramps, new sidewalks, and 164 shade trees.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

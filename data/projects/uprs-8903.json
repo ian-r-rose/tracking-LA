@@ -1,0 +1,35 @@
+{
+  "id": "uprs-8903",
+  "title": "ESDR - 308 North Avenue 21-CB",
+  "work_orders": [
+    "SZS12111"
+  ],
+  "council_districts": [
+    1
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 8903,
+    "title": "ESDR - 308 North Avenue 21-CB",
+    "project_number": "J1143",
+    "program": "Water Quality and Storm Water",
+    "phase": "Bid & Award",
+    "cost": "$25,000.00",
+    "funding": "Stormwater Pollution Abatement Fund",
+    "council_districts": [
+      1
+    ],
+    "construction_start": "2027-02-03",
+    "construction_end": "2028-02-01",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=8903",
+    "listed": true,
+    "work_order": "SZS12111",
+    "work_order_status": "Active",
+    "contractor": null,
+    "address": "308 North Avenue 21 90031",
+    "neighborhood_councils": [],
+    "scope": "This Emergency Storm Drain Repair (ESDR) project will perform an initial investigation to assess the existing catch basin and make repairs or replacement as necessary.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

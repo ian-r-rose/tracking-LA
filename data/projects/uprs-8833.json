@@ -1,0 +1,35 @@
+{
+  "id": "uprs-8833",
+  "title": "Los Feliz Boulevard Parkway Improvements Project",
+  "work_orders": [
+    "E1909481"
+  ],
+  "council_districts": [
+    4
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 8833,
+    "title": "Los Feliz Boulevard Parkway Improvements Project",
+    "project_number": "M1267",
+    "program": "Bridges, Sidewalks and Streets",
+    "phase": "Pre-Design",
+    "cost": "$4,800,000.00",
+    "funding": "Capital and Technology Improvement Expenditure Pro",
+    "council_districts": [
+      4
+    ],
+    "construction_start": "2029-08-02",
+    "construction_end": "2031-07-31",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=8833",
+    "listed": true,
+    "work_order": "E1909481",
+    "work_order_status": "Active",
+    "contractor": null,
+    "address": "Loss Feliz Blvd at Fern Dell Dr, 90027",
+    "neighborhood_councils": [],
+    "scope": "Pre-Design Services (Feasibility/Conceptual Study), including preparation of a Pre-Design Report (PDR) and cost estimate for the proposed improvements along Los Feliz Boulevard from Fern Dell Avenue to Vermont Avenue, including the connecting segments of Western Avenue, Oxford Avenue, Serrano Avenue, Hobart Avenue, Edgemont Street, and Berendo Street. The proposed improvements may include one-way, separated Class IV bikeways on the north and south sides of Los Feliz Boulevard, as well as drainage analysis, lighting analysis, utility investigation, an arborist study, and environmental review.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

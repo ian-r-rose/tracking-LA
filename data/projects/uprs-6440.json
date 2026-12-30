@@ -1,0 +1,37 @@
+{
+  "id": "uprs-6440",
+  "title": "ATP Cycle 3- Downtown Los Angeles Arts District Pedestrian and Cyclist Safety Project",
+  "work_orders": [
+    "E700239F"
+  ],
+  "council_districts": [
+    14
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 6440,
+    "title": "ATP Cycle 3- Downtown Los Angeles Arts District Pedestrian and Cyclist Safety Project",
+    "project_number": "X202B",
+    "program": "Bridges, Sidewalks and Streets",
+    "phase": "Construction",
+    "cost": "$12,972,544.00",
+    "funding": "Other, Active Transportation Program",
+    "council_districts": [
+      14
+    ],
+    "construction_start": "2022-09-16",
+    "construction_end": "2027-03-31",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=6440",
+    "listed": true,
+    "work_order": "E700239F",
+    "work_order_status": "Active",
+    "contractor": "Access Pacific, Inc.",
+    "address": "LA Arts District",
+    "neighborhood_councils": [
+      "Arts District Little Tokyo"
+    ],
+    "scope": "The project will provide pedestrian/cyclist improvements including new bike lanes/bike routes, new and widened sidewalks with curb extensions, pedestrian lights, trees, new traffic controlled intersections, and a slow street design for the popular Molino Street.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

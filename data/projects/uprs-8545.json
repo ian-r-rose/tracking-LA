@@ -1,0 +1,35 @@
+{
+  "id": "uprs-8545",
+  "title": "ESDR - 4001 Marchena Drive-DB",
+  "work_orders": [
+    "SZS12009"
+  ],
+  "council_districts": [
+    1
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 8545,
+    "title": "ESDR - 4001 Marchena Drive-DB",
+    "project_number": "J1039",
+    "program": "Water Quality and Storm Water",
+    "phase": "Construction",
+    "cost": "$90,000.00",
+    "funding": "Stormwater Pollution Abatement Fund",
+    "council_districts": [
+      1
+    ],
+    "construction_start": "2025-08-07",
+    "construction_end": "2026-12-31",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=8545",
+    "listed": true,
+    "work_order": "SZS12009",
+    "work_order_status": "Active",
+    "contractor": "Clarke Contracting Corp.",
+    "address": "4001 W. Marchena Drive",
+    "neighborhood_councils": [],
+    "scope": "This Emergency Storm Drain Repair (ESDR) project will perform an initial investigation to assess the existing storm drain inlet and make repairs or replacement as necessary. This is needed to prevent any possible personal injury.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

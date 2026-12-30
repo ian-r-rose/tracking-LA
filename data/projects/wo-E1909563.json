@@ -1,0 +1,57 @@
+{
+  "id": "wo-E1909563",
+  "title": "LA 28 - Advanced Transportation System and Coordination Fiber Upgrade Installation Project",
+  "work_orders": [
+    "E1909563"
+  ],
+  "council_districts": [
+    1,
+    3,
+    4,
+    5,
+    8,
+    9,
+    10,
+    11,
+    13,
+    14
+  ],
+  "first_seen": "2026-12-30",
+  "events": [
+    {
+      "id": "bpw-2026-06-10-2750-2",
+      "date": "2026-06-10",
+      "stage": "advertised",
+      "text": "Specifications adopted; bids invited for LA 28 - Advanced Transportation System and Coordination Fiber Upgrade Installation Project, estimate $5,937,552; bids due Wednesday, July 15, 2026",
+      "source": "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=24195",
+      "amount": "$5,937,552",
+      "seen": "2026-12-30"
+    },
+    {
+      "id": "bpw-2026-06-24-2758-10",
+      "date": "2026-06-24",
+      "stage": "other",
+      "text": "PROJECT LABOR AGREEMENT – ADVANCED TRANSPORTATION SYSTEM AND COORDINATION FIBER UPGRADE INSTALLATION PROJECT",
+      "source": "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=24292",
+      "seen": "2026-12-30"
+    },
+    {
+      "id": "bpw-2026-07-15-2781-1",
+      "date": "2026-07-15",
+      "stage": "bids received",
+      "text": "Bids received for LA 28 - Advanced Transportation System and Coordination Fiber Upgrade Installation Project, estimate $5,937,552",
+      "source": "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=24403",
+      "amount": "$5,937,552",
+      "seen": "2026-12-30"
+    },
+    {
+      "id": "bpw-2026-11-20-2883-4",
+      "date": "2026-11-20",
+      "stage": "awarded",
+      "text": "CONTRACT AWARD – LEGION CONTRACTORS, INC. DBA LEGION BUILDERS GROUP (LEGION): DECLARE Legion, first low bidder, to be the lowest responsive, responsible bidder, and AWARD Legion a contract for the LA 28 - Advanced Transportation System and Coordination Fiber Upgrade Installation Project for $8,932,517.50",
+      "source": "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=25410",
+      "amount": "$8,932,517.50",
+      "seen": "2026-12-30"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "uprs-8588",
+  "title": "LA River & Arroyo Seco Low Flow Diversion Optimization",
+  "work_orders": [
+    "S333LFDO"
+  ],
+  "council_districts": [
+    1,
+    14
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 8588,
+    "title": "LA River & Arroyo Seco Low Flow Diversion Optimization",
+    "project_number": "E0007",
+    "program": "Water Quality and Storm Water",
+    "phase": "Design",
+    "cost": "$1,000,000.00",
+    "funding": "",
+    "council_districts": [
+      1,
+      14
+    ],
+    "construction_start": "2027-12-02",
+    "construction_end": "2028-11-30",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=8588",
+    "listed": true,
+    "work_order": "S333LFDO",
+    "work_order_status": "Active",
+    "contractor": null,
+    "address": "Various locations",
+    "neighborhood_councils": [
+      "Arroyo Seco NC",
+      "Arts District Little Tokyo",
+      "Boyle Heights NC"
+    ],
+    "scope": "This project will be to conduct optimizations to the Arroyo Seco & LA River Low Flow Diversion pump stations. Optimizations include improvements to programming logic, alarm set points, and security measures.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

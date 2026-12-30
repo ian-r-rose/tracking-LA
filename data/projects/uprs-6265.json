@@ -1,0 +1,38 @@
+{
+  "id": "uprs-6265",
+  "title": "NOS Rehab Unit 31 - Whitsett Ave to Fulton Ave",
+  "work_orders": [
+    "SZC14441"
+  ],
+  "council_districts": [
+    4
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 6265,
+    "title": "NOS Rehab Unit 31 - Whitsett Ave to Fulton Ave",
+    "project_number": "C966",
+    "program": "Sewers",
+    "phase": "Design",
+    "cost": "$48,205,000.00",
+    "funding": "Sewer Construction and Maintenance Fund",
+    "council_districts": [
+      4
+    ],
+    "construction_start": "2028-11-02",
+    "construction_end": "2030-10-31",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=6265",
+    "listed": true,
+    "work_order": "SZC14441",
+    "work_order_status": "Active",
+    "contractor": null,
+    "address": null,
+    "neighborhood_councils": [
+      "Sherman Oaks NC",
+      "Studio City NC"
+    ],
+    "scope": "This project will rehabilitate portions of the existing North Outfall Sewer (NOS) between Fulton Avenue/Moorpark Street and Woodbridge Street/Whitsett Avenue. These portions of the existing NOS are approximately 5,620 LF comprising: 1,197 feet of 51-inch (Semi-Elliptical), and 4,423 feet of 57-inch (Semi- Elliptical) concrete tiled-lined sewer. Work includes the replacement or rehabilitation construction of maintenance holes; cleaning the pipes by removing fallen tiles, debris and other obstructions; preparation of the NOS interior for the liner installation; sewer bypasses; odor and traffic control; (and reinstatement of existing house connections).",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

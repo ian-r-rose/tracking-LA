@@ -1,0 +1,21 @@
+{
+  "id": "wo-E1909043",
+  "title": "CRESCENT DRIVE (8744) EMERGENCY BULKHEAD PROJECT",
+  "work_orders": [
+    "E1909043"
+  ],
+  "council_districts": [
+    4
+  ],
+  "first_seen": "2026-12-30",
+  "events": [
+    {
+      "id": "bpw-2026-01-21-2623-13",
+      "date": "2026-01-21",
+      "stage": "completed",
+      "text": "CONTRACT ACCEPTANCE – CRESCENT DRIVE (8744) EMERGENCY BULKHEAD PROJECT: ACCEPT this contract.",
+      "source": "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=22826",
+      "seen": "2026-12-30"
+    }
+  ]
+}

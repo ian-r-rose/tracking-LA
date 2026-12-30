@@ -1,0 +1,46 @@
+{
+  "id": "uprs-6605",
+  "title": "AHSC Round 3 - Elden Elms STI & TRA Improvements",
+  "work_orders": [
+    "E1908671"
+  ],
+  "council_districts": [
+    1
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 6605,
+    "title": "AHSC Round 3 - Elden Elms STI & TRA Improvements",
+    "project_number": "M1024",
+    "program": "Bridges, Sidewalks and Streets",
+    "phase": "Construction",
+    "cost": "$5,748,703.00",
+    "funding": "Road Rehabilitation and Maintenance Fund, Affordable Housing and Sustainable Communities",
+    "council_districts": [
+      1
+    ],
+    "construction_start": "2025-06-15",
+    "construction_end": "2027-02-28",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=6605",
+    "listed": true,
+    "work_order": "E1908671",
+    "work_order_status": "Active",
+    "contractor": "Excel Paving",
+    "address": "Half a mile radius of 1255 S. Elden Avenue, LA",
+    "neighborhood_councils": [
+      "Pico-Union NC"
+    ],
+    "scope": "This project is part of the Affordable Housing and Sustainable Communities (AHSC) state grant, Round 3. The project will reduce greenhouse gas emissions and improve mobility by providing Sustainable Transportation Infrastructure (STI) and Transit Related Amenities (TRA) within a half mile radius of the affordable housing development located at 1255 S Elden Ave, Los Angeles, 90006. Improvements will include sidewalk and curb ramp reconstruction, curb extensions, high visibility crosswalks, street tree planting, and lighting upgrades.",
+    "page_read": "2026-12-30"
+  },
+  "events": [
+    {
+      "id": "bpw-2026-04-22-2697-2",
+      "date": "2026-04-22",
+      "stage": "other",
+      "text": "UPDATED FUNDING SOURCE – AFFORDABLE HOUSING SUSTAINABLE COMMUNITY PROGRAM: APPROVE the use of the updated funding sources for the three projects as shown in the tables below.",
+      "source": "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=23699",
+      "seen": "2026-12-30"
+    }
+  ]
+}

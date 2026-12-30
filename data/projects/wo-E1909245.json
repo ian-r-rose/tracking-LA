@@ -1,0 +1,28 @@
+{
+  "id": "wo-E1909245",
+  "title": "EROSION CONTROL FOR HILLSIDE DAMAGE (FY 24/25)",
+  "work_orders": [
+    "E1909245"
+  ],
+  "council_districts": [
+    1,
+    3,
+    4,
+    5,
+    7,
+    11,
+    13,
+    14
+  ],
+  "first_seen": "2026-12-30",
+  "events": [
+    {
+      "id": "bpw-2026-09-30-2835-6",
+      "date": "2026-09-30",
+      "stage": "completed",
+      "text": "CONTRACT ACCEPTANCE – EROSION CONTROL FOR HILLSIDE DAMAGE (FY 24/25): ACCEPT this contract.",
+      "source": "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=24982",
+      "seen": "2026-12-30"
+    }
+  ]
+}

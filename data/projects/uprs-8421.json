@@ -1,0 +1,35 @@
+{
+  "id": "uprs-8421",
+  "title": "Crane Blvd (500 N Block) Hillside Realignment",
+  "work_orders": [
+    "SZC14601"
+  ],
+  "council_districts": [
+    1
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 8421,
+    "title": "Crane Blvd (500 N Block) Hillside Realignment",
+    "project_number": "C1083",
+    "program": "Sewers",
+    "phase": "Design",
+    "cost": "$3,695,000.00",
+    "funding": "Sewer Construction and Maintenance Fund",
+    "council_districts": [
+      1
+    ],
+    "construction_start": "2028-08-01",
+    "construction_end": "2030-02-01",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=8421",
+    "listed": true,
+    "work_order": "SZC14601",
+    "work_order_status": "Active",
+    "contractor": null,
+    "address": "Crane Blvd from 195 ft north of Dustin to Dimmick",
+    "neighborhood_councils": [],
+    "scope": "The Crane Blvd (N 500 Block) alignment consists of 924 feet of 8-inch vitrified clay pipe sewer. The alignment runs in the hillside within an 8-foot wide sanitary sewer easement located on private property. The sewer was built in 1934 and is close to exceeding its original design life. This project aims to realign the existing sewer alignment due to the failing hillside. The length of the proposed realignment to be placed along Crane Blvd is 748 linear feet (LF) from maintenance hole MH 467-11-152 to the intersection of Crane Blvd and Dimmick Dr. The project shall include, but not limited to installation of new 8-inch diameter vitrified clay pipe, construction of three (3) new maintenance holes, and installation of sixteen (11) 6-inch sewer laterals. Additionally, traffic control, and utility relocations will be implemented during construction.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

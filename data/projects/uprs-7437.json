@@ -1,0 +1,54 @@
+{
+  "id": "uprs-7437",
+  "title": "SR 710 Eastern Ave Multi Modal Transportation Improvements",
+  "work_orders": [
+    "E700416A"
+  ],
+  "council_districts": [
+    14
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 7437,
+    "title": "SR 710 Eastern Ave Multi Modal Transportation Improvements",
+    "project_number": "XX10",
+    "program": "Bridges, Sidewalks and Streets",
+    "phase": "Design",
+    "cost": "$21,331,200.00",
+    "funding": "Regional Surface Transportation Project",
+    "council_districts": [
+      14
+    ],
+    "construction_start": "2027-11-04",
+    "construction_end": "2030-11-02",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=7437",
+    "listed": true,
+    "work_order": "E700416A",
+    "work_order_status": "Active",
+    "contractor": null,
+    "address": "Eastern Ave between Huntington Dr and Valley Bl",
+    "neighborhood_councils": [
+      "LA-32 NC"
+    ],
+    "scope": "The SR 710 Eastern Ave Multi-Modal Transportation Improvement Project (Project) is approximately 1.5-mile in length and is located east of downtown Los Angeles on Eastern Ave between Huntington Dr and Valley Bl. The Project will provide infrastructure improvements to increase safety and mobility, pedestrian and bike facilities, transit accessibility improvements, and other traffic safety enhancements. The goals of the Project is to increase transit services, connectivity to significant destinations, transit ridership, and improve access to employment centers, educational facilities, healthcare facilities, parks and recreational centers.",
+    "page_read": "2026-12-30"
+  },
+  "events": [
+    {
+      "id": "bpw-2026-05-04-2717-1",
+      "date": "2026-05-04",
+      "stage": "consultant task order",
+      "text": "REVISED TASK ORDER SOLICITATION (TOS) NO. 100 – PSOMAS: AUTHORIZE the City Engineer to issue a revision of the task for TOS No. 100 to Psomas, increasing the total budget authority from $607,177.32 to $790,985.26, including contingency, to provide additional engineering support services for the Eastern Avenue Multi-Modal Transportation Improvement Project.",
+      "source": "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=23822",
+      "seen": "2026-12-30"
+    },
+    {
+      "id": "bpw-2026-06-17-2754-7",
+      "date": "2026-06-17",
+      "stage": "consultant task order",
+      "text": "CORRECTION TO STATUS OF FUNDING – REVISED TASK ORDER SOLICITATION (TOS) NO. 100 - PSOMAS: APPROVE the correction to the status of funding from $183,897.94 to $183,807.94 due to technical error.",
+      "source": "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=24239",
+      "seen": "2026-12-30"
+    }
+  ]
+}

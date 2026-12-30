@@ -1,0 +1,37 @@
+{
+  "id": "uprs-8060",
+  "title": "2707 Fairfax Ave-CB",
+  "work_orders": [
+    "SZS11936"
+  ],
+  "council_districts": [
+    10
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 8060,
+    "title": "2707 Fairfax Ave-CB",
+    "project_number": "J963",
+    "program": "Water Quality and Storm Water",
+    "phase": "Construction",
+    "cost": "$25,000.00",
+    "funding": "Stormwater Pollution Abatement Fund",
+    "council_districts": [
+      10
+    ],
+    "construction_start": "2023-09-15",
+    "construction_end": "2024-05-31",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=8060",
+    "listed": true,
+    "work_order": "SZS11936",
+    "work_order_status": "Active",
+    "contractor": "PPC Construction, Inc.",
+    "address": "2707 Fairfax Ave",
+    "neighborhood_councils": [
+      "West Adams NC"
+    ],
+    "scope": "this Emergency Storm Drain Repair (ESDR) project will perform an initial investigation to assess the cover and opening of the catch basin and make repairs or replacement as necessary. This is needed to prevent any possible personal injury.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

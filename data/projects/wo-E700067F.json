@@ -1,0 +1,30 @@
+{
+  "id": "wo-E700067F",
+  "title": "PSOMAS",
+  "work_orders": [
+    "E700067F"
+  ],
+  "council_districts": [
+    4,
+    13
+  ],
+  "first_seen": "2026-12-30",
+  "events": [
+    {
+      "id": "bpw-2026-02-25-2652-7",
+      "date": "2026-02-25",
+      "stage": "consultant task order",
+      "text": "TASK ORDER SOLICITATION (TOS) NO. 108 – PSOMAS: AUTHORIZE the City Engineer to issue the task to Psomas from the Pre-Qualified On-Call Bridge/Civil Engineering and Other Design and Support Services Consultants List to provide design support during construction for the Glendale-Hyperion Viaduct Complex Improvement Project Phase 2 Project, as stated in TOS No. 108, with a budget authority of $6,609,985, including contingency.",
+      "source": "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=23137",
+      "seen": "2026-12-30"
+    },
+    {
+      "id": "bpw-2026-05-18-2722-7",
+      "date": "2026-05-18",
+      "stage": "change order",
+      "text": "CHANGE ORDER NO. 1 – GLENDALE-HYPERION COMPLEX OF BRIDGES - PHASE 2 PROJECT: AUTHORIZE the City Engineer to issue Change Order No. 1 to Stacy and Witbeck, Inc. for the Glendale-Hyperion Complex of Bridges - Phase 2 Project, in the form of a net deduct Change Order in the amount of $990,000. This Change Order implements a Value Engineering Change Proposal that results in total Project savings of $1,980,000, to be shared equally between the City of Los Angeles and the contractor in accordance with",
+      "source": "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=23950",
+      "seen": "2026-12-30"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "uprs-6842",
+  "title": "Sunset Bl Phase 3 - Coronado Ter to Waterloo St, Class 3 Remdial Slope Mitigation",
+  "work_orders": [
+    "E1908838"
+  ],
+  "council_districts": [
+    13
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 6842,
+    "title": "Sunset Bl Phase 3 - Coronado Ter to Waterloo St, Class 3 Remdial Slope Mitigation",
+    "project_number": "M1057",
+    "program": "Bridges, Sidewalks and Streets",
+    "phase": "Design",
+    "cost": "$2,000,000.00",
+    "funding": "Road Rehabilitation and Maintenance Fund",
+    "council_districts": [
+      13
+    ],
+    "construction_start": "2028-02-26",
+    "construction_end": "2028-10-24",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=6842",
+    "listed": true,
+    "work_order": "E1908838",
+    "work_order_status": "Active",
+    "contractor": null,
+    "address": "Near Sunset and Waterloo St",
+    "neighborhood_councils": [
+      "Central Hollywood NC"
+    ],
+    "scope": "This project will construct slope mitigation measures to protect public right of way.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

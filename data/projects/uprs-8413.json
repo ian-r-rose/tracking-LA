@@ -1,0 +1,35 @@
+{
+  "id": "uprs-8413",
+  "title": "Ziegler Estate - Site Work & Landscaping (Phase III)",
+  "work_orders": [
+    "E1909462"
+  ],
+  "council_districts": [
+    1
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 8413,
+    "title": "Ziegler Estate - Site Work & Landscaping (Phase III)",
+    "project_number": "G1309",
+    "program": "Municipal and Recreational Facilities",
+    "phase": "Design",
+    "cost": "$1,500,000.00",
+    "funding": "Community Development Block Grant",
+    "council_districts": [
+      1
+    ],
+    "construction_start": "2027-09-02",
+    "construction_end": "2028-09-01",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=8413",
+    "listed": true,
+    "work_order": "E1909462",
+    "work_order_status": "Active",
+    "contractor": null,
+    "address": "4601 N Figueroa St, Los Angeles, CA 90065",
+    "neighborhood_councils": [],
+    "scope": "Phase III scope of work for the Ziegler Estate Rehabilitation includes new landscaping, hardscaping, playground equipment, shade structure, fence foundations and select fence panels, parking lot restriping, structural rehabilitations to the existing historic retaining wall, new exterior stairs, and associated grading, drainage, and irrigation.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

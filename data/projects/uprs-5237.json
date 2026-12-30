@@ -1,0 +1,37 @@
+{
+  "id": "uprs-5237",
+  "title": "LAGWRP- Headworks Improvements",
+  "work_orders": [
+    "SZL11202"
+  ],
+  "council_districts": [
+    13
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 5237,
+    "title": "LAGWRP- Headworks Improvements",
+    "project_number": "4172",
+    "program": "Water Reclamation Plants",
+    "phase": "Design",
+    "cost": "$15,123,000.00",
+    "funding": "Sewer Construction and Maintenance Fund",
+    "council_districts": [
+      13
+    ],
+    "construction_start": "2028-01-04",
+    "construction_end": "2029-10-31",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=5237",
+    "listed": true,
+    "work_order": "SZL11202",
+    "work_order_status": "Active",
+    "contractor": null,
+    "address": "4600 Colorado Blvd, Los Angeles, CA 90039",
+    "neighborhood_councils": [
+      "Atwater Village NC"
+    ],
+    "scope": "This project will remove and replace 2 bar screens and install a third bar screen adjacent to the existing 2 bar screens.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

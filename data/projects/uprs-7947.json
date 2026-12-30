@@ -1,0 +1,35 @@
+{
+  "id": "uprs-7947",
+  "title": "Griffith Park \"Plunge\" Pool and Bathhouse Facility Rehabilitation",
+  "work_orders": [
+    "E1909103"
+  ],
+  "council_districts": [
+    4
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 7947,
+    "title": "Griffith Park \"Plunge\" Pool and Bathhouse Facility Rehabilitation",
+    "project_number": "G1214",
+    "program": "Municipal and Recreational Facilities",
+    "phase": "Design",
+    "cost": "$36,000,000.00",
+    "funding": "Quimby",
+    "council_districts": [
+      4
+    ],
+    "construction_start": "2028-03-01",
+    "construction_end": "2029-08-31",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=7947",
+    "listed": true,
+    "work_order": "E1909103",
+    "work_order_status": "Active",
+    "contractor": null,
+    "address": "3401 Riverside Dr, Los Angeles, CA 90027",
+    "neighborhood_councils": [],
+    "scope": "Renovation and overhaul of the existing Griffith Park “Plunge” Pool complex, and historic bathhouse building including the structural retrofit and rehabilitation the existing two-story the Spanish Colonial Revival-style pool house. The project also includes the reprogramming of the interiors to accommodate family changing rooms, restroom and unisex changing stalls, as well as a deck shower area. The Pool will be replaced with a short course Olympic competition pool size (25-yard X 50 meter) and a ) depth entry training pool. The project will also include site improvements to resolve ADA pedestrian access from the public right of way.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

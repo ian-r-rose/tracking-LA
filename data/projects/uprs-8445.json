@@ -1,0 +1,35 @@
+{
+  "id": "uprs-8445",
+  "title": "ESDR - 4600 Woodley Ave-Culvert",
+  "work_orders": [
+    "SZS12017"
+  ],
+  "council_districts": [
+    4
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 8445,
+    "title": "ESDR - 4600 Woodley Ave-Culvert",
+    "project_number": "J1047",
+    "program": "Water Quality and Storm Water",
+    "phase": "Construction",
+    "cost": "$180,000.00",
+    "funding": "Stormwater Pollution Abatement Fund",
+    "council_districts": [
+      4
+    ],
+    "construction_start": "2025-09-13",
+    "construction_end": "2025-10-31",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=8445",
+    "listed": true,
+    "work_order": "SZS12017",
+    "work_order_status": "Active",
+    "contractor": "Vido Artukovich & Son",
+    "address": "4600 Woodley Avenue",
+    "neighborhood_councils": [],
+    "scope": "This Emergency Storm Drain Repair (ESDR) project will perform an initial investigation to assess the culvert and gate near CLAMMS ID: 44102463131065 and make repairs or replacement as necessary. This is needed to prevent any possible personal injury.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

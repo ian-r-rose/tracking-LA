@@ -1,0 +1,41 @@
+{
+  "id": "uprs-6713",
+  "title": "Intersection Improvements on Hyperion Avenue and Glendale Boulevard",
+  "work_orders": [
+    "E700321D"
+  ],
+  "council_districts": [
+    4,
+    13
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 6713,
+    "title": "Intersection Improvements on Hyperion Avenue and Glendale Boulevard",
+    "project_number": "XXX8",
+    "program": "Bridges, Sidewalks and Streets",
+    "phase": "Bid & Award",
+    "cost": "$3,500,000.00",
+    "funding": "Proposition C, Transportation Grant Fund",
+    "council_districts": [
+      4,
+      13
+    ],
+    "construction_start": "2026-07-03",
+    "construction_end": "2029-03-30",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=6713",
+    "listed": true,
+    "work_order": "E700321D",
+    "work_order_status": "Active",
+    "contractor": null,
+    "address": "Hyperion Avenue and Glendale Boulevard corridors",
+    "neighborhood_councils": [
+      "Atwater Village NC",
+      "Los Feliz NC",
+      "Silver Lake NC"
+    ],
+    "scope": "The project area is located between Atwater Village in the Northeast Los Angeles Community planning area and the Hollywood Community planning area of the City of Los Angeles. This project location includes the following intersections: Glendale Boulevard at Glenfeliz Boulevard/Glenhurst Avenue, Hyperion Avenue at Rowena Avenue, Glendale Boulevard at Riverside Drive. This project will improve these three intersections along the Glendale Boulevard and Hyperion Avenue transportation corridors, and include bicycle and pedestrian facilities that are critical to the multi-modal circulation of the entire Glendale Boulevard and Hyperion Avenue corridors. Both Glendale Boulevard and Hyperion Avenue between Glenfeliz Boulevard/Glenhurst Avenue and Rowena Avenue are major arterial with high truck volume, and are part of the Countywide Significant Arterial Network (CSAN). The proposed project is a vital improvement and augmentation to an existing bridge widening/bridge retrofit project named the Glendale Hyperion Complex of Bridges (W.O. #E700067A).",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

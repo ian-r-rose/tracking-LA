@@ -1,0 +1,37 @@
+{
+  "id": "uprs-7070",
+  "title": "AHSC Round 4 - Weingart Tower STI&TRA Improvements",
+  "work_orders": [
+    "E1908681"
+  ],
+  "council_districts": [
+    14
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 7070,
+    "title": "AHSC Round 4 - Weingart Tower STI&TRA Improvements",
+    "project_number": "M1082",
+    "program": "Bridges, Sidewalks and Streets",
+    "phase": "Design",
+    "cost": "$4,429,079.00",
+    "funding": "Affordable Housing and Sustainable Communities",
+    "council_districts": [
+      14
+    ],
+    "construction_start": "2027-06-02",
+    "construction_end": "2028-07-31",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=7070",
+    "listed": true,
+    "work_order": "E1908681",
+    "work_order_status": "Active",
+    "contractor": null,
+    "address": "555 1/2 S. Crocker Street, 90013",
+    "neighborhood_councils": [
+      "Downtown Los Angeles NC"
+    ],
+    "scope": "This project is part of the Affordable Housing and Sustainable Communities (AHSC) grant, Cycle 4. The City of Los Angeles is responsible for implementing the Sustainable Transportation Infrastructure (STI) and Transit Related Amenities (TRA) scope of the grant. The STI/TRA scope includes the following: Sidewalk and curb ramp replacement/upgrades, new or upgraded high visibility crosswalks, High-Intensity Activated Crosswalk Beacons (HAWK), bicycle lanes (combination of Class II and Class IV), bike repair stations, parkway enhancements, new street trees, and installation or upgrade of pedestrian-scale street lighting.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

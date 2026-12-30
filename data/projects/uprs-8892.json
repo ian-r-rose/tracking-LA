@@ -1,0 +1,35 @@
+{
+  "id": "uprs-8892",
+  "title": "ESDR - 951 N EDGECLIFFE DR - SD",
+  "work_orders": [
+    "SZS12125"
+  ],
+  "council_districts": [
+    13
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 8892,
+    "title": "ESDR - 951 N EDGECLIFFE DR - SD",
+    "project_number": "J1157",
+    "program": "Water Quality and Storm Water",
+    "phase": "Construction",
+    "cost": "$144,000.00",
+    "funding": "Stormwater Pollution Abatement Fund",
+    "council_districts": [
+      13
+    ],
+    "construction_start": "2026-02-18",
+    "construction_end": "2027-02-17",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=8892",
+    "listed": true,
+    "work_order": "SZS12125",
+    "work_order_status": "Active",
+    "contractor": "Vido Artukovich & Son",
+    "address": "951 N EDGECLIFFE DR 90026",
+    "neighborhood_councils": [],
+    "scope": "LASAN reported that the existing 18-inch RCP storm drain (CLAMMS ID: 49401466161002 to 49405466161011) located within Bellevue Park has sustained a break and severe blockage. The Contractor is directed to clean and CCTV the existing 18-inch storm drain, expose and raise to grade the existing upstream MH (CLAMMS ID: 49401466161002) and structural line the entire storm drain reach(CLAMMS ID: 49401466161002 to 49405466161011).",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

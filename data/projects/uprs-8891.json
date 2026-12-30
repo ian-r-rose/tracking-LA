@@ -1,0 +1,35 @@
+{
+  "id": "uprs-8891",
+  "title": "ESDR - 714 S Grand View",
+  "work_orders": [
+    "SZS12154"
+  ],
+  "council_districts": [
+    1
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 8891,
+    "title": "ESDR - 714 S Grand View",
+    "project_number": "J1186",
+    "program": "Water Quality and Storm Water",
+    "phase": "Construction",
+    "cost": "$129,000.00",
+    "funding": "Stormwater Pollution Abatement Fund",
+    "council_districts": [
+      1
+    ],
+    "construction_start": "2026-09-10",
+    "construction_end": "2027-09-09",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=8891",
+    "listed": true,
+    "work_order": "SZS12154",
+    "work_order_status": "Active",
+    "contractor": "Miramontes Const. Inc.",
+    "address": "714 S Lake St 90057",
+    "neighborhood_councils": [],
+    "scope": "The sump location surrounding two catch basins (CLAMMS ID nos. 51601461111105 and 51601461111108), including westerly alleys, experiences regular flooding during rain events. Existing catch basins and connector pipes require upsizing to increase drainage capacity and alleviate flooding. The Contractor is directed to perform the following improvements: The Contractor is directed to remove and replace two catch basins (CLAMMS IDs 51601461111105 and 51601461111108) with curb-opening catch basins with gratings and debris skimmers; construct new junction structure on the 45-inch storm drain; and reconstruct disturbed portions of concrete alley intersections. All associated concrete structure scope of work is to be completed as per the attached cost proposal.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

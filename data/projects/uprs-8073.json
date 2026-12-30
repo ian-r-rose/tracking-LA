@@ -1,0 +1,37 @@
+{
+  "id": "uprs-8073",
+  "title": "First Street Bridge over Figueroa Street",
+  "work_orders": [
+    "E1909173"
+  ],
+  "council_districts": [
+    14
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 8073,
+    "title": "First Street Bridge over Figueroa Street",
+    "project_number": "X177",
+    "program": "Bridges, Sidewalks and Streets",
+    "phase": "Pre-Design",
+    "cost": "$3,300,000.00",
+    "funding": "Other",
+    "council_districts": [
+      14
+    ],
+    "construction_start": "2029-07-03",
+    "construction_end": "2031-02-01",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=8073",
+    "listed": true,
+    "work_order": "E1909173",
+    "work_order_status": "Active",
+    "contractor": null,
+    "address": "First Street over Figueroa Street",
+    "neighborhood_councils": [
+      "Downtown Los Angeles NC"
+    ],
+    "scope": "Seismically retrofit and renovate the existing 146 ft long and 101 ft wide First Street Bridge over Figueroa Street. The existing bridge carries five lanes of traffic, which includes two lanes and bike path with shoulders and sidewalks in each direction, with a center turn lane.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

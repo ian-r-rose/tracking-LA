@@ -1,0 +1,33 @@
+{
+  "id": "wo-E1909538",
+  "title": "Sidewalk Repair Program Package No. 89 (LA 28)",
+  "work_orders": [
+    "E1909538"
+  ],
+  "council_districts": [
+    1,
+    10,
+    14
+  ],
+  "first_seen": "2026-12-30",
+  "events": [
+    {
+      "id": "bpw-2026-09-09-2826-6",
+      "date": "2026-09-09",
+      "stage": "advertised",
+      "text": "Specifications adopted; bids invited for Sidewalk Repair Program Package No. 89 (LA 28), estimate $2,351,162; bids due Wednesday, October 14, 2026",
+      "source": "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=24799",
+      "amount": "$2,351,162",
+      "seen": "2026-12-30"
+    },
+    {
+      "id": "bpw-2026-10-14-2847-2",
+      "date": "2026-10-14",
+      "stage": "bids received",
+      "text": "Bids received for Sidewalk Repair Program Package No. 89 (LA 28), estimate $2,351,162",
+      "source": "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=25144",
+      "amount": "$2,351,162",
+      "seen": "2026-12-30"
+    }
+  ]
+}

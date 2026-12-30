@@ -1,0 +1,46 @@
+{
+  "id": "uprs-7438",
+  "title": "SR 710 Valley Bl Multi Modal Transportation Improvements",
+  "work_orders": [
+    "E700417A"
+  ],
+  "council_districts": [
+    14
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 7438,
+    "title": "SR 710 Valley Bl Multi Modal Transportation Improvements",
+    "project_number": "XX11",
+    "program": "Bridges, Sidewalks and Streets",
+    "phase": "Design",
+    "cost": "$121,800,000.00",
+    "funding": "State Fund, Regional Surface Transportation Project, Affordable Housing and Sustainable Communities",
+    "council_districts": [
+      14
+    ],
+    "construction_start": "2028-03-03",
+    "construction_end": "2030-09-30",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=7438",
+    "listed": true,
+    "work_order": "E700417A",
+    "work_order_status": "Active",
+    "contractor": null,
+    "address": "Valley Blvd between 710 Fwy & Union Station",
+    "neighborhood_councils": [
+      "LA-32 NC"
+    ],
+    "scope": "The SR 710 Valley Bl Multi-Modal Transportation Improvements (Project) lies along a 4.5-mile section of Valley Boulevard and Mission Road between the SR 710 terminus and Union Station. The Project will provide corridor improvements such as mobility and access improvements, pedestrian access enhancements, transit infrastructure improvements and potentially a dedicated BRT route to improve mobility in the corridor. The project will also address the long-time concern safety at existing railroad crossings by removing pedestrian and vehicular conflicts with the Union Pacific Railroad track. This Project also aims to increase transit service, connectivity, transit ridership, and improve access to employment centers, educational facilities, healthcare facilities, parks and recreational centers.",
+    "page_read": "2026-12-30"
+  },
+  "events": [
+    {
+      "id": "bpw-2026-08-21-2813-4",
+      "date": "2026-08-21",
+      "stage": "other",
+      "text": "MUTUAL INDEMNIFICATION AGREEMENT – SR 710 VALLEY BOULEVARD MULTI MODAL TRANSPORTATION IMPROVEMENTS PROJECT: APPROVE the Mutual Indemnification Agreement between the City of Los Angeles Bureau of Engineering and Century Affordable Development, Inc. for the Affordable Housing and Sustainable Communities grant funds associated with the SR 710 Valley Boulevard Multi Modal Transportation Improvements Project",
+      "source": "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=24680",
+      "seen": "2026-12-30"
+    }
+  ]
+}

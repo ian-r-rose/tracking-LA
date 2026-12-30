@@ -1,0 +1,37 @@
+{
+  "id": "uprs-8705",
+  "title": "LAGWRP Urgent Minor Repairs and Construction",
+  "work_orders": [
+    "SWL00007"
+  ],
+  "council_districts": [
+    4
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 8705,
+    "title": "LAGWRP Urgent Minor Repairs and Construction",
+    "project_number": "8439",
+    "program": "Water Reclamation Plants",
+    "phase": "Construction",
+    "cost": "$149,900.00",
+    "funding": "",
+    "council_districts": [
+      4
+    ],
+    "construction_start": "2026-07-25",
+    "construction_end": "2027-04-22",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=8705",
+    "listed": true,
+    "work_order": "SWL00007",
+    "work_order_status": "Active",
+    "contractor": "Murray CO.",
+    "address": "4600 Colorado Blvd. Los Angeles, CA 90039",
+    "neighborhood_councils": [
+      "Atwater Village NC"
+    ],
+    "scope": "This project will address emergency and urgent repairs that are critical functions for the plant.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

@@ -1,0 +1,56 @@
+{
+  "id": "uprs-6606",
+  "title": "AHSC Round 3 - PATH Villas Hollywood STI and TRA Improvements",
+  "work_orders": [
+    "E1908672"
+  ],
+  "council_districts": [
+    13
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 6606,
+    "title": "AHSC Round 3 - PATH Villas Hollywood STI and TRA Improvements",
+    "project_number": "M1025",
+    "program": "Bridges, Sidewalks and Streets",
+    "phase": "Construction",
+    "cost": "$6,537,623.00",
+    "funding": "Affordable Housing and Sustainable Communities, Prop HHH",
+    "council_districts": [
+      13
+    ],
+    "construction_start": "2026-05-20",
+    "construction_end": "2027-08-31",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=6606",
+    "listed": true,
+    "work_order": "E1908672",
+    "work_order_status": "Active",
+    "contractor": "Axiom Group",
+    "address": "Various locations near Fernwood Ave and De Longpre",
+    "neighborhood_councils": [
+      "East Hollywood NC",
+      "Hollywood Studio District NC"
+    ],
+    "scope": "Sidewalk and Curb Ramp Replacement/Upgrades (see Project Area Map for locations) Pedestrian Recommendations: Crosswalks/High Visibility Crosswalks (see Project Area Map for locations) Bicycle Friendly Street/Traffic Calming/Crossing Enhancements on: Lexington Ave (Vine St to St Andrews Pl) St. Andrews Pl (Lexington Ave to Hollywood Blvd) Serrano Ave (Santa Monica Blvd to Hollywood Blvd) Hobart Blvd (Hollywood Blvd to Santa Monica Blvd) Parkway Enhancements: Street Trees (see Project Area Map for locations) Lighting Installation/Upgrades Bus Shelter/Bench Installation",
+    "page_read": "2026-12-30"
+  },
+  "events": [
+    {
+      "id": "bpw-2026-02-11-2646-4",
+      "date": "2026-02-11",
+      "stage": "other",
+      "text": "TREE REMOVAL – 1559 NORTH SAINT ANDREWS PLACE AND 5501 WEST FOUNTAIN AVENUE",
+      "source": "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=23003",
+      "seen": "2026-12-30"
+    },
+    {
+      "id": "bpw-2026-05-18-2722-10",
+      "date": "2026-05-18",
+      "stage": "awarded",
+      "text": "CONTRACT AWARD – AFFORDABLE HOUSING AND SUSTAINABLE COMMUNITIES (AHSC) ROUND 3 PATH VILLAS HOLLYWOOD (PATH VILLAS) SUSTAINABLE TRANSPORTATION INFRASTRUCTURE (STI) AND TRANSPORTATION RELATED AMENITIES (TRA) IMPROVEMENTS PROJECT: AUTHORIZE the President or two members of the Board to execute the contract after approval as-to-form has been obtained from the City Attorney.",
+      "source": "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=23950",
+      "amount": "$5,684,890.34",
+      "seen": "2026-12-30"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "uprs-7983",
+  "title": "San Marco Drive (2404 and 2433) Bulkhead",
+  "work_orders": [
+    "E1909195"
+  ],
+  "council_districts": [
+    4
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 7983,
+    "title": "San Marco Drive (2404 and 2433) Bulkhead",
+    "project_number": "M1193",
+    "program": "Bridges, Sidewalks and Streets",
+    "phase": "Design",
+    "cost": "$1,175,000.00",
+    "funding": "Road Rehabilitation and Maintenance Fund",
+    "council_districts": [
+      4
+    ],
+    "construction_start": "2027-05-05",
+    "construction_end": "2028-01-01",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=7983",
+    "listed": true,
+    "work_order": "E1909195",
+    "work_order_status": "Active",
+    "contractor": null,
+    "address": "2404 San Marco Drive",
+    "neighborhood_councils": [
+      "Hollywood United NC"
+    ],
+    "scope": "This project removes a failing timber bulkhead and constructs a new steel beam and pre-cast concrete lagging bulkhead and gradebeam approximately 80-ft long, 9-ft high",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

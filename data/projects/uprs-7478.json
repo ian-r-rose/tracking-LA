@@ -1,0 +1,38 @@
+{
+  "id": "uprs-7478",
+  "title": "Taylor Yard Paseo del Rio & Proposition O Water Quality Improvements",
+  "work_orders": [
+    "EW40087A"
+  ],
+  "council_districts": [
+    1
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 7478,
+    "title": "Taylor Yard Paseo del Rio & Proposition O Water Quality Improvements",
+    "project_number": "0/01-87",
+    "program": "Water Quality and Storm Water",
+    "phase": "Design",
+    "cost": "$65,678,989.00",
+    "funding": "Proposition O",
+    "council_districts": [
+      1
+    ],
+    "construction_start": "2028-11-26",
+    "construction_end": "2031-05-04",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=7478",
+    "listed": true,
+    "work_order": "EW40087A",
+    "work_order_status": "Active",
+    "contractor": null,
+    "address": "2850 Kerr Street, Los Angeles, CA",
+    "neighborhood_councils": [
+      "Glassell Park NC",
+      "Greater Cypress Park NC"
+    ],
+    "scope": "The Paseo del Rio & Taylor Yard G2 Water Quality Improvements Project remediates and develops a part of the G2 parcel of the former Union Pacific Railroad Company (UP) rail yard into habitat-focused open space along the Los Angeles River. This project would construct bio-retention BMP approximately 3.5 acres in area to collect all on-site storm water runoff and wet weather flows from the Eagle Rock and UPRC City storm drains.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

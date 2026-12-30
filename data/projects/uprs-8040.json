@@ -1,0 +1,37 @@
+{
+  "id": "uprs-8040",
+  "title": "Lots 2 & 7",
+  "work_orders": [
+    "E1908949"
+  ],
+  "council_districts": [
+    14
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 8040,
+    "title": "Lots 2 & 7",
+    "project_number": "G1225",
+    "program": "Municipal and Recreational Facilities",
+    "phase": "Design",
+    "cost": "$3,000,000.00",
+    "funding": "Capital and Technology Improvement Expenditure Pro",
+    "council_districts": [
+      14
+    ],
+    "construction_start": "2027-05-17",
+    "construction_end": "2028-05-16",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=8040",
+    "listed": true,
+    "work_order": "E1908949",
+    "work_order_status": "Active",
+    "contractor": "Department of General Services",
+    "address": "Lot 2: 300 E Temple St., Lot 7: 140 N. JJ Aiso St.",
+    "neighborhood_councils": [
+      "Downtown Los Angeles NC"
+    ],
+    "scope": "RELOCATE THE ELECTRICAL SERVICES FROM LOT 3 ON TO LOT 7 TO PROVIDE POWER FOR BOTH LOTS 2 & 7. DEMO OF 2,600 S.F. STORAGE SHED. RESURFACING, RESTRIPING OF APROX. 110,000 SF OF ASPHALT SURECAFE, PARKING STRIPING AND CONCRETE WHEELSTOPS. ADDITION OF PARKING LIGHT POLES, AND SECURITY CAMESRAS. CONSTRUCTION OF 36' WIDE AND 26' WIDE CURB, GUTTER AND DRIVEWAY. INSTALLATION OF 1 PARKING BOOTH WITH (4) GATE ARMS AND (2) AUTO PAY STATIONS. ADDITIONS OF LEVEL 2 AND FAST DC CHARGING STATIONS FOR ELECTRIC VEHICLES.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

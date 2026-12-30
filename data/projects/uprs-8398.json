@@ -1,0 +1,39 @@
+{
+  "id": "uprs-8398",
+  "title": "Mulholland Drive near Stone Oak Drive (3123) Bulkhead",
+  "work_orders": [
+    "E1909466"
+  ],
+  "council_districts": [
+    4,
+    11
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 8398,
+    "title": "Mulholland Drive near Stone Oak Drive (3123) Bulkhead",
+    "project_number": "M1249",
+    "program": "Bridges, Sidewalks and Streets",
+    "phase": "Design",
+    "cost": "$738,000.00",
+    "funding": "Road Rehabilitation and Maintenance Fund",
+    "council_districts": [
+      4,
+      11
+    ],
+    "construction_start": "2027-04-03",
+    "construction_end": "2027-10-01",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=8398",
+    "listed": true,
+    "work_order": "E1909466",
+    "work_order_status": "Active",
+    "contractor": null,
+    "address": "3123 Stone Oak Drive, 90049",
+    "neighborhood_councils": [
+      "1-No NC Established"
+    ],
+    "scope": "This project installs a new steel beam and pre-cast concrete lagging bulkhead to repair a washout (Approx. L=32-ft, H=10.5-ft), and repairs approx. 200-ft of drainage swale.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

@@ -1,0 +1,37 @@
+{
+  "id": "uprs-8019",
+  "title": "PP 608-Grande Vista Rehabilitation",
+  "work_orders": [
+    "SZC14387"
+  ],
+  "council_districts": [
+    14
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 8019,
+    "title": "PP 608-Grande Vista Rehabilitation",
+    "project_number": "C1076",
+    "program": "Water Reclamation Plants",
+    "phase": "Design",
+    "cost": "$9,565,000.00",
+    "funding": "Sewer Construction and Maintenance Fund",
+    "council_districts": [
+      14
+    ],
+    "construction_start": "2027-10-02",
+    "construction_end": "2028-12-31",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=8019",
+    "listed": true,
+    "work_order": "SZC14387",
+    "work_order_status": "Active",
+    "contractor": null,
+    "address": "1700 S Grande Vista Ave, Los Angeles",
+    "neighborhood_councils": [
+      "Boyle Heights NC"
+    ],
+    "scope": "The project will convert the Pumping plant #608-Grande Vista located at 1703 S Grande Vista Ave, Los Angeles, CA 90023 into a \"Fill and Draw\" pump station using submersible pumps. The Grande Vista Pumping Plant is a 100 gpm capacity pneumatic \"ejector\" pumping plant with a dry well and control room that receives flow through an 8-inch diameter vitrified clay pipe (VCP) sewer pipe and discharges through a 6-inch 214-ft force main into 1 10-inch VCP gravity sewer along South Grande Vista Avenue (north of industrial Way). The scope of work includes replacing the existing pneumatic ejector pump with 2 submersible pumps, converting the existing pump room into a wet well, upgrading pump room ventilation, replacing the sump pump, replacing sump pump grates, upgrading electrical systems, replacing conduit, replacing the Uninterruptable Power Source (UPS), replacing the Motor Control Center(MCC) updating the programmable Logic Controller(PLC) , replace lighting, upgrade piping, replace the entry way with a spring loaded hatch cover, reconfiguring the stairway, and applying waterproof coating and paint to the pump and control rooms.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

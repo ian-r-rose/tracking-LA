@@ -1,0 +1,37 @@
+{
+  "id": "uprs-6033",
+  "title": "LAGWRP Primary Effluent Equalization Storage and Campus Plan",
+  "work_orders": [
+    "SZL11216"
+  ],
+  "council_districts": [
+    13
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 6033,
+    "title": "LAGWRP Primary Effluent Equalization Storage and Campus Plan",
+    "project_number": "4176",
+    "program": "Water Reclamation Plants",
+    "phase": "Design",
+    "cost": "$136,266,000.00",
+    "funding": "Sewer Construction and Maintenance Fund",
+    "council_districts": [
+      13
+    ],
+    "construction_start": "2027-07-02",
+    "construction_end": "2031-03-12",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=6033",
+    "listed": true,
+    "work_order": "SZL11216",
+    "work_order_status": "Active",
+    "contractor": null,
+    "address": "4600 Colorado Blvd, Los Angeles, CA 90039",
+    "neighborhood_councils": [
+      "Atwater Village NC"
+    ],
+    "scope": "CIP C943 - Project will construct two (2) 2.5 million gallon equalization tanks at Los Angeles Glendale water reclamation plant to store effluent for establishing uniform flow levels.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

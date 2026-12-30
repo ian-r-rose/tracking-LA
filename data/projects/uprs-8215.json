@@ -1,0 +1,37 @@
+{
+  "id": "uprs-8215",
+  "title": "Soto St Bridge over Valley Blvd & UPRR East Approach Sidewalk",
+  "work_orders": [
+    "E1909122"
+  ],
+  "council_districts": [
+    14
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 8215,
+    "title": "Soto St Bridge over Valley Blvd & UPRR East Approach Sidewalk",
+    "project_number": "XX16",
+    "program": "Bridges, Sidewalks and Streets",
+    "phase": "Bid & Award",
+    "cost": "$5,500,000.00",
+    "funding": "Transportation Grant Fund",
+    "council_districts": [
+      14
+    ],
+    "construction_start": "2028-03-03",
+    "construction_end": "2029-04-02",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=8215",
+    "listed": true,
+    "work_order": "E1909122",
+    "work_order_status": "Active",
+    "contractor": null,
+    "address": "Soto St Bridge over Valley Blvd.",
+    "neighborhood_councils": [
+      "Lincoln Heights NC"
+    ],
+    "scope": "The project intends to improve accessibility by: Demolishing existing east side curb, gutter, and metal beam guard rails on Soto St Ramp north and south of the bridge; Constructing a new 6’ sidewalk approximately 1,000 LF in length; Constructing 4 curb ramps; Constructing Caltrans concrete barrier with tubular handrailing; Installing a rock blanket and stairs with pedestrian pipe handrailing on south Soto St/ Medford St Ramp; Relocating an existing catch basin and modifying storm drain profile to accommodate for the new sidewalk; Removing and relocating the existing streetlights and traffic signals on the east side; Installing new additional traffic/pedestrian signals; Installing a bike lane with striped buffers on the east and west side of Soto St between Alcazar St and Multnomah St; Restriping the Soto St between Alcazar St and Multnomah St",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

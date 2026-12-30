@@ -1,0 +1,37 @@
+{
+  "id": "uprs-8178",
+  "title": "Sunswept Drive (3615) Bulkhead",
+  "work_orders": [
+    "E1909284"
+  ],
+  "council_districts": [
+    4
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 8178,
+    "title": "Sunswept Drive (3615) Bulkhead",
+    "project_number": "M1221",
+    "program": "Bridges, Sidewalks and Streets",
+    "phase": "Design",
+    "cost": "$629,000.00",
+    "funding": "Road Rehabilitation and Maintenance Fund",
+    "council_districts": [
+      4
+    ],
+    "construction_start": "2027-05-18",
+    "construction_end": "2027-12-15",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=8178",
+    "listed": true,
+    "work_order": "E1909284",
+    "work_order_status": "Active",
+    "contractor": null,
+    "address": "3615 Sunswept Drive",
+    "neighborhood_councils": [
+      "Studio City NC"
+    ],
+    "scope": "This project will install a new steel beam and pre-cast concrete lagging bulkhead (H=4.5-ft, L=100-ft).",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

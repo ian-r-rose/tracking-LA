@@ -1,0 +1,39 @@
+{
+  "id": "uprs-8348",
+  "title": "Rim of the Valley: Via Marisol Crossing to Debs Park",
+  "work_orders": [
+    "E1909437"
+  ],
+  "council_districts": [
+    1
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 8348,
+    "title": "Rim of the Valley: Via Marisol Crossing to Debs Park",
+    "project_number": "K381",
+    "program": "Municipal and Recreational Facilities",
+    "phase": "Design",
+    "cost": "$200,000.00",
+    "funding": "Proposition K",
+    "council_districts": [
+      1
+    ],
+    "construction_start": "2027-06-10",
+    "construction_end": "2027-12-10",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=8348",
+    "listed": true,
+    "work_order": "E1909437",
+    "work_order_status": "Active",
+    "contractor": null,
+    "address": "5671 Via Marisol, Highland Park, CA 90042",
+    "neighborhood_councils": [
+      "Arroyo Seco NC",
+      "Historic Highland Park NC",
+      "LA-32 NC"
+    ],
+    "scope": "The primary objective of the proposed scope of work is to install an equestrian crossing on Via Marisol, creating a safe and direct connection between Hermon Park and Debs Park. This plan includes the addition of road striping and flashing crossing signs, designed to enhance safety for both equestrians and pedestrians as they enter and exit the parks.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

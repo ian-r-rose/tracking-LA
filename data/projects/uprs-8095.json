@@ -1,0 +1,33 @@
+{
+  "id": "uprs-8095",
+  "title": "Larissa Drive (3311-3229) Slope Mitigation, Maintenance - RAP",
+  "work_orders": [],
+  "council_districts": [
+    13
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 8095,
+    "title": "Larissa Drive (3311-3229) Slope Mitigation, Maintenance - RAP",
+    "project_number": "M1208",
+    "program": "Bridges, Sidewalks and Streets",
+    "phase": "Construction",
+    "cost": "$500,000.00",
+    "funding": "Recreation and Parks Fund 302",
+    "council_districts": [
+      13
+    ],
+    "construction_start": "2024-01-19",
+    "construction_end": "2027-02-15",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=8095",
+    "listed": true,
+    "contractor": "Mike Prlich & Sons, Inc.",
+    "address": "3311 Larissa Drive",
+    "neighborhood_councils": [
+      "Silver Lake NC"
+    ],
+    "scope": "This project maintains erosion control measures on a Recreation and Parks property through the 2024 Winter season until a permanent solution can be designed.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

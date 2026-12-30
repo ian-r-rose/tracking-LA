@@ -1,0 +1,37 @@
+{
+  "id": "uprs-7846",
+  "title": "ESDR - 508 College St - CB",
+  "work_orders": [
+    "SZS11890"
+  ],
+  "council_districts": [
+    1
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 7846,
+    "title": "ESDR - 508 College St - CB",
+    "project_number": "J916",
+    "program": "Water Quality and Storm Water",
+    "phase": "Construction",
+    "cost": "$50,000.00",
+    "funding": "Stormwater Pollution Abatement Fund",
+    "council_districts": [
+      1
+    ],
+    "construction_start": "2022-11-18",
+    "construction_end": "2024-06-10",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=7846",
+    "listed": true,
+    "work_order": "SZS11890",
+    "work_order_status": "Active",
+    "contractor": "Colich & Sons, L.P.",
+    "address": "508 College St",
+    "neighborhood_councils": [
+      "Historic Cultural North NC"
+    ],
+    "scope": "this Emergency Storm Drain Repair (ESDR) project will perform an initial investigation to assess the damaged catch basin and make repairs or replacemment as necessary. This is needed to prevent any possible personal injury.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

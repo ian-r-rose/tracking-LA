@@ -1,0 +1,37 @@
+{
+  "id": "uprs-6902",
+  "title": "CBD Sewer Rehab Unit 16 - Broadway 4th to 7th",
+  "work_orders": [
+    "SZC14001"
+  ],
+  "council_districts": [
+    14
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 6902,
+    "title": "CBD Sewer Rehab Unit 16 - Broadway 4th to 7th",
+    "project_number": "C1027",
+    "program": "Sewers",
+    "phase": "Design",
+    "cost": "$6,602,161.00",
+    "funding": "Sewer Construction and Maintenance Fund",
+    "council_districts": [
+      14
+    ],
+    "construction_start": "2027-07-03",
+    "construction_end": "2029-06-29",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=6902",
+    "listed": true,
+    "work_order": "SZC14001",
+    "work_order_status": "Active",
+    "contractor": null,
+    "address": "Broadway, from 4th St to 7th St",
+    "neighborhood_councils": [
+      "Downtown Los Angeles NC"
+    ],
+    "scope": "The CBD Sewer Rehab Unit 16 project will repair/rehabilitate approximately 1,734 linear feet of existing sewers in the Central Business District (CBD), including the re-alignment of sewers impacted by other projects in the area. This sewer alignment begins at intersection of 4th St and Broadway, going south and east along 7th St and ends at Spring St.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

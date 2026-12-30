@@ -1,0 +1,37 @@
+{
+  "id": "uprs-6841",
+  "title": "Sunset Bl (2723) Phase 4, Remedial Slope Mitigation",
+  "work_orders": [
+    "E1908902"
+  ],
+  "council_districts": [
+    13
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 6841,
+    "title": "Sunset Bl (2723) Phase 4, Remedial Slope Mitigation",
+    "project_number": "M1056",
+    "program": "Bridges, Sidewalks and Streets",
+    "phase": "Design",
+    "cost": "$2,000,000.00",
+    "funding": "Road Rehabilitation and Maintenance Fund",
+    "council_districts": [
+      13
+    ],
+    "construction_start": "2028-06-16",
+    "construction_end": "2029-02-15",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=6841",
+    "listed": true,
+    "work_order": "E1908902",
+    "work_order_status": "Active",
+    "contractor": null,
+    "address": "2723 Sunset Blvd",
+    "neighborhood_councils": [
+      "Silver Lake NC"
+    ],
+    "scope": "This project will construct rockfall mitigation measures to protect public right of way.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

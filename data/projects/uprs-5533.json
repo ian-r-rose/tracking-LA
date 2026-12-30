@@ -1,0 +1,33 @@
+{
+  "id": "uprs-5533",
+  "title": "LAGWRP- Storm Water Interim Treatment System",
+  "work_orders": [],
+  "council_districts": [
+    4
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 5533,
+    "title": "LAGWRP- Storm Water Interim Treatment System",
+    "project_number": "4177",
+    "program": "Water Reclamation Plants",
+    "phase": "Pre-Design",
+    "cost": "$1,100,000.00",
+    "funding": "Sewer Construction and Maintenance Fund",
+    "council_districts": [
+      4
+    ],
+    "construction_start": "2028-12-30",
+    "construction_end": "2029-12-29",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=5533",
+    "listed": true,
+    "contractor": null,
+    "address": "4600 Colorado Blvd. Glendale CA 90039",
+    "neighborhood_councils": [
+      "Atwater Village NC"
+    ],
+    "scope": "This project will provide for the collection of storm water and routing to Head Works for treatment at LAG.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

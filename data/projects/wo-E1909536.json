@@ -1,0 +1,44 @@
+{
+  "id": "wo-E1909536",
+  "title": "Sidewalk Repair Program Package No. 85 (LA 28)",
+  "work_orders": [
+    "E1909536"
+  ],
+  "council_districts": [
+    1,
+    2,
+    9,
+    13,
+    14
+  ],
+  "first_seen": "2026-12-30",
+  "events": [
+    {
+      "id": "bpw-2026-07-15-2781-3",
+      "date": "2026-07-15",
+      "stage": "advertised",
+      "text": "Specifications adopted; bids invited for Sidewalk Repair Program Package No. 85 (LA 28), estimate $2,700,075; bids due Wednesday, August 19, 2026",
+      "source": "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=24403",
+      "amount": "$2,700,075",
+      "seen": "2026-12-30"
+    },
+    {
+      "id": "bpw-2026-08-19-2812-1",
+      "date": "2026-08-19",
+      "stage": "bids received",
+      "text": "Bids received for Sidewalk Repair Program Package No. 85 (LA 28), estimate $2,700,075",
+      "source": "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=24684",
+      "amount": "$2,700,075",
+      "seen": "2026-12-30"
+    },
+    {
+      "id": "bpw-2026-12-18-2928-8",
+      "date": "2026-12-18",
+      "stage": "awarded",
+      "text": "CONTRACT AWARD – AXIOM GROUP (AXIOM): DECLARE Axiom, the apparent second low bidder, who became the first low bidder after the LBP was applied, to be the lowest responsive, responsible bidder, and AWARD Axiom the contract for the Sidewalk Repair Program Package No. 85 Project for $2,597,154.62",
+      "source": "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=25813",
+      "amount": "$2,597,154.62",
+      "seen": "2026-12-30"
+    }
+  ]
+}

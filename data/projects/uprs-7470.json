@@ -1,0 +1,37 @@
+{
+  "id": "uprs-7470",
+  "title": "Mulholland Drive (15253) Slope Repair - LADWP",
+  "work_orders": [
+    "E1908829"
+  ],
+  "council_districts": [
+    4
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 7470,
+    "title": "Mulholland Drive (15253) Slope Repair - LADWP",
+    "project_number": "M1117",
+    "program": "Bridges, Sidewalks and Streets",
+    "phase": "Bid & Award",
+    "cost": "$347,862.00",
+    "funding": "Department of Water and Power",
+    "council_districts": [
+      4
+    ],
+    "construction_start": "2027-02-02",
+    "construction_end": "2027-07-15",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=7470",
+    "listed": true,
+    "work_order": "E1908829",
+    "work_order_status": "Active",
+    "contractor": "Clarke Contracting Corp.",
+    "address": "near 15205 Mulholland Drive",
+    "neighborhood_councils": [
+      "Sherman Oaks NC"
+    ],
+    "scope": "This project will repair a slope on the north side of Mulholland Drive that was washed out as a result of a LADWP water main break. Repair alternatives will be developed during the design phase and will restore stability to the slope, nearby utilities, and the Mulholland Drive roadway.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

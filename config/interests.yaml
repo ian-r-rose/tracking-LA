@@ -41,3 +41,7 @@ nearby_km: 1.0
 
 # Points for a full Council item on a Council File whose committee item was listed in a digest.
 follows_listed: 6
+
+# Council districts covering the neighborhoods above. Capital projects (tracking_la.projects)
+# are followed in these districts: BOE's project reports and the Board of Public Works' contract items.
+council_districts: [1, 4, 10, 13, 14]

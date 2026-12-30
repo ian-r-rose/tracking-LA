@@ -1,0 +1,35 @@
+{
+  "id": "uprs-7667",
+  "title": "NOS Rehab Unit 34 - Cedros Ave to Costello Ave",
+  "work_orders": [
+    "SZC14546"
+  ],
+  "council_districts": [
+    4
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 7667,
+    "title": "NOS Rehab Unit 34 - Cedros Ave to Costello Ave",
+    "project_number": "C1055",
+    "program": "Sewers",
+    "phase": "Pre-Design",
+    "cost": "$36,843,000.00",
+    "funding": "",
+    "council_districts": [
+      4
+    ],
+    "construction_start": "2029-11-09",
+    "construction_end": "2031-11-10",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=7667",
+    "listed": true,
+    "work_order": "SZC14546",
+    "work_order_status": "Active",
+    "contractor": null,
+    "address": null,
+    "neighborhood_councils": [],
+    "scope": "This project will rehabilitate portions of the existing North Outfall Sewer (NOS) on Magnolia Blvd in between Cedros Ave. and Costello Ave in the Sherman Oaks/Van Nuys area. These portions of the existing NOS are approximately 3,073 LF of 51-inch (Semi-elliptical shape), concrete tiled-lined sewer and 1,299 LF of 57-inch (Semi-elliptical shape), concrete tiled-lined sewer. Work includes the replacement or rehabilitation or construction of MHs; cleaning the pipes by removing fallen tiles, debris and other obstructions; preparation of the NOS interior for the liner installation; sewer bypasses; odor and traffic control; (and reinstatement of existing house connections).",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

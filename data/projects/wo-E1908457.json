@@ -1,0 +1,21 @@
+{
+  "id": "wo-E1908457",
+  "title": "VERDE STREET (2401) REMEDIAL SLOPE MITIGATION",
+  "work_orders": [
+    "E1908457"
+  ],
+  "council_districts": [
+    14
+  ],
+  "first_seen": "2026-12-30",
+  "events": [
+    {
+      "id": "bpw-2026-07-15-2781-6",
+      "date": "2026-07-15",
+      "stage": "completed",
+      "text": "CONTRACT ACCEPTANCE – VERDE STREET (2401) REMEDIAL SLOPE MITIGATION: ACCEPT this contract.",
+      "source": "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=24403",
+      "seen": "2026-12-30"
+    }
+  ]
+}

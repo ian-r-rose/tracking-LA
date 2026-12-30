@@ -1,0 +1,39 @@
+{
+  "id": "uprs-7653",
+  "title": "Lincoln Park Neighborhood Green Street Network",
+  "work_orders": [
+    "S33WLPNP"
+  ],
+  "council_districts": [
+    1,
+    14
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 7653,
+    "title": "Lincoln Park Neighborhood Green Street Network",
+    "project_number": "SCWLPNP",
+    "program": "Water Quality and Storm Water",
+    "phase": "Design",
+    "cost": "$24,124,846.00",
+    "funding": "Proposition O, Measure W",
+    "council_districts": [
+      1,
+      14
+    ],
+    "construction_start": "2029-06-02",
+    "construction_end": "2031-09-30",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=7653",
+    "listed": true,
+    "work_order": "S33WLPNP",
+    "work_order_status": "Active",
+    "contractor": null,
+    "address": "3501 Valley Blvd, Los Angeles, CA 90031",
+    "neighborhood_councils": [
+      "Lincoln Heights NC"
+    ],
+    "scope": "The scope of work includes implementing approximately 37 dry wells to capture and infiltrate stormwater runoff, planting approximately 172 trees, and incorporating green infrastructure improvements throughout the project area. The project also includes improvements to Lincoln Park Lake, including lake dredging, a water recirculation system, a pump house, fountain improvements, native landscaping, and walkway enhancements. Additional green infrastructure improvements will be implemented along Griffin Road, Mission Avenue, Main Street, Darwin Avenue, Barbee Street, and Mozart Street, as applicable to the current design.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}

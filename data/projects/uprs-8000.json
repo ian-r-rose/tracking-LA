@@ -1,0 +1,37 @@
+{
+  "id": "uprs-8000",
+  "title": "WRD Rehab Unit 2 - Venice to 21st St",
+  "work_orders": [
+    "SZC14382"
+  ],
+  "council_districts": [
+    10
+  ],
+  "first_seen": "2026-12-30",
+  "uprs": {
+    "k": 8000,
+    "title": "WRD Rehab Unit 2 - Venice to 21st St",
+    "project_number": "C1073",
+    "program": "Sewers",
+    "phase": "Design",
+    "cost": "$16,556,000.00",
+    "funding": "Sewer Construction and Maintenance Fund",
+    "council_districts": [
+      10
+    ],
+    "construction_start": "2027-11-07",
+    "construction_end": "2030-01-31",
+    "url": "https://apps.engineering.lacity.gov/uprs/report/ProjectInfoReport.cfm?k=8000",
+    "listed": true,
+    "work_order": "SZC14382",
+    "work_order_status": "Active",
+    "contractor": null,
+    "address": "Venice Blvd to 21st St",
+    "neighborhood_councils": [
+      "Mid City NC"
+    ],
+    "scope": "The project will rehabilitate approximately 3,822 linear feet of existing sewer pipe in the Wilshire Primary Sewer Basin (PSB). The sewer alignment runs between Venice Blvd and 21 St, Starting at Maintenance Hole (MH) 518-08-242 and ending at structure 518-12-247. The sewer for this project consists of approximately 377 LF of 42 inch circular tile-lined reinforced concrete pipe and 3444 linear feet of 45 -inch circular tile-lined reinforced concrete pipe. CCTV footage reveals the structural condition of the pipe ranges from D2-to C. The project scope includes but not limited to : cleaning pipe from debris and other obstructions, Conducting CCTV, preparing sewer interior for liner installation, replacing /rehabilitating existing maintenance hole covers, constructing temporary access structures, reinstating other sewer connections to the sewer, and performing temporary trench resurfacing. Additionally, sewer bypass, traffic control, and odor control will be implemented during construction.",
+    "page_read": "2026-12-30"
+  },
+  "events": []
+}
