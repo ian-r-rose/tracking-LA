@@ -603,6 +603,12 @@
   "lon": -118.389963,
   "score": 100
  },
+ "11863 W JEFFERSON BLVD 1-5": {
+  "address": "11863 W JEFFERSON BLVD, 90230",
+  "lat": 33.985484,
+  "lon": -118.402749,
+  "score": 94.29
+ },
  "119 West Jefferson Boulevard": {
   "address": "119 W JEFFERSON BLVD, 90007",
   "lat": 34.019033,
@@ -1018,6 +1024,12 @@
   "address": "13456 W VAN NUYS BLVD, 91331",
   "lat": 34.263005,
   "lon": -118.426242,
+  "score": 100
+ },
+ "1346 S ABBOT KINNEY BLVD": {
+  "address": "1346 S ABBOT KINNEY BLVD, 90291",
+  "lat": 33.990778,
+  "lon": -118.466808,
   "score": 100
  },
  "1350 N DAVIES DR": {
@@ -1854,6 +1866,12 @@
   "lat": 34.17161,
   "lon": -118.543228,
   "score": 100
+ },
+ "189 S THE GROVE DR P80": {
+  "address": "189 S THE GROVE DR, 90036",
+  "lat": 34.073006,
+  "lon": -118.356384,
+  "score": 89.41
  },
  "189 The Grove Drive": {
   "address": "189 S THE GROVE DR, 90036",
@@ -3639,6 +3657,12 @@
   "lon": -118.377458,
   "score": 100
  },
+ "4884 N EAGLE ROCK BLVD": {
+  "address": "4884 N EAGLE ROCK BLVD, 90041",
+  "lat": 34.134715,
+  "lon": -118.215259,
+  "score": 100
+ },
  "4900 E VALLEY BLVD": {
   "address": "4900 N VALLEY BLVD, 90032",
   "lat": 34.067856,
@@ -5147,6 +5171,12 @@
   "address": "873 S FIGUEROA ST, 90017",
   "lat": 34.046575,
   "lon": -118.262562,
+  "score": 100
+ },
+ "8741 N GLENOAKS BLVD": {
+  "address": "8741 N GLENOAKS BLVD, 91352",
+  "lat": 34.227911,
+  "lon": -118.364672,
   "score": 100
  },
  "8750 W GRACIE ALLEN DR": null,
