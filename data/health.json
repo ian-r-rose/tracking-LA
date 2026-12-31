@@ -5,10 +5,19 @@
    "first": "lms.lacity.gov: its firewall challenged the fetch (AWS WAF), so 385 Council File page(s) weren't read; what's recorded stands until a later fetch reads them; none have been read since 2026-11-20"
   }
  },
+ "empty agendas": {
+  "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=25883": "2026-12-31"
+ },
  "fetch": {
   "harbor": {
    "since": "2026-12-06",
    "first": "harbor: Server error '503 Service Unavailable' for url 'https://portoflosangeles.org/commission/agenda-archive-and-videos' For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503"
+  }
+ },
+ "outcomes": {
+  "planning.lacity.gov": {
+   "since": "2026-12-31",
+   "first": "https://planning.lacity.gov/pdiscaseinfo/caseNumber/ZA-2016-1683-CUB-LEOX: Client error '403 Forbidden' for url 'https://planning.lacity.gov/pdiscaseinfo/Search/Case?caseNumber=ZA-2016-1683-CUB-LEOX' For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
   }
  }
 }

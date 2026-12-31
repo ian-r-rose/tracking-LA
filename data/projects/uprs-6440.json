@@ -33,5 +33,14 @@
     "scope": "The project will provide pedestrian/cyclist improvements including new bike lanes/bike routes, new and widened sidewalks with curb extensions, pedestrian lights, trees, new traffic controlled intersections, and a slow street design for the popular Molino Street.",
     "page_read": "2026-12-30"
   },
-  "events": []
+  "events": [
+    {
+      "id": "bpw-2027-01-06-2935-2",
+      "date": "2027-01-06",
+      "stage": "change order",
+      "text": "REVISED BUDGET AND ISSUE CHANGE ORDER NO. 41 – ACCESS PACIFIC, INC. (API): AUTHORIZE $606,137.54 in additional contingency and APPROVE a revised construction budget of $13,578,681.00 for the Active Transportation Program Cycle 3: Downtown Los Angeles Arts District Pedestrian and Cyclist Safety Project;",
+      "source": "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=25893",
+      "seen": "2026-12-31"
+    }
+  ]
 }
