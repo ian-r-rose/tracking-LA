@@ -8,5 +8,25 @@
   "urls": [
     "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=25873",
     "https://dpwlacity.primegov.com/api/compilemeetingattachmenthistory/historyattachment/?historyId=8bf04de3-af10-417f-9f74-7e10179ac1be"
-  ]
+  ],
+  "summary": "Approval of a fee permit to remove three protected trees at 4557 East Cleland Avenue, with replacement trees required.",
+  "topics": [
+    "land_use",
+    "environment"
+  ],
+  "locations": [
+    {
+      "text": "4557 East Cleland Avenue, Los Angeles, CA",
+      "lat": 34.110744,
+      "lon": -118.218793,
+      "neighborhood": "Mount Washington"
+    }
+  ],
+  "details": {
+    "action": "Approve fee permit for protected tree removal",
+    "bureau": "Bureau of Street Services"
+  },
+  "flag": {
+    "reason": "Protected-tree removal in Mount Washington, near watched Glassell Park."
+  }
 }

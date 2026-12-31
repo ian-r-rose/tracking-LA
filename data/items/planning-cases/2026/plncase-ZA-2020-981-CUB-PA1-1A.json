@@ -7,5 +7,28 @@
   "text": "[New City Planning case filing (application, not yet decided)]\nCase numbers: ZA-2020-981-CUB-PA1-1A\nAddress: 4884 N EAGLE ROCK BLVD\nFiled: 2026-12-29\nCouncil district: 14\nCommunity plan area: Northeast Los Angeles",
   "urls": [
     "https://planning.lacity.gov/pdiscaseinfo/caseNumber/ZA-2020-981-CUB-PA1-1A"
-  ]
+  ],
+  "summary": "City Planning filing for 4884 N Eagle Rock Blvd in Northeast Los Angeles. The filing does not describe the request, and it has not been decided.",
+  "topics": [
+    "land_use"
+  ],
+  "locations": [
+    {
+      "text": "4884 N Eagle Rock Blvd, Los Angeles, CA",
+      "lat": 34.134715,
+      "lon": -118.215259,
+      "neighborhood": "Eagle Rock"
+    }
+  ],
+  "details": {
+    "case_numbers": [
+      "ZA-2020-981-CUB-PA1-1A"
+    ],
+    "council_district": 14,
+    "plan_area": "Northeast Los Angeles",
+    "action": "Case filing (application, not yet decided)"
+  },
+  "flag": {
+    "reason": "New Planning filing in Eagle Rock, near watched neighborhoods."
+  }
 }

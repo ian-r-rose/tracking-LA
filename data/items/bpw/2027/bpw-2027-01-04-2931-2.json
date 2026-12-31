@@ -8,5 +8,19 @@
   "urls": [
     "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=25873",
     "https://dpwlacity.primegov.com/api/compilemeetingattachmenthistory/historyattachment/?historyId=83ae3c12-2490-4a6d-a16d-911b46b4d30c"
-  ]
+  ],
+  "summary": "The board is receiving JD Fields & Company's release of a $156,858.59 stop notice, which was tied to labor and materials on the San Fernando Road widening at Balboa Road.",
+  "topics": [
+    "other"
+  ],
+  "locations": [
+    {
+      "text": "San Fernando Rd & Balboa Rd, Los Angeles, CA"
+    }
+  ],
+  "details": {
+    "applicant": "JD Fields & Company, Inc.",
+    "action": "Receive release of stop notice",
+    "amount": "$156,858.59"
+  }
 }

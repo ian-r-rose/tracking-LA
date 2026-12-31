@@ -1669,6 +1669,12 @@
   "lon": -118.273022,
   "score": 100
  },
+ "1735 North Micheltorena Street": {
+  "address": "1735 N MICHELTORENA ST, 90026",
+  "lat": 34.092115,
+  "lon": -118.273022,
+  "score": 100
+ },
  "1737 N Westridge Rd": {
   "address": "1737 N WESTRIDGE ROAD, 90049",
   "lat": 34.064138,
@@ -1879,6 +1885,12 @@
   "lon": -118.356384,
   "score": 89.41
  },
+ "189 S The Grove Dr": {
+  "address": "189 S THE GROVE DR, 90036",
+  "lat": 34.073006,
+  "lon": -118.356384,
+  "score": 100
+ },
  "189 The Grove Drive": {
   "address": "189 S THE GROVE DR, 90036",
   "lat": 34.073006,
@@ -1952,6 +1964,12 @@
   "score": 100
  },
  "1982 N Redesdale Ave": {
+  "address": "1982 N REDESDALE AVE, 90039",
+  "lat": 34.095063,
+  "lon": -118.266311,
+  "score": 100
+ },
+ "1982 North Redesdale Avenue": {
   "address": "1982 N REDESDALE AVE, 90039",
   "lat": 34.095063,
   "lon": -118.266311,
@@ -2074,6 +2092,12 @@
   "score": 100
  },
  "2033 N Gramercy Pl": {
+  "address": "2033 N GRAMERCY PL, 90068",
+  "lat": 34.108007,
+  "lon": -118.313295,
+  "score": 100
+ },
+ "2033 North Gramercy Place": {
   "address": "2033 N GRAMERCY PL, 90068",
   "lat": 34.108007,
   "lon": -118.313295,
@@ -3543,6 +3567,12 @@
   "lon": -118.354273,
   "score": 100
  },
+ "4557 East Cleland Avenue": {
+  "address": "4557 N CLELAND AVE, 90065",
+  "lat": 34.110744,
+  "lon": -118.218793,
+  "score": 92.78
+ },
  "4590 West Colorado Boulevard": {
   "address": "4590 W COLORADO BLVD, 90039",
   "lat": 34.141217,
@@ -3664,6 +3694,12 @@
   "score": 100
  },
  "4884 N EAGLE ROCK BLVD": {
+  "address": "4884 N EAGLE ROCK BLVD, 90041",
+  "lat": 34.134715,
+  "lon": -118.215259,
+  "score": 100
+ },
+ "4884 N Eagle Rock Blvd": {
   "address": "4884 N EAGLE ROCK BLVD, 90041",
   "lat": 34.134715,
   "lon": -118.215259,
@@ -4548,6 +4584,12 @@
   "lon": -118.304242,
   "score": 100
  },
+ "67th St & West Blvd": {
+  "address": "W 67TH ST & S WEST BLVD, 90043",
+  "lat": 33.978114,
+  "lon": -118.335209,
+  "score": 98.18
+ },
  "681 North Venice Boulevard": {
   "address": "681 E VENICE BLVD, 90291",
   "lat": 33.990554,
@@ -5415,6 +5457,18 @@
   "lon": -118.504877,
   "score": 98.18
  },
+ "Anaheim Street & Dominguez Channel": {
+  "address": "E ANAHEIM ST & N DOMINGUEZ AVE, 90744",
+  "lat": 33.780537,
+  "lon": -118.252035,
+  "score": 94.48
+ },
+ "Anaheim Street & Farragut Avenue": {
+  "address": "E ANAHEIM ST & N FARRAGUT AVE, 90744",
+  "lat": 33.782085,
+  "lon": -118.228334,
+  "score": 98.18
+ },
  "Angeles National Forest": null,
  "Angels Gate Park": null,
  "Animal Shelter": null,
@@ -5457,6 +5511,7 @@
  "Berth 260/261, Fish Harbor, Terminal Island": null,
  "Berths 195-200A, Port of": null,
  "Berths 195-200A, Port of Los Angeles": null,
+ "Bishop Canyon Landfill": null,
  "Boyle Heights": null,
  "Boyle Heights WorkSource Center": null,
  "Branford Park, 13306 Branford Street": {
@@ -5535,6 +5590,7 @@
   "lon": -118.349987,
   "score": 97.33
  },
+ "Calabasas Landfill": null,
  "Canoga Park Arts Hub": null,
  "Canoga Park Youth Arts Center": null,
  "Carlin G. Smith City Park": null,
@@ -5613,6 +5669,7 @@
  "Doran Street": null,
  "Dorothy J. & Benjamin B. Smith Park": null,
  "Downey Rec Center": null,
+ "Downtown Los Angeles Arts District": null,
  "Dublin Ave": null,
  "E Opp St & Farragut Ave": null,
  "Eagle Rock Boulevard": null,
@@ -5660,6 +5717,7 @@
  },
  "Franklin Fields": null,
  "GOA RESTAURANT": null,
+ "Gaffey Landfill": null,
  "Gaffey St & Channel St": {
   "address": "N GAFFEY ST & W CHANNEL ST, 90731",
   "lat": 33.753789,
@@ -5687,6 +5745,7 @@
  "Hansen Dam Horse Park": null,
  "Harbor Animal Services Center": null,
  "Harmony Place Apartments": null,
+ "Harris Place Pumping Plant": null,
  "Harry Bridges Blvd & Alameda St": {
   "address": "E HARRY BRIDGES BLVD & N ALAMEDA ST, 90744",
   "lat": 33.771609,
@@ -6014,6 +6073,7 @@
  "Port of Los Angeles Goods Movement Workforce Training Facility": null,
  "Porter Ranch": null,
  "Public Works Building": null,
+ "Pumping Plant 669 Harris Place": null,
  "Rampart Community Police Station": null,
  "Rancho Cienega Park": null,
  "Rancho LPG Holdings facility, San Pedro": null,
@@ -6030,6 +6090,12 @@
  "Rosecrans Park Child Care Center": null,
  "SYLMAR FIRE STATION No. 31": null,
  "San Bernardino Line, Los Angeles County": null,
+ "San Fernando Rd & Balboa Rd": {
+  "address": "W SAN FERNANDO ROAD SOUTHWEST RDWY & N BALBOA ROAD, 91342",
+  "lat": 34.320132,
+  "lon": -118.497213,
+  "score": 80.51
+ },
  "San Fernando Valley": null,
  "San Pascual Pumping Plant No. 605": null,
  "Santa Barbara": null,
@@ -6053,6 +6119,7 @@
  "Sepulveda Channel": null,
  "Sepulveda House": null,
  "Sepulveda Orange Line Station": null,
+ "Sheldon-Arleta Landfill": null,
  "Sherman Oaks Branch Library": null,
  "Shoreline Drive, Long Beach": null,
  "Sixth Street Viaduct": null,
@@ -6147,6 +6214,7 @@
  },
  "Tom Bradley Tower": null,
  "Topanga Community Police Station": null,
+ "Toyon Canyon Landfill": null,
  "Turner Street & Alameda Street": {
   "address": "E TURNER ST & N ALAMEDA ST, 90012",
   "lat": 34.050546,

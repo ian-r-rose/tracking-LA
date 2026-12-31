@@ -8,5 +8,24 @@
   "urls": [
     "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=25893",
     "https://dpwlacity.primegov.com/api/compilemeetingattachmenthistory/historyattachment/?historyId=01abc1a5-5279-4e9c-a6f2-d5ecb3b8e045"
-  ]
+  ],
+  "summary": "Awards a $6,584,526 contract to Excel Paving, the lowest responsive, responsible bidder, for the 67th Street and West Boulevard civil improvements project. The item also authorizes officers to sign the contract once the City Attorney approves it as to form.",
+  "topics": [
+    "budget"
+  ],
+  "locations": [
+    {
+      "text": "67th St & West Blvd, Los Angeles, CA",
+      "lat": 33.978114,
+      "lon": -118.335209,
+      "neighborhood": null
+    }
+  ],
+  "details": {
+    "council_district": 8,
+    "applicant": "PALP, Inc. dba Excel Paving (Excel)",
+    "action": "Contract award",
+    "amount": "$6,584,526",
+    "bureau": "BOE + BSS + BCA"
+  }
 }

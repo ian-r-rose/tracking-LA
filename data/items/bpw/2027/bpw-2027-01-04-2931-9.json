@@ -8,5 +8,27 @@
   "urls": [
     "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=25873",
     "https://dpwlacity.primegov.com/api/compilemeetingattachmenthistory/historyattachment/?historyId=2c8fdc58-cb56-4600-83ca-ecea9de2f1fd"
-  ]
+  ],
+  "summary": "Authorizes a task order to AECOM for design and construction-phase design support on the Anaheim Street widening between Farragut Avenue and the Dominguez Channel, with budget authority of $1,055,846 including contingency.",
+  "topics": [
+    "transportation",
+    "budget"
+  ],
+  "locations": [
+    {
+      "text": "Anaheim Street & Farragut Avenue, Los Angeles, CA",
+      "lat": 33.782085,
+      "lon": -118.228334,
+      "neighborhood": "Wilmington"
+    },
+    {
+      "text": "Anaheim Street & Dominguez Channel, Los Angeles, CA"
+    }
+  ],
+  "details": {
+    "council_district": 15,
+    "amount": "$1,055,846",
+    "action": "Authorize task order",
+    "bureau": "Bureau of Engineering"
+  }
 }

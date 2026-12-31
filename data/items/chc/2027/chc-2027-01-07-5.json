@@ -7,5 +7,30 @@
   "text": "PROPOSED MONUMENT: MARJORIE M. GREENE RESIDENCE\n\n  CHC-2026-6444-HCM\n  CEQA: ENV-2026-6445-CE  Council District: 13 – Soto-Martinez\n  Plan Area: Silver Lake – Echo Park – Elysian Valley  Last Day to Act: 01-08-27\n\n  PROPERTY ADDRESS: 1982 North Redesdale Avenue; 1985 North Silver Lake Drive\n\n  REQUESTED ACTIONS:\n  Review of the Historic-Cultural Monument application, pursuant to Los Angeles Administrative Code\n  Section 22.171.10, to determine whether to take the proposed designation of a Monument under\n  consideration.\n\n  Owner/\n  Applicant:  Joyce Poulson, Trustee\n  Joyce Poulson Trust\n\n  Preparer:  Sofia Santos, Escher GuneWardena Architecture",
   "urls": [
     "https://planning.lacity.gov/dcpapi2/meetings/document/81952"
-  ]
+  ],
+  "summary": "The Cultural Heritage Commission is reviewing whether to advance a proposed historic-cultural monument designation for the Marjorie M. Greene Residence at 1982 North Redesdale Avenue.",
+  "topics": [
+    "land_use"
+  ],
+  "locations": [
+    {
+      "text": "1982 North Redesdale Avenue, Los Angeles, CA",
+      "lat": 34.095063,
+      "lon": -118.266311,
+      "neighborhood": "Silver Lake"
+    }
+  ],
+  "details": {
+    "case_numbers": [
+      "CHC-2026-6444-HCM",
+      "ENV-2026-6445-CE"
+    ],
+    "council_district": 13,
+    "plan_area": "Silver Lake – Echo Park – Elysian Valley",
+    "applicant": "Joyce Poulson, Trustee",
+    "action": "Review proposed monument designation"
+  },
+  "flag": {
+    "reason": "Historic monument application in Silver Lake, a watched neighborhood."
+  }
 }

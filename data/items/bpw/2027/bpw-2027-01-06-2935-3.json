@@ -8,5 +8,21 @@
   "urls": [
     "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=25893",
     "https://dpwlacity.primegov.com/api/compilemeetingattachmenthistory/historyattachment/?historyId=557fb4e9-cc66-4f37-94d5-fba5252d16c9"
-  ]
+  ],
+  "summary": "Adds $544,952 to the Harris Place Pumping Plant rehabilitation budget, raising its construction budget to $7,619,753, and authorizes two PCL Construction change orders for additional sewer bypass costs and added scope.",
+  "topics": [
+    "budget",
+    "other"
+  ],
+  "locations": [
+    {
+      "text": "Harris Place Pumping Plant"
+    }
+  ],
+  "details": {
+    "council_district": 15,
+    "amount": "$544,952",
+    "action": "Approve additional budget and change orders",
+    "bureau": "Bureau of Engineering"
+  }
 }

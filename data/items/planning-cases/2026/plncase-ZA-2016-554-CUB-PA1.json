@@ -8,5 +8,27 @@
   "urls": [
     "https://planning.lacity.gov/pdiscaseinfo/caseNumber/ZA-2016-554-CUB-PA1",
     "https://planning.lacity.gov/pdiscaseinfo/caseNumber/ENV-2026-6792-EAF"
-  ]
+  ],
+  "summary": "City Planning filing for 189 S The Grove Dr in Wilshire, which also has an environmental review case. The filing does not describe the request, and it has not been decided.",
+  "topics": [
+    "land_use",
+    "environment"
+  ],
+  "locations": [
+    {
+      "text": "189 S The Grove Dr, Los Angeles, CA",
+      "lat": 34.073006,
+      "lon": -118.356384,
+      "neighborhood": "Fairfax"
+    }
+  ],
+  "details": {
+    "case_numbers": [
+      "ZA-2016-554-CUB-PA1",
+      "ENV-2026-6792-EAF"
+    ],
+    "council_district": 5,
+    "plan_area": "Wilshire",
+    "action": "Case filing (application, not yet decided)"
+  }
 }

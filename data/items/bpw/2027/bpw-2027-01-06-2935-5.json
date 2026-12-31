@@ -8,5 +8,15 @@
   "urls": [
     "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=25893",
     "https://dpwlacity.primegov.com/api/compilemeetingattachmenthistory/historyattachment/?historyId=c84df4a2-8193-49f5-899d-5dd183c5c7d7"
-  ]
+  ],
+  "summary": "Board approval to change the funding source for the $4.02 million Reseda River Loop Phase II project, moving it to a different fund and department account.",
+  "topics": [
+    "budget"
+  ],
+  "locations": [],
+  "details": {
+    "council_district": 3,
+    "amount": "$4,019,402.50",
+    "action": "Approve change in funding source"
+  }
 }

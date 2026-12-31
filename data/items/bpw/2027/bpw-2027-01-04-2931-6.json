@@ -8,5 +8,28 @@
   "urls": [
     "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=25873",
     "https://dpwlacity.primegov.com/api/compilemeetingattachmenthistory/historyattachment/?historyId=24c59ee4-1b63-430a-816a-e86d741a0306"
-  ]
+  ],
+  "summary": "Raises the design task order for the Mar Vista Recreation Center pool and bathhouse replacement from $1,400,043 to $1,630,000, and substitutes two of the consultant's subconsultants.",
+  "topics": [
+    "parks",
+    "budget"
+  ],
+  "locations": [
+    {
+      "text": "Mar Vista Recreation Center",
+      "lat": 34.017567,
+      "lon": -118.42844,
+      "neighborhood": "Mar Vista"
+    }
+  ],
+  "details": {
+    "council_district": 12,
+    "applicant": "Sparano + Mooney Architecture, Inc. (SMA)",
+    "action": "Revised task order budget increase and subconsultant substitution",
+    "amount": "$1,630,000",
+    "bureau": "Bureau of Engineering"
+  },
+  "flag": {
+    "reason": "Public recreation center pool replacement; a public park facility."
+  }
 }

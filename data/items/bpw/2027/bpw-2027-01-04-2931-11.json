@@ -8,5 +8,14 @@
   "urls": [
     "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=25873",
     "https://dpwlacity.primegov.com/api/compilemeetingattachmenthistory/historyattachment/?historyId=b3e8f32e-f716-45f9-8564-7921179e0cf7"
-  ]
+  ],
+  "summary": "The Board is executing Amendment No. 1 to an environmental documentation and specialty studies services contract on behalf of the Bureau of Engineering, after the Mayor and City Council approved it.",
+  "topics": [
+    "environment"
+  ],
+  "locations": [],
+  "details": {
+    "action": "Execute contract amendment",
+    "bureau": "Bureau of Engineering"
+  }
 }

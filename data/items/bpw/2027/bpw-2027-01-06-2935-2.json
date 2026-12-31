@@ -8,5 +8,25 @@
   "urls": [
     "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=25893",
     "https://dpwlacity.primegov.com/api/compilemeetingattachmenthistory/historyattachment/?historyId=d228b9a6-2473-4bc8-b6a5-898f66855165"
-  ]
+  ],
+  "summary": "Board approval of $606,137.54 in added contingency and a revised $13.58 million construction budget for the Downtown Los Angeles Arts District pedestrian and cyclist safety project. The item also authorizes a change order to settle undisputed delay impacts with the contractor, Access Pacific.",
+  "topics": [
+    "transportation",
+    "budget"
+  ],
+  "locations": [
+    {
+      "text": "Downtown Los Angeles Arts District"
+    }
+  ],
+  "details": {
+    "council_district": 14,
+    "applicant": "Access Pacific, Inc. (API)",
+    "action": "Revised construction budget and change order",
+    "amount": "$606,137.54",
+    "bureau": "Bureau of Engineering"
+  },
+  "flag": {
+    "reason": "Active-transportation project in the Arts District, Council District 14."
+  }
 }

@@ -8,5 +8,21 @@
   "urls": [
     "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=25873",
     "https://dpwlacity.primegov.com/api/compilemeetingattachmenthistory/historyattachment/?historyId=f8448e42-3ca1-4821-9d4d-644169ea585d"
-  ]
+  ],
+  "summary": "Raises Converse Consultants' task-order budget for geotechnical construction monitoring at the Hollywood Sanitation Yard from about $146,000 to $246,000, including contingency.",
+  "topics": [
+    "budget"
+  ],
+  "locations": [
+    {
+      "text": "Hollywood Sanitation Yard"
+    }
+  ],
+  "details": {
+    "council_district": 13,
+    "applicant": "Converse Consultants (Converse)",
+    "action": "Revised task order budget increase",
+    "amount": "$246,000.00",
+    "bureau": "Bureau of Engineering"
+  }
 }

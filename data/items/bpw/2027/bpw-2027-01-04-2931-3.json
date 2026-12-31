@@ -8,5 +8,32 @@
   "urls": [
     "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=25873",
     "https://dpwlacity.primegov.com/api/compilemeetingattachmenthistory/historyattachment/?historyId=aa3ed330-2215-48ef-86c3-cc1526e93b04"
-  ]
+  ],
+  "summary": "Board approves a $130,000 expenditure for annual waste discharge and storm-water permit fees at five city landfills for July 1, 2026 to June 30, 2027, paid to the State Water Resources Control Board. The item also authorizes the president or two board members to sign the service agreement.",
+  "topics": [
+    "budget",
+    "environment"
+  ],
+  "locations": [
+    {
+      "text": "Lopez Canyon Landfill"
+    },
+    {
+      "text": "Bishop Canyon Landfill"
+    },
+    {
+      "text": "Gaffey Landfill"
+    },
+    {
+      "text": "Sheldon-Arleta Landfill"
+    },
+    {
+      "text": "Toyon Canyon Landfill"
+    }
+  ],
+  "details": {
+    "action": "Authority for Expenditure for permit fees",
+    "amount": "$130,000",
+    "bureau": "Bureau of Sanitation"
+  }
 }

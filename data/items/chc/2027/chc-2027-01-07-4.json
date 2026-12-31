@@ -7,5 +7,30 @@
   "text": "PROPOSED MONUMENT: YATES-MULLEN STUDIO AND RESIDENCE\n\n  CHC-2026-6442-HCM\n  CEQA: ENV-2026-6443-CE  Council District: 13 – Soto-Martinez\n  Plan Area: Silver Lake – Echo Park – Elysian Valley  Last Day to Act: 01-08-27\n\n  PROPERTY ADDRESS: 1735 North Micheltorena Street; 1738 North Golden Gate Avenue\n\n  REQUESTED ACTIONS:\n  Review of the Historic-Cultural Monument application, pursuant to Los Angeles Administrative Code\n  Section 22.171.10, to determine whether to take the proposed designation of a Monument under\n  consideration.\n\n  Owner/\n  Applicant:  James Thom Andersen, Co-Trustee\n  Andersen/Chang Family Trust\n\n  Preparer:  Dr. Barbara Lamprecht\n  Modern Resources",
   "urls": [
     "https://planning.lacity.gov/dcpapi2/meetings/document/81952"
-  ]
+  ],
+  "summary": "The Cultural Heritage Commission is reviewing whether to advance a proposed historic-cultural monument designation for the Yates-Mullen Studio and Residence at 1735 North Micheltorena Street.",
+  "topics": [
+    "land_use"
+  ],
+  "locations": [
+    {
+      "text": "1735 North Micheltorena Street, Los Angeles, CA",
+      "lat": 34.092115,
+      "lon": -118.273022,
+      "neighborhood": "Silver Lake"
+    }
+  ],
+  "details": {
+    "case_numbers": [
+      "CHC-2026-6442-HCM",
+      "ENV-2026-6443-CE"
+    ],
+    "council_district": 13,
+    "plan_area": "Silver Lake – Echo Park – Elysian Valley",
+    "applicant": "James Thom Andersen, Co-Trustee",
+    "action": "Review proposed monument designation"
+  },
+  "flag": {
+    "reason": "Historic monument application in Silver Lake, a watched neighborhood."
+  }
 }

@@ -7,5 +7,30 @@
   "text": "PROPOSED MONUMENT: JAMES AND RUTH HENDERSON HOUSE\n\n  CHC-2026-6447-HCM\n  CEQA: ENV-2026-6448-CE  Council District: 4 – Vacant\n  Plan Area: Hollywood  Last Day to Act: 01-08-27\n\n  PROPERTY ADDRESS:  2033 North Gramercy Place\n\n  REQUESTED ACTIONS:\n  Review of the Historic-Cultural Monument application, pursuant to Los Angeles Administrative Code\n  Section 22.171.10, to determine whether to take the proposed designation of a Monument under\n  consideration.\n\n  Owner/\n  Applicant:  Christian A. Moeller and Susanna W. Chang, Trustees\n  Moeller Chang Family Trust\n\n  Preparer:  Teresa Grimes\n  Teresa Grimes Historic Preservation",
   "urls": [
     "https://planning.lacity.gov/dcpapi2/meetings/document/81952"
-  ]
+  ],
+  "summary": "The Cultural Heritage Commission is reviewing whether to advance a proposed historic-cultural monument designation for the James and Ruth Henderson House at 2033 North Gramercy Place in Hollywood.",
+  "topics": [
+    "land_use"
+  ],
+  "locations": [
+    {
+      "text": "2033 North Gramercy Place, Los Angeles, CA",
+      "lat": 34.108007,
+      "lon": -118.313295,
+      "neighborhood": "Hollywood Hills"
+    }
+  ],
+  "details": {
+    "case_numbers": [
+      "CHC-2026-6447-HCM",
+      "ENV-2026-6448-CE"
+    ],
+    "council_district": 4,
+    "plan_area": "Hollywood",
+    "applicant": "Christian A. Moeller and Susanna W. Chang, Trustees",
+    "action": "Review proposed monument designation"
+  },
+  "flag": {
+    "reason": "Historic monument application in the Hollywood Hills, near the watched Hollywood neighborhood."
+  }
 }

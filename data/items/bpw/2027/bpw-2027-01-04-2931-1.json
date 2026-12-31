@@ -8,5 +8,19 @@
   "urls": [
     "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=25873",
     "https://dpwlacity.primegov.com/api/compilemeetingattachmenthistory/historyattachment/?historyId=025f484e-29c4-4f35-acb2-322f2298bf0f"
-  ]
+  ],
+  "summary": "The board is receiving a $216,796.05 stop notice from Sulzer Electro-Mechanical Services for controls and programming work on the Pumping Plant 669 Harris Place rehabilitation, done for an apparent subcontractor.",
+  "topics": [
+    "other"
+  ],
+  "locations": [
+    {
+      "text": "Pumping Plant 669 Harris Place"
+    }
+  ],
+  "details": {
+    "applicant": "Sulzer Electro-Mechanical Services, Inc.",
+    "action": "Receive stop notice",
+    "amount": "$216,796.05"
+  }
 }

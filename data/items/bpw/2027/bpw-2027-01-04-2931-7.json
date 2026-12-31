@@ -8,5 +8,28 @@
   "urls": [
     "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=25873",
     "https://dpwlacity.primegov.com/api/compilemeetingattachmenthistory/historyattachment/?historyId=581b20d7-5d5d-4797-933a-36bfe186affb"
-  ]
+  ],
+  "summary": "Raises Sparano + Mooney's architecture and design task order for the Granada Hills Recreation Center pool and bathhouse replacement from $700,000 to $790,000.",
+  "topics": [
+    "parks",
+    "budget"
+  ],
+  "locations": [
+    {
+      "text": "Granada Hills Recreation Center",
+      "lat": 34.263484,
+      "lon": -118.496795,
+      "neighborhood": "Granada Hills"
+    }
+  ],
+  "details": {
+    "council_district": 12,
+    "applicant": "Sparano + Mooney Architecture, Inc. (SMA)",
+    "action": "Revised task order budget increase",
+    "amount": "$790,000",
+    "bureau": "Bureau of Engineering"
+  },
+  "flag": {
+    "reason": "Public recreation center pool replacement; a public park facility."
+  }
 }

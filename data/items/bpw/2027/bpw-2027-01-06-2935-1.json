@@ -8,5 +8,15 @@
   "urls": [
     "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=25893",
     "https://dpwlacity.primegov.com/api/compilemeetingattachmenthistory/historyattachment/?historyId=9d9d4333-d01f-4834-a26c-52523802fb52"
-  ]
+  ],
+  "summary": "The Board is receiving a $32,634.30 stop notice from WGJ Enterprises Inc. dba PCI over striping, markings and signs supplied for Spiniello Infrastructure West, Inc. on the North Outfall Sewer Rehabilitation Unit 10 project.",
+  "topics": [
+    "budget"
+  ],
+  "locations": [],
+  "details": {
+    "applicant": "WGJ Enterprises Inc. dba PCI",
+    "amount": "$32,634.30",
+    "action": "Receive stop notice"
+  }
 }

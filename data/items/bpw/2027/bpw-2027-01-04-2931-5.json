@@ -8,5 +8,20 @@
   "urls": [
     "https://dpwlacity.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=25873",
     "https://dpwlacity.primegov.com/api/compilemeetingattachmenthistory/historyattachment/?historyId=e074f743-b9ab-4f69-babe-76da9e102ec1"
-  ]
+  ],
+  "summary": "Board approval of a $500,000 expenditure to keep the Calabasas Landfill available as a contingency disposal site so refuse service continues from July 2026 through June 2027.",
+  "topics": [
+    "budget",
+    "other"
+  ],
+  "locations": [
+    {
+      "text": "Calabasas Landfill"
+    }
+  ],
+  "details": {
+    "amount": "$500,000",
+    "action": "Approve expenditure and execute service agreement",
+    "bureau": "Bureau of Sanitation"
+  }
 }
