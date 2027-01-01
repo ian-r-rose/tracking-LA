@@ -23,5 +23,11 @@
   ],
   "details": {
     "action": "approval for replacement of memorial bench plaque"
+  },
+  "outcome": {
+    "status": "approved",
+    "text": "APPROVED",
+    "source": "https://recreation.parks.lacity.gov/sites/default/files/pdf/commissioner/2026/dec17/121726mintelephonicregular.pdf",
+    "recorded": "2027-01-01"
   }
 }

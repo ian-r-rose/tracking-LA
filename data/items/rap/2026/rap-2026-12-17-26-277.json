@@ -23,5 +23,12 @@
   },
   "flag": {
     "reason": "Park fees for the Griffith Park plunge pool and bathhouse."
+  },
+  "outcome": {
+    "status": "approved",
+    "text": "APPROVED",
+    "source": "https://recreation.parks.lacity.gov/sites/default/files/pdf/commissioner/2026/dec17/121726mintelephonicregular.pdf",
+    "vote": "4-0",
+    "recorded": "2027-01-01"
   }
 }
